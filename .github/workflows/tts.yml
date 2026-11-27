@@ -8,6 +8,10 @@ on:
       job_id:
         description: 'job id'
         required: true
+      voice:
+        description: 'voice'
+        required: false
+        default: 'ar-EG-ShakirNeural'
 permissions:
   contents: write
 jobs:
@@ -15,10 +19,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pip install edge-tts
+      - run: pip install 'edge-tts==7.3.1'
       - run: |
           mkdir -p tts
-          edge-tts --voice ar-EG-HamedNeural --text "${{ github.event.inputs.text }}" --write-media "tts/${{ github.event.inputs.job_id }}.mp3"
+          for i in 1 2 3; do
+            python3 -m edge_tts --voice "${{ github.event.inputs.voice }}" --text "${{ github.event.inputs.text }}" --write-media "tts/${{ github.event.inputs.job_id }}.mp3" && break
+            sleep 3
+          done
+          test -s "tts/${{ github.event.inputs.job_id }}.mp3"
       - run: |
           git config user.name "tts-bot"
           git config user.email "tts@bot.local"
