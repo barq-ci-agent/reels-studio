@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>استوديو الريلز</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Almarai:wght@400;700;800&family=Anton&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🎬 استوديو الريلز</h1>
+  <p class="sub">مونتاج تلقائي ع الإيقاع + ٧ ستايلات كابشن عربي + تعليق صوتي — كله مجاناً ومن موبايلك</p>
+</header>
+
+<main>
+  <!-- STEP 1: footage -->
+  <section class="card" id="sec-footage">
+    <h2><span class="num">١</span> المقطع الأساسي</h2>
+    <div class="row">
+      <label class="btn file-btn">📹 ارفع فيديو<input type="file" id="videoFile" accept="video/*" hidden></label>
+      <label class="btn file-btn">🖼️ ارفع صور<input type="file" id="imageFiles" accept="image/*" multiple hidden></label>
+      <button class="btn ghost" id="demoBtn">⚡ تجربة سريعة</button>
+    </div>
+    <div id="footageInfo" class="info">مفيش مقطع لسه — ارفع فيديو أو دوس "تجربة سريعة"</div>
+    <div id="thumbs" class="thumbs"></div>
+  </section>
+
+  <!-- STEP 2: voice -->
+  <section class="card">
+    <h2><span class="num">٢</span> التعليق الصوتي</h2>
+    <textarea id="script" rows="4" placeholder="اكتب السكريبت هنا... مثال: ٣ حاجات لازم تعرفها قبل ما تبدأ مشروعك. أول حاجة..."></textarea>
+    <div class="row">
+      <button class="btn" id="ttsBtn">🔊 ولّد تعليق صوتي</button>
+      <label class="btn file-btn">🎵 ارفع صوت/موسيقى<input type="file" id="audioFile" accept="audio/*" hidden></label>
+    </div>
+    <div class="row">
+      <label class="chk"><input type="checkbox" id="keepVideoAudio"> صوت الفيديو الأصلي يفضل شغال</label>
+    </div>
+    <div id="voiceInfo" class="info"></div>
+  </section>
+
+  <!-- STEP 3: captions -->
+  <section class="card">
+    <h2><span class="num">٣</span> ستايل الكابشن</h2>
+    <div class="styles" id="stylePicker">
+      <button class="style on" data-style="hormozi">هورموزي</button>
+      <button class="style" data-style="mrbeast">ميستر بيست</button>
+      <button class="style" data-style="behind">نص ورا الشخص</button>
+      <button class="style" data-style="podcast">بودكاست</button>
+      <button class="style" data-style="cinematic">سينمائي</button>
+      <button class="style" data-style="motion3d">موشن 3D</button>
+      <button class="style" data-style="numbers">أرقام</button>
+    </div>
+    <div class="row sliders">
+      <label>حجم الكابشن <input type="range" id="capSize" min="40" max="120" value="72"></label>
+      <label>مكان الكابشن <input type="range" id="capY" min="10" max="90" value="62"></label>
+    </div>
+  </section>
+
+  <!-- STEP 4: b-roll -->
+  <section class="card">
+    <h2><span class="num">٤</span> مكتبة صور مجانية (B-Roll)</h2>
+    <div class="row">
+      <input type="text" id="stockQ" placeholder="ابحث... سيارات، طبيعة، فلوس">
+      <button class="btn" id="stockBtn">🔍 بحث</button>
+    </div>
+    <div class="info">صور بترخيص مجاني (Openverse/CC) — بتتركب تلقائياً وقت الكلام اللي بيحتاجها</div>
+    <div id="stockResults" class="thumbs"></div>
+    <div id="brollList" class="thumbs"></div>
+  </section>
+
+  <!-- STEP 5: render -->
+  <section class="card">
+    <h2><span class="num">٥</span> المونتاج والتصدير</h2>
+    <div class="row wrap">
+      <label class="chk"><input type="checkbox" id="optCuts" checked> قطع على الإيقاع</label>
+      <label class="chk"><input type="checkbox" id="optZoom" checked> زوم متنوع</label>
+      <label class="chk"><input type="checkbox" id="optSfx" checked> مؤثرات صوتية</label>
+      <label class="chk"><input type="checkbox" id="optMotion" checked> موشن جرافيك</label>
+    </div>
+    <div class="row">
+      <button class="btn big" id="previewBtn">▶️ معاينة</button>
+      <button class="btn big accent" id="exportBtn">⬇️ تصدير الريل</button>
+      <button class="btn ghost" id="stopBtn">⏹️ إيقاف</button>
+    </div>
+    <div id="renderStatus" class="info"></div>
+    <canvas id="stage" width="540" height="960"></canvas>
+    <a id="downloadLink" class="btn big accent hidden" download="reel.webm">⬇️ حمّل الفيديو</a>
+  </section>
+
+  <footer>اتبنى بحب ⚡ كل المعالجة على جهازك — مفيش حاجة بتترفع لأي سيرفر</footer>
+</main>
+
+<video id="vid" playsinline crossorigin="anonymous" style="display:none"></video>
+<script src="app.js"></script>
+</body>
+</html>
