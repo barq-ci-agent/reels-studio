@@ -38,20 +38,25 @@ $('imageFiles').addEventListener('change',async e=>{
   info('footageInfo',`✅ ${S.images.length} صور — هتتعرض بالتناوب مع الزوم`);
 });
 
-/* ---------- TTS (free StreamElements Polly proxy) ---------- */
-$('ttsBtn').addEventListener('click',async()=>{
-  const txt=$('script').value.trim();
-  if(!txt){info('voiceInfo','اكتب السكريبت الأول');return}
-  info('voiceInfo','⏳ بيولّد الصوت...');
+/* ---------- mic recording ---------- */
+let micRec=null;
+$('micBtn').addEventListener('click',async()=>{
+  if(micRec&&micRec.state==='recording'){micRec.stop();return}
   try{
-    const url='https://api.streamelements.com/kappa/v2/speech?voice=Zeina&text='+encodeURIComponent(txt.slice(0,550));
-    const r=await fetch(url);
-    if(!r.ok)throw new Error('tts '+r.status);
-    const ab=await r.arrayBuffer();
-    await setVoice(ab,'تعليق صوتي آلي (Zeina)');
-  }catch(err){
-    info('voiceInfo','❌ توليد الصوت فشل — ارفع ملف صوتي بداله');
-  }
+    const stream=await navigator.mediaDevices.getUserMedia({audio:true});
+    micRec=new MediaRecorder(stream);
+    const parts=[];
+    micRec.ondataavailable=e=>e.data.size&&parts.push(e.data);
+    micRec.onstop=async()=>{
+      stream.getTracks().forEach(t=>t.stop());
+      const ab=await new Blob(parts).arrayBuffer();
+      await setVoice(ab,'تسجيل المايك');
+      $('micBtn').textContent='🎙️ سجّل صوتك';
+    };
+    micRec.start();
+    $('micBtn').textContent='⏹️ إيقاف التسجيل';
+    info('voiceInfo','⏺️ بيسجل... دوس إيقاف لما تخلص');
+  }catch(e){info('voiceInfo','❌ المايك مش متاح — اسمح بالوصول للمايك')}
 });
 $('audioFile').addEventListener('change',async e=>{
   const f=e.target.files[0]; if(!f)return;
@@ -467,5 +472,8 @@ $('demoBtn').addEventListener('click',async()=>{
   }catch(e){info('footageInfo','الفيديو التجريبي مش موجود — ارفع فيديو')}
   const demo='تلات حاجات لازم تعرفها قبل ما تبدأ شغل اونلاين. أول حاجة الصبر، مفيش نجاح بينزل كده. تاني حاجة التعلم كل يوم. وتالت حاجة ابدأ دلوقتي مش بكرة.';
   $('script').value=demo;S.script=demo;
-  $('ttsBtn').click();
+  try{
+    const ab=await (await fetch('assets/demo-vo.mp3')).arrayBuffer();
+    await setVoice(ab,'تعليق صوتي تجريبي');
+  }catch(e){buildChunks()}
 });
