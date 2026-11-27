@@ -1,0 +1,20 @@
+name: Trends worker
+on:
+  schedule:
+    - cron: '7 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  trends:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install 'edge-tts==7.3.1'
+      - run: python3 scripts/trends_worker.py
+      - run: |
+          git config user.name "trends-bot"
+          git config user.email "trends@bot.local"
+          git add trends.json tts/ trends/
+          git commit -m "trends $(date -u +%Y-%m-%dT%H:%MZ)" || echo "no changes"
+          git push

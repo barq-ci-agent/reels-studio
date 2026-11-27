@@ -480,3 +480,55 @@ $('demoBtn').addEventListener('click',async()=>{
     await setVoice(ab,'تعليق صوتي تجريبي');
   }catch(e){buildChunks()}
 });
+
+/* ---------- auto content from trends ---------- */
+let trendData=null;
+$('trendsBtn').addEventListener('click',async()=>{
+  const box=$('trendKits');
+  box.innerHTML='<div class="info">⏳ بيجيب الترندات...</div>';
+  try{
+    const r=await fetch('trends.json?t='+Date.now());
+    if(!r.ok)throw 0;
+    trendData=await r.json();
+    box.innerHTML='';
+    const when=new Date(trendData.generated_at).toLocaleString('ar-EG',{hour:'numeric',minute:'2-digit',day:'numeric',month:'short'});
+    const meta=document.createElement('div');meta.className='info';
+    meta.textContent='آخر تحديث: '+when;
+    box.appendChild(meta);
+    for(const k of trendData.kits){
+      const el=document.createElement('div');el.className='kit';
+      const h=document.createElement('h3');h.textContent=k.title;el.appendChild(h);
+      if(k.traffic){const tr=document.createElement('span');tr.className='traffic';tr.textContent='🔍 '+k.traffic+' بحث';el.appendChild(tr)}
+      const heads=document.createElement('div');heads.className='heads';
+      for(const hl of k.headlines.slice(0,2)){const d=document.createElement('div');d.textContent=hl;heads.appendChild(d)}
+      el.appendChild(heads);
+      const b=document.createElement('button');b.className='btn accent';b.textContent='🎬 اعمل منه ريل';
+      b.onclick=()=>applyKit(k,b);
+      el.appendChild(b);
+      box.appendChild(el);
+    }
+  }catch(e){box.innerHTML='<div class="info">❌ الترندات مش جاهزة لسه — جرب بعد شوية</div>'}
+});
+async function applyKit(k,btn){
+  btn.textContent='⏳ بيجهز...';btn.disabled=true;
+  try{
+    $('script').value=k.script;S.script=k.script;
+    if(k.voiceover){
+      const ab=await (await fetch(k.voiceover)).arrayBuffer();
+      await setVoice(ab,'تعليق صوتي: '+k.title);
+    } else buildChunks();
+    if(k.images&&k.images.length&&!S.video){
+      S.images=[];
+      for(const p of k.images){S.images.push(await loadImage(p))}
+      info('footageInfo','✅ صور الترند جاهزة كخلفية — أو ارفع فيديو بنفسك');
+    }
+    if(k.images&&k.images.length){
+      for(const p of k.images){
+        const img=await loadImage(p);
+        S.broll.push({img,t:2,dur:2.5});
+      }
+    }
+    btn.textContent='✅ جاهز — انزل دوس معاينة';
+    $('sec-footage').scrollIntoView({behavior:'smooth'});
+  }catch(e){btn.textContent='❌ حصلت مشكلة';btn.disabled=false}
+}
