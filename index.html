@@ -82,13 +82,16 @@
   </section>
 
   <!-- STEP 5: render -->
-  <section class="card">
+  <section class="card" id="sec-render">
     <h2><span class="num">٥</span> المونتاج والتصدير</h2>
     <div class="row wrap">
       <label class="chk"><input type="checkbox" id="optCuts" checked> قطع على الإيقاع</label>
       <label class="chk"><input type="checkbox" id="optZoom" checked> زوم متنوع</label>
       <label class="chk"><input type="checkbox" id="optSfx" checked> مؤثرات صوتية</label>
       <label class="chk"><input type="checkbox" id="optMotion" checked> موشن جرافيك</label>
+      <label class="chk"><input type="checkbox" id="optFade" checked> فيد للنص</label>
+      <label class="chk"><input type="checkbox" id="optGlitch" checked> جليتش</label>
+      <label class="chk"><input type="checkbox" id="optType"> كتابة متحركة</label>
     </div>
     <div class="row">
       <button class="btn big" id="previewBtn">▶️ معاينة</button>
@@ -97,13 +100,22 @@
     </div>
     <div id="renderStatus" class="info"></div>
     <canvas id="stage" width="540" height="960"></canvas>
+    <h2 style="margin-top:14px"><span class="num">٦</span> العنوان والهاشتاجات</h2>
+    <textarea id="metaOut" rows="3" readonly placeholder="بيترتب تلقائياً من محتوى الريل..."></textarea>
+    <button class="btn" id="copyMeta">📋 انسخ</button>
     <a id="downloadLink" class="btn big accent hidden" download="reel.webm">⬇️ حمّل الفيديو</a>
   </section>
 
   <footer>اتبنى بحب ⚡ كل المعالجة على جهازك — مفيش حاجة بتترفع لأي سيرفر</footer>
 </main>
+<div id="quickBar">
+  <button class="btn" id="qPreview">▶️ معاينة</button>
+  <button class="btn accent" id="qExport">⬇️ تصدير</button>
+</div>
+<main style="display:none">
+</main>
 
 <video id="vid" playsinline crossorigin="anonymous" style="display:none"></video>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>

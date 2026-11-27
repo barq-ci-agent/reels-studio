@@ -206,12 +206,57 @@ function wrapText(ctx,text,maxW){
 function chunkAt(t){return S.chunks.find(c=>t>=c.t0&&t<c.t1)||null}
 function pop(t,t0){const d=t-t0;return d<0?0:d>0.18?1:0.7+0.3*(d/0.18)}
 
+const capLayer=document.createElement('canvas');capLayer.width=W;capLayer.height=H;
+const capCtx=capLayer.getContext('2d');
 function drawCaption(ctx,t){
   const c=chunkAt(t); if(!c)return;
   const size=+$('capSize').value, y=H*(+$('capY').value/100);
   const text=c.words.join(' ');
   const fn=CAP[S.style]||CAP.hormozi;
-  fn(ctx,text,c,t,size,y);
+  // render style into its own layer
+  capCtx.clearRect(0,0,W,H);
+  fn(capCtx,text,c,t,size,y);
+  // fade in/out
+  if($('optFade').checked){
+    const fi=Math.min(1,(t-c.t0)/0.18), fo=Math.min(1,(c.t1-t)/0.18);
+    ctx.globalAlpha=Math.max(0,Math.min(fi,fo));
+  }
+  // typewriter reveal (RTL: reveal from the right)
+  if($('optType').checked){
+    const p=Math.min(1,(t-c.t0)/Math.max(0.3,(c.t1-c.t0)*0.6));
+    ctx.save();ctx.beginPath();
+    ctx.rect(W*(1-p),0,W*p,H);ctx.clip();
+    ctx.drawImage(capLayer,0,0);
+    ctx.restore();
+  } else if($('optGlitch').checked){
+    const p=(t-c.t0);
+    const burst=p<0.35||Math.random()<0.04;
+    if(burst)drawGlitch(ctx,capLayer,p<0.35?1:0.5);
+    else ctx.drawImage(capLayer,0,0);
+  } else {
+    ctx.drawImage(capLayer,0,0);
+  }
+  ctx.globalAlpha=1;
+}
+function drawGlitch(ctx,layer,strength){
+  // RGB split
+  ctx.save();
+  ctx.globalCompositeOperation='lighter';ctx.globalAlpha=0.5*strength;
+  const dx=(4+Math.random()*10)*strength;
+  ctx.filter='saturate(3) hue-rotate(-60deg)';
+  ctx.drawImage(layer,-dx,0);
+  ctx.filter='saturate(3) hue-rotate(60deg)';
+  ctx.drawImage(layer,dx,0);
+  ctx.restore();
+  // sliced bands
+  ctx.save();
+  const bands=6+Math.floor(Math.random()*6);
+  for(let i=0;i<bands;i++){
+    const sy=Math.random()*H, sh=8+Math.random()*40;
+    const off=(Math.random()-0.5)*60*strength;
+    ctx.drawImage(layer,0,sy,W,sh,off,sy,W,sh);
+  }
+  ctx.restore();
 }
 const CAP={
   hormozi(ctx,text,c,t,size,y){
@@ -258,8 +303,6 @@ const CAP={
     ctx.restore();
   },
   cinematic(ctx,text,c,t,size,y){
-    ctx.fillStyle='#000';
-    ctx.fillRect(0,0,W,140);ctx.fillRect(0,H-140,W,140);
     ctx.font=`700 ${size*0.55}px Almarai,Cairo`;ctx.textAlign='center';ctx.textBaseline='middle';
     ctx.save();ctx.globalAlpha=Math.min(1,(t-c.t0)*3);
     ctx.shadowColor='#000';ctx.shadowBlur=18;
@@ -349,6 +392,7 @@ function drawFootage(ctx,t){
     return;
   }
   ctx.drawImage(src,x,y,w,h);
+  if(S.style==='cinematic'){ctx.fillStyle='#000';ctx.fillRect(0,0,W,140);ctx.fillRect(0,H-140,W,140)}
 }
 function drawBroll(ctx,t){
   const b=S.broll.find(b=>t>=b.t&&t<b.t+b.dur); if(!b)return;
@@ -522,13 +566,56 @@ async function applyKit(k,btn){
       for(const p of k.images){S.images.push(await loadImage(p))}
       info('footageInfo','✅ صور الترند جاهزة كخلفية — أو ارفع فيديو بنفسك');
     }
-    if(k.images&&k.images.length){
+    // content-matched b-roll: each segment's image appears while it's spoken
+    S.broll=[];
+    if(k.segments&&S.voDur){
+      const total=k.segments.reduce((a,s)=>a+s.text.split(/\s+/).filter(Boolean).length,0);
+      let acc=0;
+      for(const sgm of k.segments){
+        const wc=sgm.text.split(/\s+/).filter(Boolean).length;
+        const t0=S.voDur*acc/total; acc+=wc;
+        const t1=S.voDur*acc/total;
+        if(sgm.image){
+          const img=await loadImage(sgm.image);
+          S.broll.push({img,t:t0,dur:Math.max(1.2,t1-t0)});
+        }
+      }
+    } else if(k.images&&k.images.length){
       for(const p of k.images){
         const img=await loadImage(p);
         S.broll.push({img,t:2,dur:2.5});
       }
     }
+    $('metaOut').value=k.meta||genMeta(k.script,k.title);
     btn.textContent='✅ جاهز — انزل دوس معاينة';
     $('sec-footage').scrollIntoView({behavior:'smooth'});
   }catch(e){btn.textContent='❌ حصلت مشكلة';btn.disabled=false}
 }
+
+/* ---------- quick bar + auto title/hashtags ---------- */
+$('qPreview').onclick=()=>{$('previewBtn').click();$('stage').scrollIntoView({behavior:'smooth',block:'center'})};
+$('qExport').onclick=()=>$('exportBtn').click();
+$('copyMeta').onclick=()=>{
+  $('metaOut').select();
+  navigator.clipboard?.writeText($('metaOut').value).catch(()=>document.execCommand('copy'));
+  $('copyMeta').textContent='✅ اتنسخ';
+  setTimeout(()=>$('copyMeta').textContent='📋 انسخ',1500);
+};
+const AR_STOP=new Set(('في,من,على,إلى,عن,أن,إن,كان,هذا,هذه,ذلك,الذي,التي,ده,دي,وما,ولا,بعد,قبل,عشان,لما,كل,مش,مع,النهارده,بكره,دلوقتي,بس,ليه,ايه,هو,هي,احنا,انت,انا,يا,و,ثم,او,أو,لو,قد,لقد').split(','));
+function genMeta(scriptText,kitTitle){
+  const words=(scriptText||'').split(/\s+/).filter(w=>w.length>2&&!AR_STOP.has(w));
+  const title=kitTitle||words.slice(0,7).join(' ')||'ريل جديد';
+  const tags=[];
+  for(const w of words){
+    const clean=w.replace(/[^\u0621-\u064Aa-zA-Z0-9]/g,'');
+    if(clean.length>3&&!tags.includes(clean))tags.push(clean);
+    if(tags.length>=6)break;
+  }
+  const hash=tags.map(t=>'#'+t).concat(['#ترند','#ريلز','#اكسبلور','#مصر']).join(' ');
+  return '📌 '+title+'\n\n'+hash;
+}
+let metaTimer=null;
+$('script').addEventListener('input',()=>{
+  clearTimeout(metaTimer);
+  metaTimer=setTimeout(()=>{$('metaOut').value=genMeta($('script').value)},600);
+});

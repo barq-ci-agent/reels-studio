@@ -37,19 +37,24 @@ def trends():
     return out
 
 ORDINALS = ['الأول', 'التاني', 'التالت', 'الرابع', 'الخامس']
+CONNECTORS = ['بص يا صاحبي،', 'واللي بعده،', 'وآخر حاجة،']
 
-def build_script(t, rank=0):
-    hook = f"{t['title']}.. تريند {ORDINALS[min(rank,4)]} في مصر النهارده!"
-    lines = [hook]
-    for n in t['news'][:3]:
-        # keep only the headline core, strip source suffix after | or -
+def build_segments(t, rank=0):
+    hook = f"{t['title']}.. ده تريند {ORDINALS[min(rank,4)]} في مصر النهارده، واسمع الحكاية!"
+    segs = [{'role': 'hook', 'text': hook, 'q': t['title']}]
+    for j, n in enumerate(t['news'][:3]):
         core = re.split(r'\s[|،-]\s', n['title'])[0].strip()
         core = re.sub(r'&quot;', '"', core)
         if len(core) > 90:
             core = core[:87] + '...'
-        lines.append(core)
-    lines.append('تابعنا عشان توصلك كل الترندات أول بأول.')
-    return ' '.join(lines)
+        segs.append({'role': 'news', 'text': CONNECTORS[j] + ' ' + core,
+                     'q': core[:60]})
+    segs.append({'role': 'outro',
+                 'text': 'واعمل متابعة عشان أجيبلك الترندات أول بأول.', 'q': None})
+    return segs
+
+def build_script(t, rank=0):
+    return ' '.join(s['text'] for s in build_segments(t, rank))
 
 def tts(text, out_path, voice='ar-EG-ShakirNeural'):
     if os.path.exists(out_path) and os.path.getsize(out_path) > 1000:
@@ -83,6 +88,50 @@ def openverse_image(query, out_path):
         pass
     return None
 
+def commons_image(query, out_path):
+    try:
+        j = json.loads(fetch('https://commons.wikimedia.org/w/api.php?action=query'
+                             '&list=search&srnamespace=6&srlimit=5&format=json&srsearch=' +
+                             urllib.parse.quote(query)))
+        for hit in j.get('query', {}).get('search', []):
+            title = hit['title']
+            if not title.lower().endswith(('.jpg', '.jpeg', '.png')):
+                continue
+            ii = json.loads(fetch('https://commons.wikimedia.org/w/api.php?action=query'
+                                  '&prop=imageinfo&iiprop=url&format=json&titles=' +
+                                  urllib.parse.quote(title)))
+            pages = ii.get('query', {}).get('pages', {})
+            for p in pages.values():
+                url = p.get('imageinfo', [{}])[0].get('url')
+                if not url:
+                    continue
+                try:
+                    data = fetch(url, binary=True)
+                    if len(data) > 15000:
+                        with open(out_path, 'wb') as f:
+                            f.write(data)
+                        return {'src': url, 'license': 'commons', 'creator': ''}
+                except Exception:
+                    continue
+    except Exception:
+        pass
+    return None
+
+STOP = set('في من على إلى عن أن إن كان هذا هذه ذلك الذي التي ده دي وما ولا بعد قبل عشان لما كل مش مع النهارده بكره دلوقتي بس ليه ايه هو هي احنا انت انا يا و ثم او أو لو قد لقد'.split())
+
+def gen_meta(t, script):
+    title = t['title'] + ' 🔥 تريند مصر'
+    words = [w for w in script.split() if len(w) > 2 and w not in STOP]
+    tags = []
+    for w in words:
+        clean = re.sub(r'[^\u0621-\u064Aa-zA-Z0-9]', '', w)
+        if len(clean) > 3 and clean not in tags:
+            tags.append(clean)
+        if len(tags) >= 6:
+            break
+    hash_ = ' '.join('#' + x for x in tags) + ' #ترند #ريلز #اكسبلور #مصر'
+    return '📌 ' + title + '\n\n' + hash_
+
 def main():
     kits = trends()
     if not kits:
@@ -90,24 +139,32 @@ def main():
     os.makedirs(os.path.join(ROOT, 'trends'), exist_ok=True)
     os.makedirs(os.path.join(ROOT, 'tts'), exist_ok=True)
     result = {'generated_at': datetime.now(timezone.utc).isoformat(), 'kits': []}
+    for old in os.listdir(os.path.join(ROOT, 'trends')):
+        os.remove(os.path.join(ROOT, 'trends', old))
     for old in os.listdir(os.path.join(ROOT, 'tts')):
         if old.startswith('trend-'):
             os.remove(os.path.join(ROOT, 'tts', old))
     for i, t in enumerate(kits):
-        script = build_script(t, i)
+        segs = build_segments(t, i)
+        script = ' '.join(s['text'] for s in segs)
         mp3_rel = f'tts/trend-{i}.mp3'
         vo_ok = tts(script, os.path.join(ROOT, mp3_rel))
         images, credits = [], []
-        for j, q in enumerate([t['title'], t['title'] + ' مصر']):
-            img_rel = f'trends/trend-{i}-{j}.jpg'
-            meta = openverse_image(q, os.path.join(ROOT, img_rel))
+        fetched = 0
+        for j, s in enumerate(segs):
+            s['image'] = None
+            if not s['q'] or fetched >= 3:
+                continue
+            img_rel = f'trends/trend-{i}-seg{j}.jpg'
+            meta = openverse_image(s['q'], os.path.join(ROOT, img_rel)) or                    commons_image(s['q'], os.path.join(ROOT, img_rel))
             if meta:
-                images.append(img_rel); credits.append(meta)
-                break
+                s['image'] = img_rel
+                images.append(img_rel); credits.append(meta); fetched += 1
         result['kits'].append({
             'id': i, 'title': t['title'], 'traffic': t['traffic'],
             'headlines': [n['title'] for n in t['news'][:3]],
-            'script': script,
+            'script': script, 'segments': segs,
+            'meta': gen_meta(t, script),
             'voiceover': mp3_rel if vo_ok else None,
             'images': images, 'credits': credits,
         })
