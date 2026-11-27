@@ -1,0 +1,27 @@
+name: TTS worker
+on:
+  workflow_dispatch:
+    inputs:
+      text:
+        description: 'Arabic script'
+        required: true
+      job_id:
+        description: 'job id'
+        required: true
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install edge-tts
+      - run: |
+          mkdir -p tts
+          edge-tts --voice ar-EG-HamedNeural --text "${{ github.event.inputs.text }}" --write-media "tts/${{ github.event.inputs.job_id }}.mp3"
+      - run: |
+          git config user.name "tts-bot"
+          git config user.email "tts@bot.local"
+          git add tts/
+          git commit -m "tts ${{ github.event.inputs.job_id }}" || echo nothing
+          git push
