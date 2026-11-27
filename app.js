@@ -419,12 +419,15 @@ async function startRender(capture){
   // recorder
   if(capture){
     const stream=new MediaStream([...stage.captureStream(30).getVideoTracks(),...dest.stream.getAudioTracks()]);
-    const mime=MediaRecorder.isTypeSupported('video/webm;codecs=vp9,opus')?'video/webm;codecs=vp9,opus':'video/webm';
-    recorder=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:6_000_000});
+    const mime=['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4','video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm',''].find(m=>!m||MediaRecorder.isTypeSupported(m));
+    recorder=new MediaRecorder(stream,mime?{mimeType:mime,videoBitsPerSecond:6_000_000}:undefined);
     const parts=[];recorder.ondataavailable=e=>e.data.size&&parts.push(e.data);
     recorder.onstop=()=>{
-      const blob=new Blob(parts,{type:'video/webm'});
-      const a=$('downloadLink');a.href=URL.createObjectURL(blob);a.classList.remove('hidden');
+      const isMp4=recorder&&recorder.mimeType&&recorder.mimeType.includes('mp4');
+      const blob=new Blob(parts,{type:isMp4?'video/mp4':'video/webm'});
+      if(blob.size<1000){$('renderStatus').textContent='❌ المتصفح ده مبيصدّرش فيديو — جرب كروم على الموبايل';return}
+      const a=$('downloadLink');a.download=isMp4?'reel.mp4':'reel.webm';
+      a.href=URL.createObjectURL(blob);a.classList.remove('hidden');
       $('renderStatus').textContent=`✅ الريل جاهز (${(blob.size/1048576).toFixed(1)} ميجا)`;
     };
     recorder.start(500);
