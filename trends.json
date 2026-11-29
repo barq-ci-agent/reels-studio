@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-11-29T01:03:38.218790+00:00",
+  "generated_at": "2026-11-29T07:07:47.127922+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "مشاهده مسلسل عنبر الموت",
+      "title": "عداد كهرباء",
       "traffic": "500+",
       "headlines": [
-        "\"عنبر الموت\" يثير ضجة في مصر.. ونقابة التمريض تطالب بوقفه",
-        "\"عنبر الموت\" يثير الجدل.. بين غضب التمريض ودفاع صناع الدراما",
-        "فريد النقراشي يعلق على تقديم نقيب التمريض بلاغا ضد مسلسل \"عنبر الموت\""
+        "كيف تعرف أن عداد الكهرباء «عطلان»؟",
+        "قبل التوجه لماكينات الشحن.. إجراء مهم لأصحاب عدادات الكهرباء مسبقة الدفع لتجنب رفض الكارت",
+        "الكهرباء تكشف أسباب رفض ماكينات الدفع الإلكتروني شحن كارت العداد"
       ],
-      "script": "مشاهده مسلسل عنبر الموت.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، \"عنبر الموت\" يثير ضجة في مصر.. ونقابة التمريض تطالب بوقفه واللي بعده، \"عنبر الموت\" يثير الجدل.. بين غضب التمريض ودفاع صناع الدراما وآخر حاجة، فريد النقراشي يعلق على تقديم نقيب التمريض بلاغا ضد مسلسل \"عنبر الموت\" واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "عداد كهرباء.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، كيف تعرف أن عداد الكهرباء «عطلان»؟ واللي بعده، قبل التوجه لماكينات الشحن.. إجراء مهم لأصحاب عدادات الكهرباء مسبقة الدفع لتجنب رفض الكارت وآخر حاجة، الكهرباء تكشف أسباب رفض ماكينات الدفع الإلكتروني شحن كارت العداد واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "مشاهده مسلسل عنبر الموت.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "مشاهده مسلسل عنبر الموت",
+          "text": "عداد كهرباء.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "عداد كهرباء",
+          "image": "trends/trend-0-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، كيف تعرف أن عداد الكهرباء «عطلان»؟",
+          "q": "كيف تعرف أن عداد الكهرباء «عطلان»؟",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، \"عنبر الموت\" يثير ضجة في مصر.. ونقابة التمريض تطالب بوقفه",
-          "q": "\"عنبر الموت\" يثير ضجة في مصر.. ونقابة التمريض تطالب بوقفه",
+          "text": "واللي بعده، قبل التوجه لماكينات الشحن.. إجراء مهم لأصحاب عدادات الكهرباء مسبقة الدفع لتجنب رفض الكارت",
+          "q": "قبل التوجه لماكينات الشحن.. إجراء مهم لأصحاب عدادات الكهرباء",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، \"عنبر الموت\" يثير الجدل.. بين غضب التمريض ودفاع صناع الدراما",
-          "q": "\"عنبر الموت\" يثير الجدل.. بين غضب التمريض ودفاع صناع الدراما",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، فريد النقراشي يعلق على تقديم نقيب التمريض بلاغا ضد مسلسل \"عنبر الموت\"",
-          "q": "فريد النقراشي يعلق على تقديم نقيب التمريض بلاغا ضد مسلسل \"عن",
+          "text": "وآخر حاجة، الكهرباء تكشف أسباب رفض ماكينات الدفع الإلكتروني شحن كارت العداد",
+          "q": "الكهرباء تكشف أسباب رفض ماكينات الدفع الإلكتروني شحن كارت ال",
           "image": null
         },
         {
@@ -43,175 +43,236 @@
           "image": null
         }
       ],
-      "meta": "📌 مشاهده مسلسل عنبر الموت 🔥 تريند مصر\n\n#مشاهده #مسلسل #عنبر #الموت #تريند #الأول #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 عداد كهرباء 🔥 تريند مصر\n\n#عداد #كهرباء #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
-      "images": [],
-      "credits": []
-    },
-    {
-      "id": 1,
-      "title": "بوابة الوظائف الحكومية",
-      "traffic": "500+",
-      "headlines": [],
-      "script": "بوابة الوظائف الحكومية.. ده تريند التاني في مصر النهارده، واسمع الحكاية! واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "بوابة الوظائف الحكومية.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "بوابة الوظائف الحكومية",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 بوابة الوظائف الحكومية 🔥 تريند مصر\n\n#بوابة #الوظائف #الحكومية #تريند #التاني #النهارده #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-1.mp3",
-      "images": [],
-      "credits": []
-    },
-    {
-      "id": 2,
-      "title": "real madrid vs deportivo alavés standings",
-      "traffic": "10000+",
-      "headlines": [
-        "Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10-match winning run brought to end",
-        "Alaves shock Real Madrid as Bellingham sent off for diving - World - Sports",
-        "Licensable picture: SOCCER-SPAIN-RMA-ALA/ La Liga EA Sport match between Real Madrid CF and Deportivo Alaves at Bernabeu Stadium, on November 28, 2026 in Madrid, Spain."
-      ],
-      "script": "real madrid vs deportivo alavés standings.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10-match winning run brought ... واللي بعده، Alaves shock Real Madrid as Bellingham sent off for diving وآخر حاجة، Licensable picture: SOCCER-SPAIN-RMA-ALA/ La Liga EA Sport match between Real Madrid CF... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "real madrid vs deportivo alavés standings.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "real madrid vs deportivo alavés standings",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10-match winning run brought ...",
-          "q": "Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، Alaves shock Real Madrid as Bellingham sent off for diving",
-          "q": "Alaves shock Real Madrid as Bellingham sent off for diving",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Licensable picture: SOCCER-SPAIN-RMA-ALA/ La Liga EA Sport match between Real Madrid CF...",
-          "q": "Licensable picture: SOCCER-SPAIN-RMA-ALA/ La Liga EA Sport m",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 real madrid vs deportivo alavés standings 🔥 تريند مصر\n\n#real #madrid #deportivo #alavs #standings #تريند #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-2.mp3",
-      "images": [],
-      "credits": []
-    },
-    {
-      "id": 3,
-      "title": "نادي لومان ضد ليل",
-      "traffic": "100+",
-      "headlines": [
-        "Nhận định Le Mans vs Lille: Bản lĩnh sân khách được thử lửa",
-        "مشاهدة مباراة لومان وليل في الدوري الفرنسي.. بث مباشر"
-      ],
-      "script": "نادي لومان ضد ليل.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Nhận định Le Mans vs Lille: Bản lĩnh sân khách được thử lửa واللي بعده، مشاهدة مباراة لومان وليل في الدوري الفرنسي.. بث مباشر واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "نادي لومان ضد ليل.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "نادي لومان ضد ليل",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Nhận định Le Mans vs Lille: Bản lĩnh sân khách được thử lửa",
-          "q": "Nhận định Le Mans vs Lille: Bản lĩnh sân khách được thử lửa",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، مشاهدة مباراة لومان وليل في الدوري الفرنسي.. بث مباشر",
-          "q": "مشاهدة مباراة لومان وليل في الدوري الفرنسي.. بث مباشر",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 نادي لومان ضد ليل 🔥 تريند مصر\n\n#نادي #لومان #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-3.mp3",
-      "images": [],
-      "credits": []
-    },
-    {
-      "id": 4,
-      "title": "ligue 1",
-      "traffic": "100+",
-      "headlines": [
-        "PSG 2-0 Lorient, Ligue 1 : Le PSG prend de l'avance",
-        "Paris Saint-Germain - FC Lorient. Les notes des Merlus : Mvogo sursollicité, Sylla entreprenant, Baldé maladroit",
-        "PSG : Ousmane Dembélé reprend les commandes de l’attaque parisienne"
-      ],
-      "script": "ligue 1.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، PSG 2-0 Lorient, Ligue 1 : Le PSG prend de l'avance واللي بعده، Paris Saint-Germain وآخر حاجة، PSG : Ousmane Dembélé reprend les commandes de l’attaque parisienne واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "ligue 1.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "ligue 1",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، PSG 2-0 Lorient, Ligue 1 : Le PSG prend de l'avance",
-          "q": "PSG 2-0 Lorient, Ligue 1 : Le PSG prend de l'avance",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، Paris Saint-Germain",
-          "q": "Paris Saint-Germain",
-          "image": "trends/trend-4-seg2.jpg"
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، PSG : Ousmane Dembélé reprend les commandes de l’attaque parisienne",
-          "q": "PSG : Ousmane Dembélé reprend les commandes de l’attaque par",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 ligue 1 🔥 تريند مصر\n\n#ligue #تريند #الخامس #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-4.mp3",
       "images": [
-        "trends/trend-4-seg2.jpg"
+        "trends/trend-0-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/5616/15529308159_43d0c2e33a_b.jpg",
-          "license": "by-nc-nd",
-          "creator": "Christian Junker | Photography"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/India_-_Kolkata_electricity_meters_-_3832.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "وقود",
+      "traffic": "500+",
+      "headlines": [
+        "مسئول سابق بالبترول: حادث انقلاب صهريج الوقود على الدائري غريب جدا.. خبطة الملاكي لا يمكن تؤدي لانقلابها",
+        "نائب رئيس هيئة البترول السابق يكشف حقيقة مخالفة حمولة تريلا حادث الوراق",
+        "حادثة الوراق.. حين تتحول الثواني إلى فارق بين الحياة والموت"
+      ],
+      "script": "وقود.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، مسئول سابق بالبترول: حادث انقلاب صهريج الوقود على الدائري غريب جدا.. خبطة الملاكي لا يم... واللي بعده، نائب رئيس هيئة البترول السابق يكشف حقيقة مخالفة حمولة تريلا حادث الوراق وآخر حاجة، حادثة الوراق.. حين تتحول الثواني إلى فارق بين الحياة والموت واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "وقود.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "وقود",
+          "image": "trends/trend-1-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، مسئول سابق بالبترول: حادث انقلاب صهريج الوقود على الدائري غريب جدا.. خبطة الملاكي لا يم...",
+          "q": "مسئول سابق بالبترول: حادث انقلاب صهريج الوقود على الدائري غر",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، نائب رئيس هيئة البترول السابق يكشف حقيقة مخالفة حمولة تريلا حادث الوراق",
+          "q": "نائب رئيس هيئة البترول السابق يكشف حقيقة مخالفة حمولة تريلا ",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، حادثة الوراق.. حين تتحول الثواني إلى فارق بين الحياة والموت",
+          "q": "حادثة الوراق.. حين تتحول الثواني إلى فارق بين الحياة والموت",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 وقود 🔥 تريند مصر\n\n#وقود #تريند #التاني #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-1.mp3",
+      "images": [
+        "trends/trend-1-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/3588/3493882273_0fd742fb6f_b.jpg",
+          "license": "by",
+          "creator": "sinabeet"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "حالة الطقس",
+      "traffic": "2000+",
+      "headlines": [
+        "حالة الطقس اليوم الأحد 29 نوفمبر 2026.. شبورة كثيفة وأمطار ببعض المناطق",
+        "موجة باردة وأمطار لنهاية الأسبوع",
+        "الأرصاد تحذر من منخفض جوي يضرب البلاد بدءا من الاثنين المقبل"
+      ],
+      "script": "حالة الطقس.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، حالة الطقس اليوم الأحد 29 نوفمبر 2026.. شبورة كثيفة وأمطار ببعض المناطق واللي بعده، موجة باردة وأمطار لنهاية الأسبوع وآخر حاجة، الأرصاد تحذر من منخفض جوي يضرب البلاد بدءا من الاثنين المقبل واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "حالة الطقس.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "حالة الطقس",
+          "image": "trends/trend-2-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، حالة الطقس اليوم الأحد 29 نوفمبر 2026.. شبورة كثيفة وأمطار ببعض المناطق",
+          "q": "حالة الطقس اليوم الأحد 29 نوفمبر 2026.. شبورة كثيفة وأمطار ب",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، موجة باردة وأمطار لنهاية الأسبوع",
+          "q": "موجة باردة وأمطار لنهاية الأسبوع",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، الأرصاد تحذر من منخفض جوي يضرب البلاد بدءا من الاثنين المقبل",
+          "q": "الأرصاد تحذر من منخفض جوي يضرب البلاد بدءا من الاثنين المقبل",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 حالة الطقس 🔥 تريند مصر\n\n#حالة #الطقس #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-2.mp3",
+      "images": [
+        "trends/trend-2-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/5473/11391054223_42a5d97a00.jpg",
+          "license": "by-nc",
+          "creator": "smsome.7yateee"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "wetter",
+      "traffic": "500+",
+      "headlines": [
+        "Regen prägt das Wetter in Vallorbe am 29 November",
+        "Aussichten: Erster Adventssonntag - so wird das Wetter in Bayern",
+        "Dichter Nebel und Dauerfrost zum ersten Advent in Baden-Württemberg"
+      ],
+      "script": "wetter.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Regen prägt das Wetter in Vallorbe am 29 November واللي بعده، Aussichten: Erster Adventssonntag وآخر حاجة، Dichter Nebel und Dauerfrost zum ersten Advent in Baden-Württemberg واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "wetter.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "wetter",
+          "image": "trends/trend-3-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Regen prägt das Wetter in Vallorbe am 29 November",
+          "q": "Regen prägt das Wetter in Vallorbe am 29 November",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، Aussichten: Erster Adventssonntag",
+          "q": "Aussichten: Erster Adventssonntag",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Dichter Nebel und Dauerfrost zum ersten Advent in Baden-Württemberg",
+          "q": "Dichter Nebel und Dauerfrost zum ersten Advent in Baden-Würt",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 wetter 🔥 تريند مصر\n\n#wetter #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-3.mp3",
+      "images": [
+        "trends/trend-3-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/5656/23432855353_d166b24386_b.jpg",
+          "license": "by-nc",
+          "creator": "Markus Jaschke"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "قانون التأمين",
+      "traffic": "200+",
+      "headlines": [
+        "التأمين على العمالة غير المنتظمة 2026.. تسجيل الباعة الجائلين والأوراق المطلوبة",
+        "مصر: الحكومة تتعهد بالإعلان عن تفاصيل التبرعات لضحايا حادث الوراق بـ\"شفافية مطلقة\"",
+        "بعد \"ضجة التواصل\".. وزارة التضامن تكشف تفاصيل تعويضات ضحايا حادث الوراق"
+      ],
+      "script": "قانون التأمين.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، التأمين على العمالة غير المنتظمة 2026.. تسجيل الباعة الجائلين والأوراق المطلوبة واللي بعده، مصر: الحكومة تتعهد بالإعلان عن تفاصيل التبرعات لضحايا حادث الوراق بـ\"شفافية مطلقة\" وآخر حاجة، بعد \"ضجة التواصل\".. وزارة التضامن تكشف تفاصيل تعويضات ضحايا حادث الوراق واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "قانون التأمين.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "قانون التأمين",
+          "image": "trends/trend-4-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، التأمين على العمالة غير المنتظمة 2026.. تسجيل الباعة الجائلين والأوراق المطلوبة",
+          "q": "التأمين على العمالة غير المنتظمة 2026.. تسجيل الباعة الجائلي",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، مصر: الحكومة تتعهد بالإعلان عن تفاصيل التبرعات لضحايا حادث الوراق بـ\"شفافية مطلقة\"",
+          "q": "مصر: الحكومة تتعهد بالإعلان عن تفاصيل التبرعات لضحايا حادث ا",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، بعد \"ضجة التواصل\".. وزارة التضامن تكشف تفاصيل تعويضات ضحايا حادث الوراق",
+          "q": "بعد \"ضجة التواصل\".. وزارة التضامن تكشف تفاصيل تعويضات ضحايا ",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 قانون التأمين 🔥 تريند مصر\n\n#قانون #التأمين #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-4.mp3",
+      "images": [
+        "trends/trend-4-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Insurance_Law_and_Practice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
         }
       ]
     }
