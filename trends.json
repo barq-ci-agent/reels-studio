@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-11-29T12:57:29.271363+00:00",
+  "generated_at": "2026-11-29T18:51:07.911617+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "طائرة",
-      "traffic": "100+",
+      "title": "weather tomorrow",
+      "traffic": "10000+",
       "headlines": [
-        "سقط جزء من الطائرة و«الطيار» آخر من يعلم.. كيف نجا الركاب؟",
-        "بعد 4 ساعات في الجو.. اكتشاف صادم يجبر طائرة على العودة",
-        "بعد 4 ساعات في الجو... اكتشاف مُفاجئ يُجبر طائرة أسترالية على العودة"
+        "IMD forecast says rainfall and thunderstorms in TN and Keralam; Delhi may get showers on Dec...",
+        "Heavy rain likely in 10 TN districts today as northeast monsoon intensifies",
+        "Daily weather tracker: Water bodies begin freezing in Himalayas; dense fog and heavy rain alerts issued"
       ],
-      "script": "طائرة.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، سقط جزء من الطائرة و«الطيار» آخر من يعلم.. كيف نجا الركاب؟ واللي بعده، بعد 4 ساعات في الجو.. اكتشاف صادم يجبر طائرة على العودة وآخر حاجة، بعد 4 ساعات في الجو... اكتشاف مُفاجئ يُجبر طائرة أسترالية على العودة واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "weather tomorrow.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، IMD forecast says rainfall and thunderstorms in TN and Keralam; Delhi may get showers o... واللي بعده، Heavy rain likely in 10 TN districts today as northeast monsoon intensifies وآخر حاجة، Daily weather tracker: Water bodies begin freezing in Himalayas; dense fog and heavy ra... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "طائرة.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "طائرة",
+          "text": "weather tomorrow.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "weather tomorrow",
           "image": "trends/trend-0-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، سقط جزء من الطائرة و«الطيار» آخر من يعلم.. كيف نجا الركاب؟",
-          "q": "سقط جزء من الطائرة و«الطيار» آخر من يعلم.. كيف نجا الركاب؟",
+          "text": "بص يا صاحبي، IMD forecast says rainfall and thunderstorms in TN and Keralam; Delhi may get showers o...",
+          "q": "IMD forecast says rainfall and thunderstorms in TN and Keral",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، بعد 4 ساعات في الجو.. اكتشاف صادم يجبر طائرة على العودة",
-          "q": "بعد 4 ساعات في الجو.. اكتشاف صادم يجبر طائرة على العودة",
+          "text": "واللي بعده، Heavy rain likely in 10 TN districts today as northeast monsoon intensifies",
+          "q": "Heavy rain likely in 10 TN districts today as northeast mons",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، بعد 4 ساعات في الجو... اكتشاف مُفاجئ يُجبر طائرة أسترالية على العودة",
-          "q": "بعد 4 ساعات في الجو... اكتشاف مُفاجئ يُجبر طائرة أسترالية عل",
+          "text": "وآخر حاجة، Daily weather tracker: Water bodies begin freezing in Himalayas; dense fog and heavy ra...",
+          "q": "Daily weather tracker: Water bodies begin freezing in Himala",
           "image": null
         },
         {
@@ -43,52 +43,52 @@
           "image": null
         }
       ],
-      "meta": "📌 طائرة 🔥 تريند مصر\n\n#طائرة #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 weather tomorrow 🔥 تريند مصر\n\n#weather #tomorrow #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
       "images": [
         "trends/trend-0-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/2230/2053208648_c018b39eef.jpg",
-          "license": "by-nc-sa",
-          "creator": "ミαĹ7ãŶèŖ彡 ℜℜℜ"
+          "src": "https://live.staticflickr.com/7912/32434001807_ffe6f68c3d_b.jpg",
+          "license": "cc0",
+          "creator": "Dennis S. Hurd"
         }
       ]
     },
     {
       "id": 1,
-      "title": "معتمد جمال",
-      "traffic": "100000+",
+      "title": "الطريق الدائري الأوسطي",
+      "traffic": "200+",
       "headlines": [
-        "أبطال إفريقيا.. فوز الزمالك والترجي وبيراميدز والمولودية",
-        "عادل عقل: صافرة الزمالك والأفريقى تثير الجدل وتشعل اللقاء تحكيميا",
-        "أول تعليق من معتمد جمال بعد الفوز على الإفريقي في دوري أبطال أفريقيا"
+        "اشتعال سيارة على الطريق الدائري الأوسطي باتجاه المعادي وحلوان",
+        "إنقاذ أسرة وسائق من النيران أعلى الطريق الأوسطي بمدينة 15 مايو",
+        "اشتعال سيارة بعد تجاوز الرصيف على الدائري الأوسطي بسبب الشبورة"
       ],
-      "script": "معتمد جمال.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، أبطال إفريقيا.. فوز الزمالك والترجي وبيراميدز والمولودية واللي بعده، عادل عقل: صافرة الزمالك والأفريقى تثير الجدل وتشعل اللقاء تحكيميا وآخر حاجة، أول تعليق من معتمد جمال بعد الفوز على الإفريقي في دوري أبطال أفريقيا واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "الطريق الدائري الأوسطي.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، اشتعال سيارة على الطريق الدائري الأوسطي باتجاه المعادي وحلوان واللي بعده، إنقاذ أسرة وسائق من النيران أعلى الطريق الأوسطي بمدينة 15 مايو وآخر حاجة، اشتعال سيارة بعد تجاوز الرصيف على الدائري الأوسطي بسبب الشبورة واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "معتمد جمال.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "معتمد جمال",
+          "text": "الطريق الدائري الأوسطي.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "الطريق الدائري الأوسطي",
+          "image": "trends/trend-1-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، اشتعال سيارة على الطريق الدائري الأوسطي باتجاه المعادي وحلوان",
+          "q": "اشتعال سيارة على الطريق الدائري الأوسطي باتجاه المعادي وحلوا",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، أبطال إفريقيا.. فوز الزمالك والترجي وبيراميدز والمولودية",
-          "q": "أبطال إفريقيا.. فوز الزمالك والترجي وبيراميدز والمولودية",
+          "text": "واللي بعده، إنقاذ أسرة وسائق من النيران أعلى الطريق الأوسطي بمدينة 15 مايو",
+          "q": "إنقاذ أسرة وسائق من النيران أعلى الطريق الأوسطي بمدينة 15 ما",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، عادل عقل: صافرة الزمالك والأفريقى تثير الجدل وتشعل اللقاء تحكيميا",
-          "q": "عادل عقل: صافرة الزمالك والأفريقى تثير الجدل وتشعل اللقاء تح",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، أول تعليق من معتمد جمال بعد الفوز على الإفريقي في دوري أبطال أفريقيا",
-          "q": "أول تعليق من معتمد جمال بعد الفوز على الإفريقي في دوري أبطال",
+          "text": "وآخر حاجة، اشتعال سيارة بعد تجاوز الرصيف على الدائري الأوسطي بسبب الشبورة",
+          "q": "اشتعال سيارة بعد تجاوز الرصيف على الدائري الأوسطي بسبب الشبو",
           "image": null
         },
         {
@@ -98,44 +98,52 @@
           "image": null
         }
       ],
-      "meta": "📌 معتمد جمال 🔥 تريند مصر\n\n#معتمد #جمال #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 الطريق الدائري الأوسطي 🔥 تريند مصر\n\n#الطريق #الدائري #الأوسطي #تريند #التاني #النهارده #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-1.mp3",
-      "images": [],
-      "credits": []
+      "images": [
+        "trends/trend-1-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/L.A._Ring%2C_Road_in_the_Village_of_Baldersbr%C3%B8nde_%28Winter_Day%29%2C_1912%2C_NG6658%2C_National_Gallery.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
+        }
+      ]
     },
     {
       "id": 2,
-      "title": "هشام جمال",
+      "title": "wetter morgen",
       "traffic": "500+",
       "headlines": [
-        "هشام جمال يرتدي ساعة عبد الحليم حافظ.. ويثير تفاعلاً",
-        "«الدلوعة» ومصطفى أمين",
-        "أهلاوية متعصبة ووالدها زملكاوي.. حكايات كروية فى حياة شادية بذكرى رحيلها"
+        "Eisregen: Wetterdienst warnt vor unwetterartigem Glatteis",
+        "Wetter in Bonn und der Region: Gefahr von überfrierender Nässe in höheren Lagen",
+        "Wetteraussichten: Erster Advent grau - Glättegefahr bis in die Nacht"
       ],
-      "script": "هشام جمال.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، هشام جمال يرتدي ساعة عبد الحليم حافظ.. ويثير تفاعلاً واللي بعده، «الدلوعة» ومصطفى أمين وآخر حاجة، أهلاوية متعصبة ووالدها زملكاوي.. حكايات كروية فى حياة شادية بذكرى رحيلها واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "wetter morgen.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Eisregen: Wetterdienst warnt vor unwetterartigem Glatteis واللي بعده، Wetter in Bonn und der Region: Gefahr von überfrierender Nässe in höheren Lagen وآخر حاجة، Wetteraussichten: Erster Advent grau واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "هشام جمال.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "هشام جمال",
+          "text": "wetter morgen.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "wetter morgen",
           "image": "trends/trend-2-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، هشام جمال يرتدي ساعة عبد الحليم حافظ.. ويثير تفاعلاً",
-          "q": "هشام جمال يرتدي ساعة عبد الحليم حافظ.. ويثير تفاعلاً",
+          "text": "بص يا صاحبي، Eisregen: Wetterdienst warnt vor unwetterartigem Glatteis",
+          "q": "Eisregen: Wetterdienst warnt vor unwetterartigem Glatteis",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، «الدلوعة» ومصطفى أمين",
-          "q": "«الدلوعة» ومصطفى أمين",
+          "text": "واللي بعده، Wetter in Bonn und der Region: Gefahr von überfrierender Nässe in höheren Lagen",
+          "q": "Wetter in Bonn und der Region: Gefahr von überfrierender Näs",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، أهلاوية متعصبة ووالدها زملكاوي.. حكايات كروية فى حياة شادية بذكرى رحيلها",
-          "q": "أهلاوية متعصبة ووالدها زملكاوي.. حكايات كروية فى حياة شادية ",
+          "text": "وآخر حاجة، Wetteraussichten: Erster Advent grau",
+          "q": "Wetteraussichten: Erster Advent grau",
           "image": null
         },
         {
@@ -145,52 +153,52 @@
           "image": null
         }
       ],
-      "meta": "📌 هشام جمال 🔥 تريند مصر\n\n#هشام #جمال #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 wetter morgen 🔥 تريند مصر\n\n#wetter #morgen #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-2.mp3",
       "images": [
         "trends/trend-2-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Hisham_Gamal.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
+          "src": "https://live.staticflickr.com/7337/27482451286_0f8171b86b_b.jpg",
+          "license": "by-nc",
+          "creator": "schneeengel 2.0"
         }
       ]
     },
     {
       "id": 3,
-      "title": "بنتاغون",
-      "traffic": "500+",
+      "title": "مال",
+      "traffic": "200+",
       "headlines": [
-        "غامضة وبلا تفسير.. وثائق وفيديو من إيران والمنطقة يكشفها البنتاغون حول \"أجسام غامضة مجهولة\"",
-        "ملفات جديدة للبنتاجون تكشف أسرار الأجسام الطائرة المجهولة.. ما القصة؟",
-        "خبير عسكري أمريكي: الكائنات الفضائية حقيقية وتحاول غزونا واستعمار الأرض"
+        "​بزيادة 22 مليار جنيه| البنك المركزي يعزز استثماراته في الشركات التابعة والشقيقة",
+        "أصول البنك المركزي المصري ترتفع إلى 6.75 تريليون جنيه بنهاية يونيو",
+        "ارتفاع مساهمات البنك المركزي في مؤسسات التمويل الدولية إلى 42.45 مليار جنيه بنهاية يونيو 2026 | أموال الغد"
       ],
-      "script": "بنتاغون.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، غامضة وبلا تفسير.. وثائق وفيديو من إيران والمنطقة يكشفها البنتاغون حول \"أجسام غامضة مجه... واللي بعده، ملفات جديدة للبنتاجون تكشف أسرار الأجسام الطائرة المجهولة.. ما القصة؟ وآخر حاجة، خبير عسكري أمريكي: الكائنات الفضائية حقيقية وتحاول غزونا واستعمار الأرض واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "مال.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، ​بزيادة 22 مليار جنيه| البنك المركزي يعزز استثماراته في الشركات التابعة والشقيقة واللي بعده، أصول البنك المركزي المصري ترتفع إلى 6.75 تريليون جنيه بنهاية يونيو وآخر حاجة، ارتفاع مساهمات البنك المركزي في مؤسسات التمويل الدولية إلى 42.45 مليار جنيه بنهاية يوني... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "بنتاغون.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "بنتاغون",
+          "text": "مال.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "مال",
           "image": "trends/trend-3-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، غامضة وبلا تفسير.. وثائق وفيديو من إيران والمنطقة يكشفها البنتاغون حول \"أجسام غامضة مجه...",
-          "q": "غامضة وبلا تفسير.. وثائق وفيديو من إيران والمنطقة يكشفها الب",
+          "text": "بص يا صاحبي، ​بزيادة 22 مليار جنيه| البنك المركزي يعزز استثماراته في الشركات التابعة والشقيقة",
+          "q": "​بزيادة 22 مليار جنيه| البنك المركزي يعزز استثماراته في الشر",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، ملفات جديدة للبنتاجون تكشف أسرار الأجسام الطائرة المجهولة.. ما القصة؟",
-          "q": "ملفات جديدة للبنتاجون تكشف أسرار الأجسام الطائرة المجهولة.. ",
+          "text": "واللي بعده، أصول البنك المركزي المصري ترتفع إلى 6.75 تريليون جنيه بنهاية يونيو",
+          "q": "أصول البنك المركزي المصري ترتفع إلى 6.75 تريليون جنيه بنهاية",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، خبير عسكري أمريكي: الكائنات الفضائية حقيقية وتحاول غزونا واستعمار الأرض",
-          "q": "خبير عسكري أمريكي: الكائنات الفضائية حقيقية وتحاول غزونا واس",
+          "text": "وآخر حاجة، ارتفاع مساهمات البنك المركزي في مؤسسات التمويل الدولية إلى 42.45 مليار جنيه بنهاية يوني...",
+          "q": "ارتفاع مساهمات البنك المركزي في مؤسسات التمويل الدولية إلى 4",
           "image": null
         },
         {
@@ -200,52 +208,52 @@
           "image": null
         }
       ],
-      "meta": "📌 بنتاغون 🔥 تريند مصر\n\n#بنتاغون #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-3.mp3",
+      "meta": "📌 مال 🔥 تريند مصر\n\n#تريند #الرابع #النهارده #واسمع #الحكاية #صاحبي #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
       "images": [
         "trends/trend-3-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/The_Pentagon_January_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
+          "src": "https://live.staticflickr.com/7447/11759207733_4603af8d8e.jpg",
+          "license": "by-nc-sa",
+          "creator": "ღ·AK-47ღ·™"
         }
       ]
     },
     {
       "id": 4,
-      "title": "موعد مباراه الاهلي اليوم",
-      "traffic": "5000+",
+      "title": "dortmund vs leverkusen",
+      "traffic": "200+",
       "headlines": [
-        "موعد مباراة الأهلي وأول أغسطس والقنوات الناقلة وطاقم التحكيم",
-        "كأس الكونفدرالية| الأهلي يواجه أول أغسطس اليوم على استاد القاهرة",
-        "الموعد والقناة الناقلة لمباراة الأهلي أمام بريميرو دي أجوستو في الكونفدرالية"
+        "Kurzfristiger BVB-Ausfall gegen Leverkusen: Auf diesen Kader setzt Kovac im Topspiel",
+        "Kurzpässe: Angriffslust trifft auf Defensiv-Bollwerk",
+        "Bundesliga heute live: Dortmund vs. Leverkusen im TV, Stream und Liveticker - alle Infos"
       ],
-      "script": "موعد مباراه الاهلي اليوم.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، موعد مباراة الأهلي وأول أغسطس والقنوات الناقلة وطاقم التحكيم واللي بعده، كأس الكونفدرالية| الأهلي يواجه أول أغسطس اليوم على استاد القاهرة وآخر حاجة، الموعد والقناة الناقلة لمباراة الأهلي أمام بريميرو دي أجوستو في الكونفدرالية واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "dortmund vs leverkusen.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Kurzfristiger BVB-Ausfall gegen Leverkusen: Auf diesen Kader setzt Kovac im Topspiel واللي بعده، Kurzpässe: Angriffslust trifft auf Defensiv-Bollwerk وآخر حاجة، Bundesliga heute live: Dortmund vs. Leverkusen im TV, Stream und Liveticker واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "موعد مباراه الاهلي اليوم.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "موعد مباراه الاهلي اليوم",
+          "text": "dortmund vs leverkusen.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "dortmund vs leverkusen",
+          "image": "trends/trend-4-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Kurzfristiger BVB-Ausfall gegen Leverkusen: Auf diesen Kader setzt Kovac im Topspiel",
+          "q": "Kurzfristiger BVB-Ausfall gegen Leverkusen: Auf diesen Kader",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، موعد مباراة الأهلي وأول أغسطس والقنوات الناقلة وطاقم التحكيم",
-          "q": "موعد مباراة الأهلي وأول أغسطس والقنوات الناقلة وطاقم التحكيم",
+          "text": "واللي بعده، Kurzpässe: Angriffslust trifft auf Defensiv-Bollwerk",
+          "q": "Kurzpässe: Angriffslust trifft auf Defensiv-Bollwerk",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، كأس الكونفدرالية| الأهلي يواجه أول أغسطس اليوم على استاد القاهرة",
-          "q": "كأس الكونفدرالية| الأهلي يواجه أول أغسطس اليوم على استاد الق",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، الموعد والقناة الناقلة لمباراة الأهلي أمام بريميرو دي أجوستو في الكونفدرالية",
-          "q": "الموعد والقناة الناقلة لمباراة الأهلي أمام بريميرو دي أجوستو",
+          "text": "وآخر حاجة، Bundesliga heute live: Dortmund vs. Leverkusen im TV, Stream und Liveticker",
+          "q": "Bundesliga heute live: Dortmund vs. Leverkusen im TV, Stream",
           "image": null
         },
         {
@@ -255,10 +263,18 @@
           "image": null
         }
       ],
-      "meta": "📌 موعد مباراه الاهلي اليوم 🔥 تريند مصر\n\n#موعد #مباراه #الاهلي #اليوم #تريند #الخامس #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-4.mp3",
-      "images": [],
-      "credits": []
+      "meta": "📌 dortmund vs leverkusen 🔥 تريند مصر\n\n#dortmund #leverkusen #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
+      "images": [
+        "trends/trend-4-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/2017083201424_2017-03-24_Fussball_U21_Deutschland_vs_England_-_Sven_-_1D_X_-_0196_-_DV3P6522_-_Holgate.jpg",
+          "license": "by-sa",
+          "creator": "Sven Mandel"
+        }
+      ]
     }
   ]
 }
