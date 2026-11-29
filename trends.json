@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-11-28T18:48:40.205486+00:00",
+  "generated_at": "2026-11-29T01:03:38.218790+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "رانيا فريد شوقي",
+      "title": "مشاهده مسلسل عنبر الموت",
       "traffic": "500+",
       "headlines": [
-        "رانيا فريد شوقي تُثير قلق جمهورها بصورة تكشف إصابتها.. ماذا حدث؟",
-        "بعد زفاف ابنتها.. رانيا فريد شوقي تتعرض لإصابة في رأسها",
-        "«أب حقيقي لأولادي».. رانيا فريد شوقي توجه رسالة مؤثرة لزوجها تامر الصراف بعد زفاف ابنتها «فريدة»"
+        "\"عنبر الموت\" يثير ضجة في مصر.. ونقابة التمريض تطالب بوقفه",
+        "\"عنبر الموت\" يثير الجدل.. بين غضب التمريض ودفاع صناع الدراما",
+        "فريد النقراشي يعلق على تقديم نقيب التمريض بلاغا ضد مسلسل \"عنبر الموت\""
       ],
-      "script": "رانيا فريد شوقي.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، رانيا فريد شوقي تُثير قلق جمهورها بصورة تكشف إصابتها.. ماذا حدث؟ واللي بعده، بعد زفاف ابنتها.. رانيا فريد شوقي تتعرض لإصابة في رأسها وآخر حاجة، «أب حقيقي لأولادي».. رانيا فريد شوقي توجه رسالة مؤثرة لزوجها تامر الصراف بعد زفاف ابنته... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "مشاهده مسلسل عنبر الموت.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، \"عنبر الموت\" يثير ضجة في مصر.. ونقابة التمريض تطالب بوقفه واللي بعده، \"عنبر الموت\" يثير الجدل.. بين غضب التمريض ودفاع صناع الدراما وآخر حاجة، فريد النقراشي يعلق على تقديم نقيب التمريض بلاغا ضد مسلسل \"عنبر الموت\" واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "رانيا فريد شوقي.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "رانيا فريد شوقي",
-          "image": "trends/trend-0-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، رانيا فريد شوقي تُثير قلق جمهورها بصورة تكشف إصابتها.. ماذا حدث؟",
-          "q": "رانيا فريد شوقي تُثير قلق جمهورها بصورة تكشف إصابتها.. ماذا ",
+          "text": "مشاهده مسلسل عنبر الموت.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "مشاهده مسلسل عنبر الموت",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، بعد زفاف ابنتها.. رانيا فريد شوقي تتعرض لإصابة في رأسها",
-          "q": "بعد زفاف ابنتها.. رانيا فريد شوقي تتعرض لإصابة في رأسها",
+          "text": "بص يا صاحبي، \"عنبر الموت\" يثير ضجة في مصر.. ونقابة التمريض تطالب بوقفه",
+          "q": "\"عنبر الموت\" يثير ضجة في مصر.. ونقابة التمريض تطالب بوقفه",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، «أب حقيقي لأولادي».. رانيا فريد شوقي توجه رسالة مؤثرة لزوجها تامر الصراف بعد زفاف ابنته...",
-          "q": "«أب حقيقي لأولادي».. رانيا فريد شوقي توجه رسالة مؤثرة لزوجها",
+          "text": "واللي بعده، \"عنبر الموت\" يثير الجدل.. بين غضب التمريض ودفاع صناع الدراما",
+          "q": "\"عنبر الموت\" يثير الجدل.. بين غضب التمريض ودفاع صناع الدراما",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، فريد النقراشي يعلق على تقديم نقيب التمريض بلاغا ضد مسلسل \"عنبر الموت\"",
+          "q": "فريد النقراشي يعلق على تقديم نقيب التمريض بلاغا ضد مسلسل \"عن",
           "image": null
         },
         {
@@ -43,52 +43,22 @@
           "image": null
         }
       ],
-      "meta": "📌 رانيا فريد شوقي 🔥 تريند مصر\n\n#رانيا #فريد #شوقي #تريند #الأول #النهارده #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [
-        "trends/trend-0-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/8/88/Rania_Farid_Shawqi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
-        }
-      ]
+      "meta": "📌 مشاهده مسلسل عنبر الموت 🔥 تريند مصر\n\n#مشاهده #مسلسل #عنبر #الموت #تريند #الأول #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-0.mp3",
+      "images": [],
+      "credits": []
     },
     {
       "id": 1,
-      "title": "al-ahli vs al-taawoun",
-      "traffic": "200+",
-      "headlines": [
-        "How can Al-Ahli get rid of Pušić? Walid Al-Faraj's question sparks heated debate",
-        "Video: New escalation as Al-Ahli fans resign over Pušić",
-        "Video: Are Al-Ahli hinting at Pušić's sacking?"
-      ],
-      "script": "al-ahli vs al-taawoun.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، How can Al-Ahli get rid of Pušić? Walid Al-Faraj's question sparks heated debate واللي بعده، Video: New escalation as Al-Ahli fans resign over Pušić وآخر حاجة، Video: Are Al-Ahli hinting at Pušić's sacking? واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "title": "بوابة الوظائف الحكومية",
+      "traffic": "500+",
+      "headlines": [],
+      "script": "بوابة الوظائف الحكومية.. ده تريند التاني في مصر النهارده، واسمع الحكاية! واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "al-ahli vs al-taawoun.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "al-ahli vs al-taawoun",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، How can Al-Ahli get rid of Pušić? Walid Al-Faraj's question sparks heated debate",
-          "q": "How can Al-Ahli get rid of Pušić? Walid Al-Faraj's question ",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، Video: New escalation as Al-Ahli fans resign over Pušić",
-          "q": "Video: New escalation as Al-Ahli fans resign over Pušić",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Video: Are Al-Ahli hinting at Pušić's sacking?",
-          "q": "Video: Are Al-Ahli hinting at Pušić's sacking?",
+          "text": "بوابة الوظائف الحكومية.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "بوابة الوظائف الحكومية",
           "image": null
         },
         {
@@ -98,45 +68,45 @@
           "image": null
         }
       ],
-      "meta": "📌 al-ahli vs al-taawoun 🔥 تريند مصر\n\n#alahli #altaawoun #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 بوابة الوظائف الحكومية 🔥 تريند مصر\n\n#بوابة #الوظائف #الحكومية #تريند #التاني #النهارده #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-1.mp3",
       "images": [],
       "credits": []
     },
     {
       "id": 2,
-      "title": "england vs new zealand",
-      "traffic": "100+",
+      "title": "real madrid vs deportivo alavés standings",
+      "traffic": "10000+",
       "headlines": [
-        "England vs New Zealand LIVE: Nations Championship 2026 - latest score, live text, radio commentary, lineups",
-        "England target historic All Blacks treble after finally clicking into gear",
-        "Live: All Blacks v England - Nations Championship third-placed playoff"
+        "Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10-match winning run brought to end",
+        "Alaves shock Real Madrid as Bellingham sent off for diving - World - Sports",
+        "Licensable picture: SOCCER-SPAIN-RMA-ALA/ La Liga EA Sport match between Real Madrid CF and Deportivo Alaves at Bernabeu Stadium, on November 28, 2026 in Madrid, Spain."
       ],
-      "script": "england vs new zealand.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، England vs New Zealand LIVE: Nations Championship 2026 واللي بعده، England target historic All Blacks treble after finally clicking into gear وآخر حاجة، Live: All Blacks v England واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "real madrid vs deportivo alavés standings.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10-match winning run brought ... واللي بعده، Alaves shock Real Madrid as Bellingham sent off for diving وآخر حاجة، Licensable picture: SOCCER-SPAIN-RMA-ALA/ La Liga EA Sport match between Real Madrid CF... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "england vs new zealand.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "england vs new zealand",
-          "image": "trends/trend-2-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، England vs New Zealand LIVE: Nations Championship 2026",
-          "q": "England vs New Zealand LIVE: Nations Championship 2026",
+          "text": "real madrid vs deportivo alavés standings.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "real madrid vs deportivo alavés standings",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، England target historic All Blacks treble after finally clicking into gear",
-          "q": "England target historic All Blacks treble after finally clic",
+          "text": "بص يا صاحبي، Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10-match winning run brought ...",
+          "q": "Real Madrid 1-2 Alavés: Jude Bellingham sent off as hosts 10",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Live: All Blacks v England",
-          "q": "Live: All Blacks v England",
-          "image": "trends/trend-2-seg3.jpg"
+          "text": "واللي بعده، Alaves shock Real Madrid as Bellingham sent off for diving",
+          "q": "Alaves shock Real Madrid as Bellingham sent off for diving",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Licensable picture: SOCCER-SPAIN-RMA-ALA/ La Liga EA Sport match between Real Madrid CF...",
+          "q": "Licensable picture: SOCCER-SPAIN-RMA-ALA/ La Liga EA Sport m",
+          "image": null
         },
         {
           "role": "outro",
@@ -145,58 +115,37 @@
           "image": null
         }
       ],
-      "meta": "📌 england vs new zealand 🔥 تريند مصر\n\n#england #zealand #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [
-        "trends/trend-2-seg0.jpg",
-        "trends/trend-2-seg3.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/England_vs._New_Zealand_2015_%283%29_%28McCullum_further_cropped%29.jpg",
-          "license": "by",
-          "creator": "Ben Sutherland from Crystal Palace, London, UK"
-        },
-        {
-          "src": "https://live.staticflickr.com/766/22705139752_9745a14238_b.jpg",
-          "license": "pdm",
-          "creator": "Sam Droege"
-        }
-      ]
+      "meta": "📌 real madrid vs deportivo alavés standings 🔥 تريند مصر\n\n#real #madrid #deportivo #alavs #standings #تريند #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-2.mp3",
+      "images": [],
+      "credits": []
     },
     {
       "id": 3,
-      "title": "اقتصاد مصر",
-      "traffic": "500+",
+      "title": "نادي لومان ضد ليل",
+      "traffic": "100+",
       "headlines": [
-        "5 قطاعات تقود برنامج التحول الاقتصادي في مصر 2027-2030",
-        "نائب رئيس الوزراء من جامعة القاهرة: المواطن في قلب أولويات برنامج التحول الاقتصادي",
-        "حسين عيسى: حقوق العاملين خط أحمر في أي عملية لإعادة الهيكلة بالجهاز الإداري"
+        "Nhận định Le Mans vs Lille: Bản lĩnh sân khách được thử lửa",
+        "مشاهدة مباراة لومان وليل في الدوري الفرنسي.. بث مباشر"
       ],
-      "script": "اقتصاد مصر.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، 5 قطاعات تقود برنامج التحول الاقتصادي في مصر 2027-2030 واللي بعده، نائب رئيس الوزراء من جامعة القاهرة: المواطن في قلب أولويات برنامج التحول الاقتصادي وآخر حاجة، حسين عيسى: حقوق العاملين خط أحمر في أي عملية لإعادة الهيكلة بالجهاز الإداري واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "نادي لومان ضد ليل.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Nhận định Le Mans vs Lille: Bản lĩnh sân khách được thử lửa واللي بعده، مشاهدة مباراة لومان وليل في الدوري الفرنسي.. بث مباشر واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "اقتصاد مصر.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "اقتصاد مصر",
-          "image": "trends/trend-3-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، 5 قطاعات تقود برنامج التحول الاقتصادي في مصر 2027-2030",
-          "q": "5 قطاعات تقود برنامج التحول الاقتصادي في مصر 2027-2030",
+          "text": "نادي لومان ضد ليل.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "نادي لومان ضد ليل",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، نائب رئيس الوزراء من جامعة القاهرة: المواطن في قلب أولويات برنامج التحول الاقتصادي",
-          "q": "نائب رئيس الوزراء من جامعة القاهرة: المواطن في قلب أولويات ب",
+          "text": "بص يا صاحبي، Nhận định Le Mans vs Lille: Bản lĩnh sân khách được thử lửa",
+          "q": "Nhận định Le Mans vs Lille: Bản lĩnh sân khách được thử lửa",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، حسين عيسى: حقوق العاملين خط أحمر في أي عملية لإعادة الهيكلة بالجهاز الإداري",
-          "q": "حسين عيسى: حقوق العاملين خط أحمر في أي عملية لإعادة الهيكلة ",
+          "text": "واللي بعده، مشاهدة مباراة لومان وليل في الدوري الفرنسي.. بث مباشر",
+          "q": "مشاهدة مباراة لومان وليل في الدوري الفرنسي.. بث مباشر",
           "image": null
         },
         {
@@ -206,52 +155,44 @@
           "image": null
         }
       ],
-      "meta": "📌 اقتصاد مصر 🔥 تريند مصر\n\n#اقتصاد #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 نادي لومان ضد ليل 🔥 تريند مصر\n\n#نادي #لومان #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-3.mp3",
-      "images": [
-        "trends/trend-3-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Egyptian_camel_transport3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
-        }
-      ]
+      "images": [],
+      "credits": []
     },
     {
       "id": 4,
-      "title": "استون فيلا",
-      "traffic": "200+",
+      "title": "ligue 1",
+      "traffic": "100+",
       "headlines": [
-        "من كريستيانو رونالدو القادم إلى طريد أستون فيلا.. ماذا حدث لأليخاندرو جارناتشو؟",
-        "إيمري يشيد بموقف جارناتشو.. ويكشف حقيقة علاقتهما بعد تهميشه في أستون فيلا",
-        "غارناتشو على طاولة أندية روشن.. مستقبل غامض واهتمام سعودي"
+        "PSG 2-0 Lorient, Ligue 1 : Le PSG prend de l'avance",
+        "Paris Saint-Germain - FC Lorient. Les notes des Merlus : Mvogo sursollicité, Sylla entreprenant, Baldé maladroit",
+        "PSG : Ousmane Dembélé reprend les commandes de l’attaque parisienne"
       ],
-      "script": "استون فيلا.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، من كريستيانو رونالدو القادم إلى طريد أستون فيلا.. ماذا حدث لأليخاندرو جارناتشو؟ واللي بعده، إيمري يشيد بموقف جارناتشو.. ويكشف حقيقة علاقتهما بعد تهميشه في أستون فيلا وآخر حاجة، غارناتشو على طاولة أندية روشن.. مستقبل غامض واهتمام سعودي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "ligue 1.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، PSG 2-0 Lorient, Ligue 1 : Le PSG prend de l'avance واللي بعده، Paris Saint-Germain وآخر حاجة، PSG : Ousmane Dembélé reprend les commandes de l’attaque parisienne واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "استون فيلا.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "استون فيلا",
-          "image": "trends/trend-4-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، من كريستيانو رونالدو القادم إلى طريد أستون فيلا.. ماذا حدث لأليخاندرو جارناتشو؟",
-          "q": "من كريستيانو رونالدو القادم إلى طريد أستون فيلا.. ماذا حدث ل",
+          "text": "ligue 1.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "ligue 1",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، إيمري يشيد بموقف جارناتشو.. ويكشف حقيقة علاقتهما بعد تهميشه في أستون فيلا",
-          "q": "إيمري يشيد بموقف جارناتشو.. ويكشف حقيقة علاقتهما بعد تهميشه ",
+          "text": "بص يا صاحبي، PSG 2-0 Lorient, Ligue 1 : Le PSG prend de l'avance",
+          "q": "PSG 2-0 Lorient, Ligue 1 : Le PSG prend de l'avance",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، غارناتشو على طاولة أندية روشن.. مستقبل غامض واهتمام سعودي",
-          "q": "غارناتشو على طاولة أندية روشن.. مستقبل غامض واهتمام سعودي",
+          "text": "واللي بعده، Paris Saint-Germain",
+          "q": "Paris Saint-Germain",
+          "image": "trends/trend-4-seg2.jpg"
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، PSG : Ousmane Dembélé reprend les commandes de l’attaque parisienne",
+          "q": "PSG : Ousmane Dembélé reprend les commandes de l’attaque par",
           "image": null
         },
         {
@@ -261,16 +202,16 @@
           "image": null
         }
       ],
-      "meta": "📌 استون فيلا 🔥 تريند مصر\n\n#استون #فيلا #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 ligue 1 🔥 تريند مصر\n\n#ligue #تريند #الخامس #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-4.mp3",
       "images": [
-        "trends/trend-4-seg0.jpg"
+        "trends/trend-4-seg2.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Aston_Villa_3%E2%80%932_Brighton_%26_Hove_Albion_Women%27s_FA_Cup_5R.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
+          "src": "https://live.staticflickr.com/5616/15529308159_43d0c2e33a_b.jpg",
+          "license": "by-nc-nd",
+          "creator": "Christian Junker | Photography"
         }
       ]
     }
