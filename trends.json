@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-11-29T18:51:07.911617+00:00",
+  "generated_at": "2026-11-30T01:11:22.047992+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "weather tomorrow",
-      "traffic": "10000+",
+      "title": "7dogs",
+      "traffic": "100+",
       "headlines": [
-        "IMD forecast says rainfall and thunderstorms in TN and Keralam; Delhi may get showers on Dec...",
-        "Heavy rain likely in 10 TN districts today as northeast monsoon intensifies",
-        "Daily weather tracker: Water bodies begin freezing in Himalayas; dense fog and heavy rain alerts issued"
+        "\"7 Dogs\" to be released on a streaming platform next Friday",
+        "Saudi blockbuster 7 Dogs lands in China as cultural ties grow",
+        "Ahmed Ezz & Karim Abdel Aziz’s ‘7 Dogs’ Is Now Streaming on Netflix"
       ],
-      "script": "weather tomorrow.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، IMD forecast says rainfall and thunderstorms in TN and Keralam; Delhi may get showers o... واللي بعده، Heavy rain likely in 10 TN districts today as northeast monsoon intensifies وآخر حاجة، Daily weather tracker: Water bodies begin freezing in Himalayas; dense fog and heavy ra... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "7dogs.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، \"7 Dogs\" to be released on a streaming platform next Friday واللي بعده، Saudi blockbuster 7 Dogs lands in China as cultural ties grow وآخر حاجة، Ahmed Ezz & Karim Abdel Aziz’s ‘7 Dogs’ Is Now Streaming on Netflix واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "weather tomorrow.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "weather tomorrow",
+          "text": "7dogs.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "7dogs",
           "image": "trends/trend-0-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، IMD forecast says rainfall and thunderstorms in TN and Keralam; Delhi may get showers o...",
-          "q": "IMD forecast says rainfall and thunderstorms in TN and Keral",
+          "text": "بص يا صاحبي، \"7 Dogs\" to be released on a streaming platform next Friday",
+          "q": "\"7 Dogs\" to be released on a streaming platform next Friday",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Heavy rain likely in 10 TN districts today as northeast monsoon intensifies",
-          "q": "Heavy rain likely in 10 TN districts today as northeast mons",
+          "text": "واللي بعده، Saudi blockbuster 7 Dogs lands in China as cultural ties grow",
+          "q": "Saudi blockbuster 7 Dogs lands in China as cultural ties gro",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Daily weather tracker: Water bodies begin freezing in Himalayas; dense fog and heavy ra...",
-          "q": "Daily weather tracker: Water bodies begin freezing in Himala",
+          "text": "وآخر حاجة، Ahmed Ezz & Karim Abdel Aziz’s ‘7 Dogs’ Is Now Streaming on Netflix",
+          "q": "Ahmed Ezz & Karim Abdel Aziz’s ‘7 Dogs’ Is Now Streaming on ",
           "image": null
         },
         {
@@ -43,52 +43,52 @@
           "image": null
         }
       ],
-      "meta": "📌 weather tomorrow 🔥 تريند مصر\n\n#weather #tomorrow #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 7dogs 🔥 تريند مصر\n\n#7dogs #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
       "images": [
         "trends/trend-0-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/7912/32434001807_ffe6f68c3d_b.jpg",
-          "license": "cc0",
-          "creator": "Dennis S. Hurd"
+          "src": "https://live.staticflickr.com/4050/4526946087_b5ea6e28de.jpg",
+          "license": "by-nc-nd",
+          "creator": "janinsanfran"
         }
       ]
     },
     {
       "id": 1,
-      "title": "الطريق الدائري الأوسطي",
-      "traffic": "200+",
+      "title": "como 1907 vs juventus fc standings",
+      "traffic": "500+",
       "headlines": [
-        "اشتعال سيارة على الطريق الدائري الأوسطي باتجاه المعادي وحلوان",
-        "إنقاذ أسرة وسائق من النيران أعلى الطريق الأوسطي بمدينة 15 مايو",
-        "اشتعال سيارة بعد تجاوز الرصيف على الدائري الأوسطي بسبب الشبورة"
+        "Licensable picture: Serie A - Como v Juventus",
+        "Como punish Juventus as Soule double powers Roma in Serie A",
+        "Como-Juventus 3-0: Nico Paz and Douvikas overwhelm Spalletti, Juventus down to ten men after 5 minutes"
       ],
-      "script": "الطريق الدائري الأوسطي.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، اشتعال سيارة على الطريق الدائري الأوسطي باتجاه المعادي وحلوان واللي بعده، إنقاذ أسرة وسائق من النيران أعلى الطريق الأوسطي بمدينة 15 مايو وآخر حاجة، اشتعال سيارة بعد تجاوز الرصيف على الدائري الأوسطي بسبب الشبورة واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "como 1907 vs juventus fc standings.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Licensable picture: Serie A واللي بعده، Como punish Juventus as Soule double powers Roma in Serie A وآخر حاجة، Como-Juventus 3-0: Nico Paz and Douvikas overwhelm Spalletti, Juventus down to ten men ... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "الطريق الدائري الأوسطي.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "الطريق الدائري الأوسطي",
-          "image": "trends/trend-1-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، اشتعال سيارة على الطريق الدائري الأوسطي باتجاه المعادي وحلوان",
-          "q": "اشتعال سيارة على الطريق الدائري الأوسطي باتجاه المعادي وحلوا",
+          "text": "como 1907 vs juventus fc standings.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "como 1907 vs juventus fc standings",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، إنقاذ أسرة وسائق من النيران أعلى الطريق الأوسطي بمدينة 15 مايو",
-          "q": "إنقاذ أسرة وسائق من النيران أعلى الطريق الأوسطي بمدينة 15 ما",
+          "text": "بص يا صاحبي، Licensable picture: Serie A",
+          "q": "Licensable picture: Serie A",
+          "image": "trends/trend-1-seg1.jpg"
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، Como punish Juventus as Soule double powers Roma in Serie A",
+          "q": "Como punish Juventus as Soule double powers Roma in Serie A",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، اشتعال سيارة بعد تجاوز الرصيف على الدائري الأوسطي بسبب الشبورة",
-          "q": "اشتعال سيارة بعد تجاوز الرصيف على الدائري الأوسطي بسبب الشبو",
+          "text": "وآخر حاجة، Como-Juventus 3-0: Nico Paz and Douvikas overwhelm Spalletti, Juventus down to ten men ...",
+          "q": "Como-Juventus 3-0: Nico Paz and Douvikas overwhelm Spalletti",
           "image": null
         },
         {
@@ -98,52 +98,52 @@
           "image": null
         }
       ],
-      "meta": "📌 الطريق الدائري الأوسطي 🔥 تريند مصر\n\n#الطريق #الدائري #الأوسطي #تريند #التاني #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 como 1907 vs juventus fc standings 🔥 تريند مصر\n\n#como #1907 #juventus #standings #تريند #التاني #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-1.mp3",
       "images": [
-        "trends/trend-1-seg0.jpg"
+        "trends/trend-1-seg1.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/L.A._Ring%2C_Road_in_the_Village_of_Baldersbr%C3%B8nde_%28Winter_Day%29%2C_1912%2C_NG6658%2C_National_Gallery.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
+          "src": "https://live.staticflickr.com/8403/8609002451_19f008fbb0_b.jpg",
+          "license": "by",
+          "creator": "See-ming Lee (SML)"
         }
       ]
     },
     {
       "id": 2,
-      "title": "wetter morgen",
-      "traffic": "500+",
+      "title": "مشاهده مسلسل عنبر الموت",
+      "traffic": "100+",
       "headlines": [
-        "Eisregen: Wetterdienst warnt vor unwetterartigem Glatteis",
-        "Wetter in Bonn und der Region: Gefahr von überfrierender Nässe in höheren Lagen",
-        "Wetteraussichten: Erster Advent grau - Glättegefahr bis in die Nacht"
+        "من حكاية نرجس إلى عنبر الموت.. خريطة المسلسلات التي تصدرت قوائم المشاهدة في مصر خلال 2026",
+        "علي كلاي يتقدم المنافسة.. أبرز المسلسلات التي حققت مراكز متقدمة على واتش إت في 2026",
+        "الحدوتة المصري تكسب.. ما سر ارتباط الجمهور المصري بالمحتوى المحلي في معركة اشتراكات شاهد وواتش إت ونتفليكس؟"
       ],
-      "script": "wetter morgen.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Eisregen: Wetterdienst warnt vor unwetterartigem Glatteis واللي بعده، Wetter in Bonn und der Region: Gefahr von überfrierender Nässe in höheren Lagen وآخر حاجة، Wetteraussichten: Erster Advent grau واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "مشاهده مسلسل عنبر الموت.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، من حكاية نرجس إلى عنبر الموت.. خريطة المسلسلات التي تصدرت قوائم المشاهدة في مصر خلال 2026 واللي بعده، علي كلاي يتقدم المنافسة.. أبرز المسلسلات التي حققت مراكز متقدمة على واتش إت في 2026 وآخر حاجة، الحدوتة المصري تكسب.. ما سر ارتباط الجمهور المصري بالمحتوى المحلي في معركة اشتراكات شاه... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "wetter morgen.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "wetter morgen",
-          "image": "trends/trend-2-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Eisregen: Wetterdienst warnt vor unwetterartigem Glatteis",
-          "q": "Eisregen: Wetterdienst warnt vor unwetterartigem Glatteis",
+          "text": "مشاهده مسلسل عنبر الموت.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "مشاهده مسلسل عنبر الموت",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Wetter in Bonn und der Region: Gefahr von überfrierender Nässe in höheren Lagen",
-          "q": "Wetter in Bonn und der Region: Gefahr von überfrierender Näs",
+          "text": "بص يا صاحبي، من حكاية نرجس إلى عنبر الموت.. خريطة المسلسلات التي تصدرت قوائم المشاهدة في مصر خلال 2026",
+          "q": "من حكاية نرجس إلى عنبر الموت.. خريطة المسلسلات التي تصدرت قو",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Wetteraussichten: Erster Advent grau",
-          "q": "Wetteraussichten: Erster Advent grau",
+          "text": "واللي بعده، علي كلاي يتقدم المنافسة.. أبرز المسلسلات التي حققت مراكز متقدمة على واتش إت في 2026",
+          "q": "علي كلاي يتقدم المنافسة.. أبرز المسلسلات التي حققت مراكز متق",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، الحدوتة المصري تكسب.. ما سر ارتباط الجمهور المصري بالمحتوى المحلي في معركة اشتراكات شاه...",
+          "q": "الحدوتة المصري تكسب.. ما سر ارتباط الجمهور المصري بالمحتوى ا",
           "image": null
         },
         {
@@ -153,52 +153,44 @@
           "image": null
         }
       ],
-      "meta": "📌 wetter morgen 🔥 تريند مصر\n\n#wetter #morgen #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 مشاهده مسلسل عنبر الموت 🔥 تريند مصر\n\n#مشاهده #مسلسل #عنبر #الموت #تريند #التالت #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-2.mp3",
-      "images": [
-        "trends/trend-2-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://live.staticflickr.com/7337/27482451286_0f8171b86b_b.jpg",
-          "license": "by-nc",
-          "creator": "schneeengel 2.0"
-        }
-      ]
+      "images": [],
+      "credits": []
     },
     {
       "id": 3,
-      "title": "مال",
-      "traffic": "200+",
+      "title": "serie a",
+      "traffic": "100+",
       "headlines": [
-        "​بزيادة 22 مليار جنيه| البنك المركزي يعزز استثماراته في الشركات التابعة والشقيقة",
-        "أصول البنك المركزي المصري ترتفع إلى 6.75 تريليون جنيه بنهاية يونيو",
-        "ارتفاع مساهمات البنك المركزي في مؤسسات التمويل الدولية إلى 42.45 مليار جنيه بنهاية يونيو 2026 | أموال الغد"
+        "Juve, che sprofondo sul lago: gioca in 10 per 85’, il Como la affonda con Paz e Douvikas",
+        "Fabregas: \"Continuare a crescere senza mai perdere umiltà\"",
+        "Spalletti: «L'espulsione Kolo Muani? Ha qualche filo staccato, non si fa reazione così. Ma resta un professionista serissimo»"
       ],
-      "script": "مال.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، ​بزيادة 22 مليار جنيه| البنك المركزي يعزز استثماراته في الشركات التابعة والشقيقة واللي بعده، أصول البنك المركزي المصري ترتفع إلى 6.75 تريليون جنيه بنهاية يونيو وآخر حاجة، ارتفاع مساهمات البنك المركزي في مؤسسات التمويل الدولية إلى 42.45 مليار جنيه بنهاية يوني... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "serie a.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Juve, che sprofondo sul lago: gioca in 10 per 85’, il Como la affonda con Paz e Douvikas واللي بعده، Fabregas: \"Continuare a crescere senza mai perdere umiltà\" وآخر حاجة، Spalletti: «L'espulsione Kolo Muani? Ha qualche filo staccato, non si fa reazione così.... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "مال.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "مال",
+          "text": "serie a.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "serie a",
           "image": "trends/trend-3-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، ​بزيادة 22 مليار جنيه| البنك المركزي يعزز استثماراته في الشركات التابعة والشقيقة",
-          "q": "​بزيادة 22 مليار جنيه| البنك المركزي يعزز استثماراته في الشر",
+          "text": "بص يا صاحبي، Juve, che sprofondo sul lago: gioca in 10 per 85’, il Como la affonda con Paz e Douvikas",
+          "q": "Juve, che sprofondo sul lago: gioca in 10 per 85’, il Como l",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، أصول البنك المركزي المصري ترتفع إلى 6.75 تريليون جنيه بنهاية يونيو",
-          "q": "أصول البنك المركزي المصري ترتفع إلى 6.75 تريليون جنيه بنهاية",
+          "text": "واللي بعده، Fabregas: \"Continuare a crescere senza mai perdere umiltà\"",
+          "q": "Fabregas: \"Continuare a crescere senza mai perdere umiltà\"",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، ارتفاع مساهمات البنك المركزي في مؤسسات التمويل الدولية إلى 42.45 مليار جنيه بنهاية يوني...",
-          "q": "ارتفاع مساهمات البنك المركزي في مؤسسات التمويل الدولية إلى 4",
+          "text": "وآخر حاجة، Spalletti: «L'espulsione Kolo Muani? Ha qualche filo staccato, non si fa reazione così....",
+          "q": "Spalletti: «L'espulsione Kolo Muani? Ha qualche filo staccat",
           "image": null
         },
         {
@@ -208,52 +200,52 @@
           "image": null
         }
       ],
-      "meta": "📌 مال 🔥 تريند مصر\n\n#تريند #الرابع #النهارده #واسمع #الحكاية #صاحبي #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 serie a 🔥 تريند مصر\n\n#serie #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-3.mp3",
       "images": [
         "trends/trend-3-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/7447/11759207733_4603af8d8e.jpg",
-          "license": "by-nc-sa",
-          "creator": "ღ·AK-47ღ·™"
+          "src": "https://live.staticflickr.com/5452/18666753020_2e84f651b4_b.jpg",
+          "license": "by",
+          "creator": "@Tuncay"
         }
       ]
     },
     {
       "id": 4,
-      "title": "dortmund vs leverkusen",
+      "title": "عادل إمام",
       "traffic": "200+",
       "headlines": [
-        "Kurzfristiger BVB-Ausfall gegen Leverkusen: Auf diesen Kader setzt Kovac im Topspiel",
-        "Kurzpässe: Angriffslust trifft auf Defensiv-Bollwerk",
-        "Bundesliga heute live: Dortmund vs. Leverkusen im TV, Stream und Liveticker - alle Infos"
+        "\"زهايمر\" عادل إمام.. عودة الجدل بعد تصريحات خالد سرحان",
+        "هل يعاني عادل إمام من ألزهايمر؟ تصريحات جديدة تعيد الجدل",
+        "هل يعاني عادل إمام من ألزهايمر؟ تصريحات جديدة تعيد الجدل"
       ],
-      "script": "dortmund vs leverkusen.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Kurzfristiger BVB-Ausfall gegen Leverkusen: Auf diesen Kader setzt Kovac im Topspiel واللي بعده، Kurzpässe: Angriffslust trifft auf Defensiv-Bollwerk وآخر حاجة، Bundesliga heute live: Dortmund vs. Leverkusen im TV, Stream und Liveticker واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "عادل إمام.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، \"زهايمر\" عادل إمام.. عودة الجدل بعد تصريحات خالد سرحان واللي بعده، هل يعاني عادل إمام من ألزهايمر؟ تصريحات جديدة تعيد الجدل وآخر حاجة، هل يعاني عادل إمام من ألزهايمر؟ تصريحات جديدة تعيد الجدل واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "dortmund vs leverkusen.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "dortmund vs leverkusen",
+          "text": "عادل إمام.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "عادل إمام",
           "image": "trends/trend-4-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Kurzfristiger BVB-Ausfall gegen Leverkusen: Auf diesen Kader setzt Kovac im Topspiel",
-          "q": "Kurzfristiger BVB-Ausfall gegen Leverkusen: Auf diesen Kader",
+          "text": "بص يا صاحبي، \"زهايمر\" عادل إمام.. عودة الجدل بعد تصريحات خالد سرحان",
+          "q": "\"زهايمر\" عادل إمام.. عودة الجدل بعد تصريحات خالد سرحان",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Kurzpässe: Angriffslust trifft auf Defensiv-Bollwerk",
-          "q": "Kurzpässe: Angriffslust trifft auf Defensiv-Bollwerk",
+          "text": "واللي بعده، هل يعاني عادل إمام من ألزهايمر؟ تصريحات جديدة تعيد الجدل",
+          "q": "هل يعاني عادل إمام من ألزهايمر؟ تصريحات جديدة تعيد الجدل",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Bundesliga heute live: Dortmund vs. Leverkusen im TV, Stream und Liveticker",
-          "q": "Bundesliga heute live: Dortmund vs. Leverkusen im TV, Stream",
+          "text": "وآخر حاجة، هل يعاني عادل إمام من ألزهايمر؟ تصريحات جديدة تعيد الجدل",
+          "q": "هل يعاني عادل إمام من ألزهايمر؟ تصريحات جديدة تعيد الجدل",
           "image": null
         },
         {
@@ -263,16 +255,16 @@
           "image": null
         }
       ],
-      "meta": "📌 dortmund vs leverkusen 🔥 تريند مصر\n\n#dortmund #leverkusen #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 عادل إمام 🔥 تريند مصر\n\n#عادل #إمام #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-4.mp3",
       "images": [
         "trends/trend-4-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/2017083201424_2017-03-24_Fussball_U21_Deutschland_vs_England_-_Sven_-_1D_X_-_0196_-_DV3P6522_-_Holgate.jpg",
-          "license": "by-sa",
-          "creator": "Sven Mandel"
+          "src": "https://live.staticflickr.com/2601/4098131020_ee8510ec97_b.jpg",
+          "license": "by",
+          "creator": "D@LY3D"
         }
       ]
     }
