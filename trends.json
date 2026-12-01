@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-11-30T19:06:10.962442+00:00",
+  "generated_at": "2026-12-01T01:37:39.253460+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "wetter morgen",
+      "title": "مسلسل عنبر الموت الحلقة 3",
       "traffic": "200+",
       "headlines": [
-        "Dichter Nebel im Emsland und in der Grafschaft Bentheim möglich: Autofahrer sollten vorsichtig sein",
-        "Für die Stadt Duisburg, die Stadt Oberhausen und weitere Gebiete: Warnung vor Nebel",
-        "Nebelwarnung heute: Wo der DWD vor dichtem Nebel warnt und wie es am Dienstag weitergeht"
+        "مسلسل عنبر الموت- ما هي الحقنة القاتلة؟ \"فيديوجرافيك\"",
+        "\"عنبر الموت\" يثير الجدل.. بين غضب التمريض ودفاع صناع الدراما",
+        "منة شلبي تعيد قضية ممرضة الإسكندرية للأضواء.. ومحامي عايدة يكشف مفاجآت \"عنبر الموت\""
       ],
-      "script": "wetter morgen.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Dichter Nebel im Emsland und in der Grafschaft Bentheim möglich: Autofahrer sollten vor... واللي بعده، Für die Stadt Duisburg, die Stadt Oberhausen und weitere Gebiete: Warnung vor Nebel وآخر حاجة، Nebelwarnung heute: Wo der DWD vor dichtem Nebel warnt und wie es am Dienstag weitergeht واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "مسلسل عنبر الموت الحلقة 3.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، مسلسل عنبر الموت- ما هي الحقنة القاتلة؟ \"فيديوجرافيك\" واللي بعده، \"عنبر الموت\" يثير الجدل.. بين غضب التمريض ودفاع صناع الدراما وآخر حاجة، منة شلبي تعيد قضية ممرضة الإسكندرية للأضواء.. ومحامي عايدة يكشف مفاجآت \"عنبر الموت\" واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "wetter morgen.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "wetter morgen",
-          "image": "trends/trend-0-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Dichter Nebel im Emsland und in der Grafschaft Bentheim möglich: Autofahrer sollten vor...",
-          "q": "Dichter Nebel im Emsland und in der Grafschaft Bentheim mögl",
+          "text": "مسلسل عنبر الموت الحلقة 3.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "مسلسل عنبر الموت الحلقة 3",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Für die Stadt Duisburg, die Stadt Oberhausen und weitere Gebiete: Warnung vor Nebel",
-          "q": "Für die Stadt Duisburg, die Stadt Oberhausen und weitere Geb",
+          "text": "بص يا صاحبي، مسلسل عنبر الموت- ما هي الحقنة القاتلة؟ \"فيديوجرافيك\"",
+          "q": "مسلسل عنبر الموت- ما هي الحقنة القاتلة؟ \"فيديوجرافيك\"",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Nebelwarnung heute: Wo der DWD vor dichtem Nebel warnt und wie es am Dienstag weitergeht",
-          "q": "Nebelwarnung heute: Wo der DWD vor dichtem Nebel warnt und w",
+          "text": "واللي بعده، \"عنبر الموت\" يثير الجدل.. بين غضب التمريض ودفاع صناع الدراما",
+          "q": "\"عنبر الموت\" يثير الجدل.. بين غضب التمريض ودفاع صناع الدراما",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، منة شلبي تعيد قضية ممرضة الإسكندرية للأضواء.. ومحامي عايدة يكشف مفاجآت \"عنبر الموت\"",
+          "q": "منة شلبي تعيد قضية ممرضة الإسكندرية للأضواء.. ومحامي عايدة ي",
           "image": null
         },
         {
@@ -43,52 +43,44 @@
           "image": null
         }
       ],
-      "meta": "📌 wetter morgen 🔥 تريند مصر\n\n#wetter #morgen #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [
-        "trends/trend-0-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://live.staticflickr.com/7337/27482451286_0f8171b86b_b.jpg",
-          "license": "by-nc",
-          "creator": "schneeengel 2.0"
-        }
-      ]
+      "meta": "📌 مسلسل عنبر الموت الحلقة 3 🔥 تريند مصر\n\n#مسلسل #عنبر #الموت #الحلقة #تريند #الأول #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-0.mp3",
+      "images": [],
+      "credits": []
     },
     {
       "id": 1,
-      "title": "غلطة سراي",
-      "traffic": "500+",
+      "title": "2026",
+      "traffic": "200+",
       "headlines": [
-        "محمد صلاح ينتظر هدية بشكتاش ضد جالاتا سراي الليلة فى سباق الدوري التركي",
-        "غلطة سراي أمام الديربي: أوسيمين في مهب الغياب ومستقبل الهجوم على المحك",
-        "ايطاليانو وأوكان بوروك وجهاً لوجه لأول مرة في مباراة رسمية"
+        "صرف معاشات ديسمبر 2026 بالزيادة غدا.. اعرف المنافذ المتاحة",
+        "قرار رسمي يسعد الملايين.. مفاجأة تنتظر أصحاب المعاشات تدخل حيز التنفيذ يناير المقبل (التفاصيل الكاملة)",
+        "احذر قبل قبض معاش ديسمبر.. أمران قد يؤديان إلى وقف الصرف نهائيًا"
       ],
-      "script": "غلطة سراي.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، محمد صلاح ينتظر هدية بشكتاش ضد جالاتا سراي الليلة فى سباق الدوري التركي واللي بعده، غلطة سراي أمام الديربي: أوسيمين في مهب الغياب ومستقبل الهجوم على المحك وآخر حاجة، ايطاليانو وأوكان بوروك وجهاً لوجه لأول مرة في مباراة رسمية واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "2026.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، صرف معاشات ديسمبر 2026 بالزيادة غدا.. اعرف المنافذ المتاحة واللي بعده، قرار رسمي يسعد الملايين.. مفاجأة تنتظر أصحاب المعاشات تدخل حيز التنفيذ يناير المقبل (ال... وآخر حاجة، احذر قبل قبض معاش ديسمبر.. أمران قد يؤديان إلى وقف الصرف نهائيًا واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "غلطة سراي.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "غلطة سراي",
+          "text": "2026.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "2026",
           "image": "trends/trend-1-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، محمد صلاح ينتظر هدية بشكتاش ضد جالاتا سراي الليلة فى سباق الدوري التركي",
-          "q": "محمد صلاح ينتظر هدية بشكتاش ضد جالاتا سراي الليلة فى سباق ال",
+          "text": "بص يا صاحبي، صرف معاشات ديسمبر 2026 بالزيادة غدا.. اعرف المنافذ المتاحة",
+          "q": "صرف معاشات ديسمبر 2026 بالزيادة غدا.. اعرف المنافذ المتاحة",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، غلطة سراي أمام الديربي: أوسيمين في مهب الغياب ومستقبل الهجوم على المحك",
-          "q": "غلطة سراي أمام الديربي: أوسيمين في مهب الغياب ومستقبل الهجوم",
+          "text": "واللي بعده، قرار رسمي يسعد الملايين.. مفاجأة تنتظر أصحاب المعاشات تدخل حيز التنفيذ يناير المقبل (ال...",
+          "q": "قرار رسمي يسعد الملايين.. مفاجأة تنتظر أصحاب المعاشات تدخل ح",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، ايطاليانو وأوكان بوروك وجهاً لوجه لأول مرة في مباراة رسمية",
-          "q": "ايطاليانو وأوكان بوروك وجهاً لوجه لأول مرة في مباراة رسمية",
+          "text": "وآخر حاجة، احذر قبل قبض معاش ديسمبر.. أمران قد يؤديان إلى وقف الصرف نهائيًا",
+          "q": "احذر قبل قبض معاش ديسمبر.. أمران قد يؤديان إلى وقف الصرف نها",
           "image": null
         },
         {
@@ -98,52 +90,52 @@
           "image": null
         }
       ],
-      "meta": "📌 غلطة سراي 🔥 تريند مصر\n\n#غلطة #سراي #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 2026 🔥 تريند مصر\n\n#2026 #تريند #التاني #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-1.mp3",
       "images": [
         "trends/trend-1-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Galatasaray_-_%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D8%B1%D8%A7%D9%8A%D8%A7_-_%D8%BA%D9%84%D8%B7%D8%A9_%D8%B3%D8%B1%D8%A7%D9%8A.jpg",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Spain_World_Cup_Winners_Argentina_v_Spain_19_July_2026-1.jpg",
           "license": "by-sa",
-          "creator": "Sami Mlouhi"
+          "creator": "Bryan Berlin"
         }
       ]
     },
     {
       "id": 2,
-      "title": "lecce vs atalanta",
+      "title": "محمود حجازي",
       "traffic": "100+",
       "headlines": [
-        "Preview: Lecce vs Atalanta BC - prediction, team news, lineups",
-        "November 30, 2026: US Lecce vs Atalanta BC Soccer Prediction Market",
-        "Serie A Liveblog: Lecce vs. Atalanta and Cagliari vs. Milan"
+        "القبض على الفنان محمود حجازي.. ما التفاصيل؟",
+        "مصدر أمني يكشف تفاصيل القبض على الفنان محمود حجازي بأكتوبر",
+        "حقيقة القبض على محمود حجازي.. الفنان يوضح"
       ],
-      "script": "lecce vs atalanta.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Preview: Lecce vs Atalanta BC واللي بعده، November 30, 2026: US Lecce vs Atalanta BC Soccer Prediction Market وآخر حاجة، Serie A Liveblog: Lecce vs. Atalanta and Cagliari vs. Milan واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "محمود حجازي.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، القبض على الفنان محمود حجازي.. ما التفاصيل؟ واللي بعده، مصدر أمني يكشف تفاصيل القبض على الفنان محمود حجازي بأكتوبر وآخر حاجة، حقيقة القبض على محمود حجازي.. الفنان يوضح واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "lecce vs atalanta.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "lecce vs atalanta",
+          "text": "محمود حجازي.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "محمود حجازي",
           "image": "trends/trend-2-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Preview: Lecce vs Atalanta BC",
-          "q": "Preview: Lecce vs Atalanta BC",
+          "text": "بص يا صاحبي، القبض على الفنان محمود حجازي.. ما التفاصيل؟",
+          "q": "القبض على الفنان محمود حجازي.. ما التفاصيل؟",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، November 30, 2026: US Lecce vs Atalanta BC Soccer Prediction Market",
-          "q": "November 30, 2026: US Lecce vs Atalanta BC Soccer Prediction",
+          "text": "واللي بعده، مصدر أمني يكشف تفاصيل القبض على الفنان محمود حجازي بأكتوبر",
+          "q": "مصدر أمني يكشف تفاصيل القبض على الفنان محمود حجازي بأكتوبر",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Serie A Liveblog: Lecce vs. Atalanta and Cagliari vs. Milan",
-          "q": "Serie A Liveblog: Lecce vs. Atalanta and Cagliari vs. Milan",
+          "text": "وآخر حاجة، حقيقة القبض على محمود حجازي.. الفنان يوضح",
+          "q": "حقيقة القبض على محمود حجازي.. الفنان يوضح",
           "image": null
         },
         {
@@ -153,52 +145,107 @@
           "image": null
         }
       ],
-      "meta": "📌 lecce vs atalanta 🔥 تريند مصر\n\n#lecce #atalanta #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 محمود حجازي 🔥 تريند مصر\n\n#محمود #حجازي #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-2.mp3",
       "images": [
         "trends/trend-2-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Azione_Lecce_Atalanta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D9%81%D9%87%D9%85%D9%8A_%D8%AD%D8%AC%D8%A7%D8%B2%D9%8A.jpg",
+          "license": "by-sa",
+          "creator": "Ayman dhū alghiná"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "ستانكوفيتش",
+      "traffic": "100+",
+      "headlines": [
+        "دون توقيع.. مصدر يكشف ليلا كورة تفاصيل تسوية الشرط الجزائي بين الأهلي وعموتة",
+        "3 سيناريوهات لاختيار المدير الفني للأهلي.. الأجنبي وكولر وقمصان أبرز المرشحين",
+        "خبر في الجول – ستانكوفيتش ضمن الأسماء المرشحة لتدريب الأهلي"
+      ],
+      "script": "ستانكوفيتش.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، دون توقيع.. مصدر يكشف ليلا كورة تفاصيل تسوية الشرط الجزائي بين الأهلي وعموتة واللي بعده، 3 سيناريوهات لاختيار المدير الفني للأهلي.. الأجنبي وكولر وقمصان أبرز المرشحين وآخر حاجة، خبر في الجول – ستانكوفيتش ضمن الأسماء المرشحة لتدريب الأهلي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "ستانكوفيتش.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "ستانكوفيتش",
+          "image": "trends/trend-3-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، دون توقيع.. مصدر يكشف ليلا كورة تفاصيل تسوية الشرط الجزائي بين الأهلي وعموتة",
+          "q": "دون توقيع.. مصدر يكشف ليلا كورة تفاصيل تسوية الشرط الجزائي ب",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، 3 سيناريوهات لاختيار المدير الفني للأهلي.. الأجنبي وكولر وقمصان أبرز المرشحين",
+          "q": "3 سيناريوهات لاختيار المدير الفني للأهلي.. الأجنبي وكولر وقم",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، خبر في الجول – ستانكوفيتش ضمن الأسماء المرشحة لتدريب الأهلي",
+          "q": "خبر في الجول – ستانكوفيتش ضمن الأسماء المرشحة لتدريب الأهلي",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 ستانكوفيتش 🔥 تريند مصر\n\n#ستانكوفيتش #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-3.mp3",
+      "images": [
+        "trends/trend-3-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Dejan_Stankovic_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
           "license": "commons",
           "creator": ""
         }
       ]
     },
     {
-      "id": 3,
-      "title": "beşiktaş vs galatasaray",
-      "traffic": "1000+",
+      "id": 4,
+      "title": "chess",
+      "traffic": "200+",
       "headlines": [
-        "Galatasaray Spor Kulübü’nün Beşiktaş Karşısındaki İlk 11’i ve Yedekleri Açıklandı",
-        "Sergen Yalçın Dolmabahçe’de! - A Spor",
-        "Doğan Alemdar'dan derbi sözleri ve taraftara mesaj"
+        "FIDE World Championship 2026 Game 6: Sindarov Wins Brilliancy With Black, Takes 2-Point Lead",
+        "Sindarov puts world chess title match in chokehold with second win over Gukesh",
+        "Daniel King goes over the first decisive game of the match in Geneva"
       ],
-      "script": "beşiktaş vs galatasaray.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Galatasaray Spor Kulübü’nün Beşiktaş Karşısındaki İlk 11’i ve Yedekleri Açıklandı واللي بعده، Sergen Yalçın Dolmabahçe’de! وآخر حاجة، Doğan Alemdar'dan derbi sözleri ve taraftara mesaj واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "chess.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، FIDE World Championship 2026 Game 6: Sindarov Wins Brilliancy With Black, Takes 2-Point... واللي بعده، Sindarov puts world chess title match in chokehold with second win over Gukesh وآخر حاجة، Daniel King goes over the first decisive game of the match in Geneva واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "beşiktaş vs galatasaray.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "beşiktaş vs galatasaray",
-          "image": "trends/trend-3-seg0.jpg"
+          "text": "chess.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "chess",
+          "image": "trends/trend-4-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Galatasaray Spor Kulübü’nün Beşiktaş Karşısındaki İlk 11’i ve Yedekleri Açıklandı",
-          "q": "Galatasaray Spor Kulübü’nün Beşiktaş Karşısındaki İlk 11’i v",
+          "text": "بص يا صاحبي، FIDE World Championship 2026 Game 6: Sindarov Wins Brilliancy With Black, Takes 2-Point...",
+          "q": "FIDE World Championship 2026 Game 6: Sindarov Wins Brillianc",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Sergen Yalçın Dolmabahçe’de!",
-          "q": "Sergen Yalçın Dolmabahçe’de!",
+          "text": "واللي بعده، Sindarov puts world chess title match in chokehold with second win over Gukesh",
+          "q": "Sindarov puts world chess title match in chokehold with seco",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Doğan Alemdar'dan derbi sözleri ve taraftara mesaj",
-          "q": "Doğan Alemdar'dan derbi sözleri ve taraftara mesaj",
+          "text": "وآخر حاجة، Daniel King goes over the first decisive game of the match in Geneva",
+          "q": "Daniel King goes over the first decisive game of the match i",
           "image": null
         },
         {
@@ -208,65 +255,18 @@
           "image": null
         }
       ],
-      "meta": "📌 beşiktaş vs galatasaray 🔥 تريند مصر\n\n#beikta #galatasaray #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 chess 🔥 تريند مصر\n\n#chess #تريند #الخامس #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-4.mp3",
       "images": [
-        "trends/trend-3-seg0.jpg"
+        "trends/trend-4-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/3/34/AUT_vs._TUR_2016-03-29_%28001%29.jpg",
-          "license": "by-sa",
-          "creator": "Steindy (talk) 17:20, 30 March 2016 (UTC)"
+          "src": "https://live.staticflickr.com/2793/4270300276_087b43b575_b.jpg",
+          "license": "by-nd",
+          "creator": "Darien Library"
         }
       ]
-    },
-    {
-      "id": 4,
-      "title": "ليتشي ضد أتالانتا",
-      "traffic": "500+",
-      "headlines": [
-        "ما القنوات الناقلة لمباراة ليتشي وأتالانتا في الدوري الإيطالي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟",
-        "توقعات مباراة ليتشي ضد أتالانتا: يسعى الفريق المضيف للعودة إلى سكة الانتصارات.",
-        "الدوري الإيطالي، أتالانتا يتقدم على ليتشي 2-1 في الشوط الأول"
-      ],
-      "script": "ليتشي ضد أتالانتا.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، ما القنوات الناقلة لمباراة ليتشي وأتالانتا في الدوري الإيطالي 2026-2027؟ وكيف تشاهدها ع... واللي بعده، توقعات مباراة ليتشي ضد أتالانتا: يسعى الفريق المضيف للعودة إلى سكة الانتصارات. وآخر حاجة، الدوري الإيطالي، أتالانتا يتقدم على ليتشي 2-1 في الشوط الأول واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "ليتشي ضد أتالانتا.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "ليتشي ضد أتالانتا",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، ما القنوات الناقلة لمباراة ليتشي وأتالانتا في الدوري الإيطالي 2026-2027؟ وكيف تشاهدها ع...",
-          "q": "ما القنوات الناقلة لمباراة ليتشي وأتالانتا في الدوري الإيطال",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، توقعات مباراة ليتشي ضد أتالانتا: يسعى الفريق المضيف للعودة إلى سكة الانتصارات.",
-          "q": "توقعات مباراة ليتشي ضد أتالانتا: يسعى الفريق المضيف للعودة إ",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، الدوري الإيطالي، أتالانتا يتقدم على ليتشي 2-1 في الشوط الأول",
-          "q": "الدوري الإيطالي، أتالانتا يتقدم على ليتشي 2-1 في الشوط الأول",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 ليتشي ضد أتالانتا 🔥 تريند مصر\n\n#ليتشي #أتالانتا #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [],
-      "credits": []
     }
   ]
 }
