@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-01T19:57:49.279917+00:00",
+  "generated_at": "2026-12-02T01:58:46.118114+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "سبيكة ذهب",
-      "traffic": "200+",
+      "title": "chuck schumer",
+      "traffic": "100+",
       "headlines": [
-        "انخفاض عيار 24.. كم تسجل أسعار سبائك الذهب اليوم؟",
-        "أسعار الذهب اليوم الثلاثاء 1 ديسمبر 2026 في مصر",
-        "مباشر | تراجع طفيف بأسعار الذهب في مصر مع منتصف تعاملات اليوم الخميس"
+        "Democrats pick Chuck Schumer for Senate leader despite progressive challenge",
+        "Chuck Schumer wins reelection to lead Senate Democrats despite calls for change",
+        "Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen"
       ],
-      "script": "سبيكة ذهب.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، انخفاض عيار 24.. كم تسجل أسعار سبائك الذهب اليوم؟ واللي بعده، أسعار الذهب اليوم الثلاثاء 1 ديسمبر 2026 في مصر وآخر حاجة، مباشر واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "chuck schumer.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Democrats pick Chuck Schumer for Senate leader despite progressive challenge واللي بعده، Chuck Schumer wins reelection to lead Senate Democrats despite calls for change وآخر حاجة، Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "سبيكة ذهب.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "سبيكة ذهب",
+          "text": "chuck schumer.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "chuck schumer",
           "image": "trends/trend-0-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، انخفاض عيار 24.. كم تسجل أسعار سبائك الذهب اليوم؟",
-          "q": "انخفاض عيار 24.. كم تسجل أسعار سبائك الذهب اليوم؟",
+          "text": "بص يا صاحبي، Democrats pick Chuck Schumer for Senate leader despite progressive challenge",
+          "q": "Democrats pick Chuck Schumer for Senate leader despite progr",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، أسعار الذهب اليوم الثلاثاء 1 ديسمبر 2026 في مصر",
-          "q": "أسعار الذهب اليوم الثلاثاء 1 ديسمبر 2026 في مصر",
+          "text": "واللي بعده، Chuck Schumer wins reelection to lead Senate Democrats despite calls for change",
+          "q": "Chuck Schumer wins reelection to lead Senate Democrats despi",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، مباشر",
-          "q": "مباشر",
-          "image": "trends/trend-0-seg3.jpg"
+          "text": "وآخر حاجة، Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen",
+          "q": "Chuck Schumer Elected Senate Majority Leader, Defeating Chri",
+          "image": null
         },
         {
           "role": "outro",
@@ -43,58 +43,52 @@
           "image": null
         }
       ],
-      "meta": "📌 سبيكة ذهب 🔥 تريند مصر\n\n#سبيكة #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 chuck schumer 🔥 تريند مصر\n\n#chuck #schumer #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
       "images": [
-        "trends/trend-0-seg0.jpg",
-        "trends/trend-0-seg3.jpg"
+        "trends/trend-0-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Gold_Ingots_on_white_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
-        },
-        {
-          "src": "https://live.staticflickr.com/260/18680652091_7705aab361.jpg",
-          "license": "by-nd",
-          "creator": "Vnavn Studio"
+          "src": "https://live.staticflickr.com/8696/16980883140_a6bce5c8a9.jpg",
+          "license": "by",
+          "creator": "DonkeyHotey"
         }
       ]
     },
     {
       "id": 1,
-      "title": "بيت بابا",
+      "title": "إيشا أمباني",
       "traffic": "100+",
       "headlines": [
-        "انتصار: \"بيت بابا\" يطرح رسالة تربوية",
-        "فيديو| أجواء مبهجة في البرومو الرسمي لمسلسل بيت بابا 2",
-        "منها \"بيت بابا 2\" و\"سكرة الحب\" و\"عالم افتراضي\".. 5 مسلسلات ينتظر الجمهور عرضها في ديسمبر"
+        "فستان مرصّع بـ 190 قيراطًا من الماس.. ابنة ملياردير هندي تخطف الأضواء في الدوحة",
+        "ناقد موضة يكشف أجمل إطلالات النجمات في حفل Fashion Trust Arabia 2026",
+        "ديفيد بيكهام بلقطة عفوية مع إيشا أمباني في قطر.. ونجوم هوليوود والعرب يجتمعون بحفل جوائز فاشن ترست أرابيا 2026"
       ],
-      "script": "بيت بابا.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، انتصار: \"بيت بابا\" يطرح رسالة تربوية واللي بعده، فيديو| أجواء مبهجة في البرومو الرسمي لمسلسل بيت بابا 2 وآخر حاجة، منها \"بيت بابا 2\" و\"سكرة الحب\" و\"عالم افتراضي\".. 5 مسلسلات ينتظر الجمهور عرضها في ديسمبر واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "إيشا أمباني.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، فستان مرصّع بـ 190 قيراطًا من الماس.. ابنة ملياردير هندي تخطف الأضواء في الدوحة واللي بعده، ناقد موضة يكشف أجمل إطلالات النجمات في حفل Fashion Trust Arabia 2026 وآخر حاجة، ديفيد بيكهام بلقطة عفوية مع إيشا أمباني في قطر.. ونجوم هوليوود والعرب يجتمعون بحفل جوائ... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "بيت بابا.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "بيت بابا",
-          "image": "trends/trend-1-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، انتصار: \"بيت بابا\" يطرح رسالة تربوية",
-          "q": "انتصار: \"بيت بابا\" يطرح رسالة تربوية",
+          "text": "إيشا أمباني.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "إيشا أمباني",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، فيديو| أجواء مبهجة في البرومو الرسمي لمسلسل بيت بابا 2",
-          "q": "فيديو| أجواء مبهجة في البرومو الرسمي لمسلسل بيت بابا 2",
+          "text": "بص يا صاحبي، فستان مرصّع بـ 190 قيراطًا من الماس.. ابنة ملياردير هندي تخطف الأضواء في الدوحة",
+          "q": "فستان مرصّع بـ 190 قيراطًا من الماس.. ابنة ملياردير هندي تخط",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، منها \"بيت بابا 2\" و\"سكرة الحب\" و\"عالم افتراضي\".. 5 مسلسلات ينتظر الجمهور عرضها في ديسمبر",
-          "q": "منها \"بيت بابا 2\" و\"سكرة الحب\" و\"عالم افتراضي\".. 5 مسلسلات ي",
+          "text": "واللي بعده، ناقد موضة يكشف أجمل إطلالات النجمات في حفل Fashion Trust Arabia 2026",
+          "q": "ناقد موضة يكشف أجمل إطلالات النجمات في حفل Fashion Trust Ara",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، ديفيد بيكهام بلقطة عفوية مع إيشا أمباني في قطر.. ونجوم هوليوود والعرب يجتمعون بحفل جوائ...",
+          "q": "ديفيد بيكهام بلقطة عفوية مع إيشا أمباني في قطر.. ونجوم هوليو",
           "image": null
         },
         {
@@ -104,99 +98,99 @@
           "image": null
         }
       ],
-      "meta": "📌 بيت بابا 🔥 تريند مصر\n\n#بابا #تريند #التاني #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 إيشا أمباني 🔥 تريند مصر\n\n#إيشا #أمباني #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-1.mp3",
+      "images": [],
+      "credits": []
+    },
+    {
+      "id": 2,
+      "title": "warren buffett",
+      "traffic": "1000+",
+      "headlines": [
+        "Warren Buffett's son Peter didn't know his dad was a billionaire until his 20s—he found out from a rich list",
+        "Then and now: Warren Buffett's America in 1956",
+        "Obama on Buffett: Grateful for His Example"
+      ],
+      "script": "warren buffett.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Warren Buffett's son Peter didn't know his dad was a billionaire until his 20s—he found... واللي بعده، Then and now: Warren Buffett's America in 1956 وآخر حاجة، Obama on Buffett: Grateful for His Example واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "warren buffett.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "warren buffett",
+          "image": "trends/trend-2-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Warren Buffett's son Peter didn't know his dad was a billionaire until his 20s—he found...",
+          "q": "Warren Buffett's son Peter didn't know his dad was a billion",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، Then and now: Warren Buffett's America in 1956",
+          "q": "Then and now: Warren Buffett's America in 1956",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Obama on Buffett: Grateful for His Example",
+          "q": "Obama on Buffett: Grateful for His Example",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 warren buffett 🔥 تريند مصر\n\n#warren #buffett #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-2.mp3",
       "images": [
-        "trends/trend-1-seg0.jpg"
+        "trends/trend-2-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Haji_Baba_002.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
+          "src": "https://live.staticflickr.com/7094/6860062736_d2f0540a5a_b.jpg",
+          "license": "by-sa",
+          "creator": "FunGi_ (Trading)"
         }
       ]
     },
     {
-      "id": 2,
-      "title": "inter vs genoa",
-      "traffic": "200+",
-      "headlines": [
-        "Thuram's nine-game home run lifts Inter 11 points clear of Juventus -",
-        "Inter vs Genoa: Coppa Italia Preview and Betting Tips",
-        "Inter, Stankovic gets his chance: what could happen in the winter transfer window"
-      ],
-      "script": "inter vs genoa.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Thuram's nine-game home run lifts Inter 11 points clear of Juventus - واللي بعده، Inter vs Genoa: Coppa Italia Preview and Betting Tips وآخر حاجة، Inter, Stankovic gets his chance: what could happen in the winter transfer window واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "inter vs genoa.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "inter vs genoa",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Thuram's nine-game home run lifts Inter 11 points clear of Juventus -",
-          "q": "Thuram's nine-game home run lifts Inter 11 points clear of J",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، Inter vs Genoa: Coppa Italia Preview and Betting Tips",
-          "q": "Inter vs Genoa: Coppa Italia Preview and Betting Tips",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Inter, Stankovic gets his chance: what could happen in the winter transfer window",
-          "q": "Inter, Stankovic gets his chance: what could happen in the w",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 inter vs genoa 🔥 تريند مصر\n\n#inter #genoa #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-2.mp3",
-      "images": [],
-      "credits": []
-    },
-    {
       "id": 3,
-      "title": "مباراة بيراميدز اليوم",
-      "traffic": "100+",
+      "title": "قرار جمهوري",
+      "traffic": "5000+",
       "headlines": [
-        "بيراميدز يواصل سلسلة انتصاراته على حساب المغرب الفاسي",
-        "\"هذه فاس وليست الوداد\".. كواليس مشادة موكوينا والمعد البدني للفريق المغربي",
-        "موكوينا: لا أهتم بالأرقام القياسية.. وهذا سبب غياب لاشين والكرتي"
+        "قرار جمهوري بتشكيل لجنة للوقاية من الفساد وتحديد اختصاصاتها",
+        "اعتبارًا من اليوم الأربعاء.. 4 قرارات جديدة من الرئيس السيسي تدخل حيز التنفيذ",
+        "قرار جمهوري بتشكيل لجنة الوقاية من الفساد وتحديد اختصاصاتها"
       ],
-      "script": "مباراة بيراميدز اليوم.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، بيراميدز يواصل سلسلة انتصاراته على حساب المغرب الفاسي واللي بعده، \"هذه فاس وليست الوداد\".. كواليس مشادة موكوينا والمعد البدني للفريق المغربي وآخر حاجة، موكوينا: لا أهتم بالأرقام القياسية.. وهذا سبب غياب لاشين والكرتي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "قرار جمهوري.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، قرار جمهوري بتشكيل لجنة للوقاية من الفساد وتحديد اختصاصاتها واللي بعده، اعتبارًا من اليوم الأربعاء.. 4 قرارات جديدة من الرئيس السيسي تدخل حيز التنفيذ وآخر حاجة، قرار جمهوري بتشكيل لجنة الوقاية من الفساد وتحديد اختصاصاتها واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "مباراة بيراميدز اليوم.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "مباراة بيراميدز اليوم",
+          "text": "قرار جمهوري.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "قرار جمهوري",
+          "image": "trends/trend-3-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، قرار جمهوري بتشكيل لجنة للوقاية من الفساد وتحديد اختصاصاتها",
+          "q": "قرار جمهوري بتشكيل لجنة للوقاية من الفساد وتحديد اختصاصاتها",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، بيراميدز يواصل سلسلة انتصاراته على حساب المغرب الفاسي",
-          "q": "بيراميدز يواصل سلسلة انتصاراته على حساب المغرب الفاسي",
+          "text": "واللي بعده، اعتبارًا من اليوم الأربعاء.. 4 قرارات جديدة من الرئيس السيسي تدخل حيز التنفيذ",
+          "q": "اعتبارًا من اليوم الأربعاء.. 4 قرارات جديدة من الرئيس السيسي",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، \"هذه فاس وليست الوداد\".. كواليس مشادة موكوينا والمعد البدني للفريق المغربي",
-          "q": "\"هذه فاس وليست الوداد\".. كواليس مشادة موكوينا والمعد البدني ",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، موكوينا: لا أهتم بالأرقام القياسية.. وهذا سبب غياب لاشين والكرتي",
-          "q": "موكوينا: لا أهتم بالأرقام القياسية.. وهذا سبب غياب لاشين وال",
+          "text": "وآخر حاجة، قرار جمهوري بتشكيل لجنة الوقاية من الفساد وتحديد اختصاصاتها",
+          "q": "قرار جمهوري بتشكيل لجنة الوقاية من الفساد وتحديد اختصاصاتها",
           "image": null
         },
         {
@@ -206,44 +200,52 @@
           "image": null
         }
       ],
-      "meta": "📌 مباراة بيراميدز اليوم 🔥 تريند مصر\n\n#مباراة #بيراميدز #اليوم #تريند #الرابع #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 قرار جمهوري 🔥 تريند مصر\n\n#قرار #جمهوري #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-3.mp3",
-      "images": [],
-      "credits": []
+      "images": [
+        "trends/trend-3-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/4054/4623862703_c87ba0e790_b.jpg",
+          "license": "by-nc-sa",
+          "creator": "RamyRaoof"
+        }
+      ]
     },
     {
       "id": 4,
-      "title": "اطلالة احمد سعد",
+      "title": "نادي أوروبا ضد رايو فاليكانو",
       "traffic": "200+",
       "headlines": [
-        "جمهور أحمد سعد يتفاعل مع إطلالته المثيرة للجدل في حفله الأخير",
-        "أحمد سعد يثير الجدل بإطلالة غير تقليدية في حفل \"فورمولا1\" بقطر",
-        "سعر إطلالة أحمد سعد المثيرة للجدل: «فيست» مصنوع من سجاد فارسي واسمها «أنا الملك» (صور)"
+        "CE Europa vs. Rayo Vallecano - Game Highlights",
+        "Europa Vs Rayo: 88.35m squad meets 1.60m hosts",
+        "Europa Hosts Rayo Vallecano in Copa del Rey Second Round"
       ],
-      "script": "اطلالة احمد سعد.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، جمهور أحمد سعد يتفاعل مع إطلالته المثيرة للجدل في حفله الأخير واللي بعده، أحمد سعد يثير الجدل بإطلالة غير تقليدية في حفل \"فورمولا1\" بقطر وآخر حاجة، سعر إطلالة أحمد سعد المثيرة للجدل: «فيست» مصنوع من سجاد فارسي واسمها «أنا الملك» (صور) واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "نادي أوروبا ضد رايو فاليكانو.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، CE Europa vs. Rayo Vallecano واللي بعده، Europa Vs Rayo: 88.35m squad meets 1.60m hosts وآخر حاجة، Europa Hosts Rayo Vallecano in Copa del Rey Second Round واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "اطلالة احمد سعد.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "اطلالة احمد سعد",
+          "text": "نادي أوروبا ضد رايو فاليكانو.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "نادي أوروبا ضد رايو فاليكانو",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، جمهور أحمد سعد يتفاعل مع إطلالته المثيرة للجدل في حفله الأخير",
-          "q": "جمهور أحمد سعد يتفاعل مع إطلالته المثيرة للجدل في حفله الأخي",
+          "text": "بص يا صاحبي، CE Europa vs. Rayo Vallecano",
+          "q": "CE Europa vs. Rayo Vallecano",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، أحمد سعد يثير الجدل بإطلالة غير تقليدية في حفل \"فورمولا1\" بقطر",
-          "q": "أحمد سعد يثير الجدل بإطلالة غير تقليدية في حفل \"فورمولا1\" بق",
+          "text": "واللي بعده، Europa Vs Rayo: 88.35m squad meets 1.60m hosts",
+          "q": "Europa Vs Rayo: 88.35m squad meets 1.60m hosts",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، سعر إطلالة أحمد سعد المثيرة للجدل: «فيست» مصنوع من سجاد فارسي واسمها «أنا الملك» (صور)",
-          "q": "سعر إطلالة أحمد سعد المثيرة للجدل: «فيست» مصنوع من سجاد فارس",
+          "text": "وآخر حاجة، Europa Hosts Rayo Vallecano in Copa del Rey Second Round",
+          "q": "Europa Hosts Rayo Vallecano in Copa del Rey Second Round",
           "image": null
         },
         {
@@ -253,7 +255,7 @@
           "image": null
         }
       ],
-      "meta": "📌 اطلالة احمد سعد 🔥 تريند مصر\n\n#اطلالة #احمد #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 نادي أوروبا ضد رايو فاليكانو 🔥 تريند مصر\n\n#نادي #أوروبا #رايو #فاليكانو #تريند #الخامس #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-4.mp3",
       "images": [],
       "credits": []
