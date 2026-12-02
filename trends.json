@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-02T01:58:46.118114+00:00",
+  "generated_at": "2026-12-02T08:22:28.823230+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "chuck schumer",
-      "traffic": "100+",
+      "title": "ناهد يسري",
+      "traffic": "200+",
       "headlines": [
-        "Democrats pick Chuck Schumer for Senate leader despite progressive challenge",
-        "Chuck Schumer wins reelection to lead Senate Democrats despite calls for change",
-        "Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen"
+        "وفاة الفنانة المعتزلة ناهد يسري",
+        "من هي ناهد يسري؟ تألقت في بداية مشوارها الفني واعتزلت بسبب حادث شوه وجهها",
+        "بعد سنوات طويلة من الاعتزال.. وفاة الفنانة ناهد يسري إثر أزمة قلبية مفاجئة"
       ],
-      "script": "chuck schumer.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Democrats pick Chuck Schumer for Senate leader despite progressive challenge واللي بعده، Chuck Schumer wins reelection to lead Senate Democrats despite calls for change وآخر حاجة، Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "ناهد يسري.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، وفاة الفنانة المعتزلة ناهد يسري واللي بعده، من هي ناهد يسري؟ تألقت في بداية مشوارها الفني واعتزلت بسبب حادث شوه وجهها وآخر حاجة، بعد سنوات طويلة من الاعتزال.. وفاة الفنانة ناهد يسري إثر أزمة قلبية مفاجئة واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "chuck schumer.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "chuck schumer",
+          "text": "ناهد يسري.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "ناهد يسري",
           "image": "trends/trend-0-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Democrats pick Chuck Schumer for Senate leader despite progressive challenge",
-          "q": "Democrats pick Chuck Schumer for Senate leader despite progr",
+          "text": "بص يا صاحبي، وفاة الفنانة المعتزلة ناهد يسري",
+          "q": "وفاة الفنانة المعتزلة ناهد يسري",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Chuck Schumer wins reelection to lead Senate Democrats despite calls for change",
-          "q": "Chuck Schumer wins reelection to lead Senate Democrats despi",
+          "text": "واللي بعده، من هي ناهد يسري؟ تألقت في بداية مشوارها الفني واعتزلت بسبب حادث شوه وجهها",
+          "q": "من هي ناهد يسري؟ تألقت في بداية مشوارها الفني واعتزلت بسبب ح",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen",
-          "q": "Chuck Schumer Elected Senate Majority Leader, Defeating Chri",
+          "text": "وآخر حاجة، بعد سنوات طويلة من الاعتزال.. وفاة الفنانة ناهد يسري إثر أزمة قلبية مفاجئة",
+          "q": "بعد سنوات طويلة من الاعتزال.. وفاة الفنانة ناهد يسري إثر أزم",
           "image": null
         },
         {
@@ -43,52 +43,52 @@
           "image": null
         }
       ],
-      "meta": "📌 chuck schumer 🔥 تريند مصر\n\n#chuck #schumer #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 ناهد يسري 🔥 تريند مصر\n\n#ناهد #يسري #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
       "images": [
         "trends/trend-0-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/8696/16980883140_a6bce5c8a9.jpg",
-          "license": "by",
-          "creator": "DonkeyHotey"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Nahed_Yousri_1971_%28facecrop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
         }
       ]
     },
     {
       "id": 1,
-      "title": "إيشا أمباني",
-      "traffic": "100+",
+      "title": "تسعير",
+      "traffic": "200+",
       "headlines": [
-        "فستان مرصّع بـ 190 قيراطًا من الماس.. ابنة ملياردير هندي تخطف الأضواء في الدوحة",
-        "ناقد موضة يكشف أجمل إطلالات النجمات في حفل Fashion Trust Arabia 2026",
-        "ديفيد بيكهام بلقطة عفوية مع إيشا أمباني في قطر.. ونجوم هوليوود والعرب يجتمعون بحفل جوائز فاشن ترست أرابيا 2026"
+        "رسميًا بعد قرار لجنة التسعير.. أسعار البنزين والسولار وأنابيب البوتاجاز اليوم الأربعاء 2-12-2026",
+        "أسعار البنزين والسولار فى محطات تموين السيارات اليوم الأحد 29 نوفمبر 2026",
+        "أسعار البنزين والسولار اليوم"
       ],
-      "script": "إيشا أمباني.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، فستان مرصّع بـ 190 قيراطًا من الماس.. ابنة ملياردير هندي تخطف الأضواء في الدوحة واللي بعده، ناقد موضة يكشف أجمل إطلالات النجمات في حفل Fashion Trust Arabia 2026 وآخر حاجة، ديفيد بيكهام بلقطة عفوية مع إيشا أمباني في قطر.. ونجوم هوليوود والعرب يجتمعون بحفل جوائ... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "تسعير.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، رسميًا بعد قرار لجنة التسعير.. أسعار البنزين والسولار وأنابيب البوتاجاز اليوم الأربعاء ... واللي بعده، أسعار البنزين والسولار فى محطات تموين السيارات اليوم الأحد 29 نوفمبر 2026 وآخر حاجة، أسعار البنزين والسولار اليوم واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "إيشا أمباني.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "إيشا أمباني",
+          "text": "تسعير.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "تسعير",
+          "image": "trends/trend-1-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، رسميًا بعد قرار لجنة التسعير.. أسعار البنزين والسولار وأنابيب البوتاجاز اليوم الأربعاء ...",
+          "q": "رسميًا بعد قرار لجنة التسعير.. أسعار البنزين والسولار وأنابي",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، فستان مرصّع بـ 190 قيراطًا من الماس.. ابنة ملياردير هندي تخطف الأضواء في الدوحة",
-          "q": "فستان مرصّع بـ 190 قيراطًا من الماس.. ابنة ملياردير هندي تخط",
+          "text": "واللي بعده، أسعار البنزين والسولار فى محطات تموين السيارات اليوم الأحد 29 نوفمبر 2026",
+          "q": "أسعار البنزين والسولار فى محطات تموين السيارات اليوم الأحد 2",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، ناقد موضة يكشف أجمل إطلالات النجمات في حفل Fashion Trust Arabia 2026",
-          "q": "ناقد موضة يكشف أجمل إطلالات النجمات في حفل Fashion Trust Ara",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، ديفيد بيكهام بلقطة عفوية مع إيشا أمباني في قطر.. ونجوم هوليوود والعرب يجتمعون بحفل جوائ...",
-          "q": "ديفيد بيكهام بلقطة عفوية مع إيشا أمباني في قطر.. ونجوم هوليو",
+          "text": "وآخر حاجة، أسعار البنزين والسولار اليوم",
+          "q": "أسعار البنزين والسولار اليوم",
           "image": null
         },
         {
@@ -98,45 +98,53 @@
           "image": null
         }
       ],
-      "meta": "📌 إيشا أمباني 🔥 تريند مصر\n\n#إيشا #أمباني #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 تسعير 🔥 تريند مصر\n\n#تسعير #تريند #التاني #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-1.mp3",
-      "images": [],
-      "credits": []
+      "images": [
+        "trends/trend-1-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Carbon_prices.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
+        }
+      ]
     },
     {
       "id": 2,
-      "title": "warren buffett",
-      "traffic": "1000+",
+      "title": "دولار",
+      "traffic": "200+",
       "headlines": [
-        "Warren Buffett's son Peter didn't know his dad was a billionaire until his 20s—he found out from a rich list",
-        "Then and now: Warren Buffett's America in 1956",
-        "Obama on Buffett: Grateful for His Example"
+        "الذهب يتجه لانخفاض شهري ثالث وسط رهانات الفائدة الأميركية",
+        "ماذا حدث لـ سعر الذهب اليوم الأربعاء في بداية المعاملات الفورية؟",
+        "مباشر | الذهب يصعد إلى 3656 دولار للأوقية مع تراجع الدولار"
       ],
-      "script": "warren buffett.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Warren Buffett's son Peter didn't know his dad was a billionaire until his 20s—he found... واللي بعده، Then and now: Warren Buffett's America in 1956 وآخر حاجة، Obama on Buffett: Grateful for His Example واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "دولار.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، الذهب يتجه لانخفاض شهري ثالث وسط رهانات الفائدة الأميركية واللي بعده، ماذا حدث لـ سعر الذهب اليوم الأربعاء في بداية المعاملات الفورية؟ وآخر حاجة، مباشر واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "warren buffett.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "warren buffett",
+          "text": "دولار.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "دولار",
           "image": "trends/trend-2-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Warren Buffett's son Peter didn't know his dad was a billionaire until his 20s—he found...",
-          "q": "Warren Buffett's son Peter didn't know his dad was a billion",
+          "text": "بص يا صاحبي، الذهب يتجه لانخفاض شهري ثالث وسط رهانات الفائدة الأميركية",
+          "q": "الذهب يتجه لانخفاض شهري ثالث وسط رهانات الفائدة الأميركية",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Then and now: Warren Buffett's America in 1956",
-          "q": "Then and now: Warren Buffett's America in 1956",
+          "text": "واللي بعده، ماذا حدث لـ سعر الذهب اليوم الأربعاء في بداية المعاملات الفورية؟",
+          "q": "ماذا حدث لـ سعر الذهب اليوم الأربعاء في بداية المعاملات الفو",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Obama on Buffett: Grateful for His Example",
-          "q": "Obama on Buffett: Grateful for His Example",
-          "image": null
+          "text": "وآخر حاجة، مباشر",
+          "q": "مباشر",
+          "image": "trends/trend-2-seg3.jpg"
         },
         {
           "role": "outro",
@@ -145,52 +153,58 @@
           "image": null
         }
       ],
-      "meta": "📌 warren buffett 🔥 تريند مصر\n\n#warren #buffett #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 دولار 🔥 تريند مصر\n\n#دولار #تريند #التالت #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-2.mp3",
       "images": [
-        "trends/trend-2-seg0.jpg"
+        "trends/trend-2-seg0.jpg",
+        "trends/trend-2-seg3.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/7094/6860062736_d2f0540a5a_b.jpg",
-          "license": "by-sa",
-          "creator": "FunGi_ (Trading)"
+          "src": "https://live.staticflickr.com/3178/2672698213_77a91b86f4.jpg",
+          "license": "by-nc-sa",
+          "creator": "AHMED ALBINALI - أحمد البنعلي"
+        },
+        {
+          "src": "https://live.staticflickr.com/260/18680652091_7705aab361.jpg",
+          "license": "by-nd",
+          "creator": "Vnavn Studio"
         }
       ]
     },
     {
       "id": 3,
-      "title": "قرار جمهوري",
-      "traffic": "5000+",
+      "title": "طيار",
+      "traffic": "200+",
       "headlines": [
-        "قرار جمهوري بتشكيل لجنة للوقاية من الفساد وتحديد اختصاصاتها",
-        "اعتبارًا من اليوم الأربعاء.. 4 قرارات جديدة من الرئيس السيسي تدخل حيز التنفيذ",
-        "قرار جمهوري بتشكيل لجنة الوقاية من الفساد وتحديد اختصاصاتها"
+        "معركة على الطيارين في مصر.. والحد الأقصى للدخل الشهري يقفز إلى 22 ألف دولار",
+        "يعمل الفوج 915 على تحسين جودة التدريب على الطيران وتدريب طياري المروحيات.",
+        "تحسين جودة العمل الحزبي والعمل السياسي من خلال إنجازين رئيسيين."
       ],
-      "script": "قرار جمهوري.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، قرار جمهوري بتشكيل لجنة للوقاية من الفساد وتحديد اختصاصاتها واللي بعده، اعتبارًا من اليوم الأربعاء.. 4 قرارات جديدة من الرئيس السيسي تدخل حيز التنفيذ وآخر حاجة، قرار جمهوري بتشكيل لجنة الوقاية من الفساد وتحديد اختصاصاتها واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "طيار.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، معركة على الطيارين في مصر.. والحد الأقصى للدخل الشهري يقفز إلى 22 ألف دولار واللي بعده، يعمل الفوج 915 على تحسين جودة التدريب على الطيران وتدريب طياري المروحيات. وآخر حاجة، تحسين جودة العمل الحزبي والعمل السياسي من خلال إنجازين رئيسيين. واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "قرار جمهوري.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "قرار جمهوري",
+          "text": "طيار.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "طيار",
           "image": "trends/trend-3-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، قرار جمهوري بتشكيل لجنة للوقاية من الفساد وتحديد اختصاصاتها",
-          "q": "قرار جمهوري بتشكيل لجنة للوقاية من الفساد وتحديد اختصاصاتها",
+          "text": "بص يا صاحبي، معركة على الطيارين في مصر.. والحد الأقصى للدخل الشهري يقفز إلى 22 ألف دولار",
+          "q": "معركة على الطيارين في مصر.. والحد الأقصى للدخل الشهري يقفز إ",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، اعتبارًا من اليوم الأربعاء.. 4 قرارات جديدة من الرئيس السيسي تدخل حيز التنفيذ",
-          "q": "اعتبارًا من اليوم الأربعاء.. 4 قرارات جديدة من الرئيس السيسي",
+          "text": "واللي بعده، يعمل الفوج 915 على تحسين جودة التدريب على الطيران وتدريب طياري المروحيات.",
+          "q": "يعمل الفوج 915 على تحسين جودة التدريب على الطيران وتدريب طيا",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، قرار جمهوري بتشكيل لجنة الوقاية من الفساد وتحديد اختصاصاتها",
-          "q": "قرار جمهوري بتشكيل لجنة الوقاية من الفساد وتحديد اختصاصاتها",
+          "text": "وآخر حاجة، تحسين جودة العمل الحزبي والعمل السياسي من خلال إنجازين رئيسيين.",
+          "q": "تحسين جودة العمل الحزبي والعمل السياسي من خلال إنجازين رئيسي",
           "image": null
         },
         {
@@ -200,53 +214,53 @@
           "image": null
         }
       ],
-      "meta": "📌 قرار جمهوري 🔥 تريند مصر\n\n#قرار #جمهوري #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 طيار 🔥 تريند مصر\n\n#طيار #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-3.mp3",
       "images": [
         "trends/trend-3-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/4054/4623862703_c87ba0e790_b.jpg",
+          "src": "https://live.staticflickr.com/2390/2280364566_782dac4106_b.jpg",
           "license": "by-nc-sa",
-          "creator": "RamyRaoof"
+          "creator": "wosom"
         }
       ]
     },
     {
       "id": 4,
-      "title": "نادي أوروبا ضد رايو فاليكانو",
-      "traffic": "200+",
+      "title": "google classroom",
+      "traffic": "100+",
       "headlines": [
-        "CE Europa vs. Rayo Vallecano - Game Highlights",
-        "Europa Vs Rayo: 88.35m squad meets 1.60m hosts",
-        "Europa Hosts Rayo Vallecano in Copa del Rey Second Round"
+        "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
+        "Parents sue Google to bar Gemini AI tools from classrooms",
+        "Opinion | Google’s rotten AI ultimatum should prompt backlash"
       ],
-      "script": "نادي أوروبا ضد رايو فاليكانو.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، CE Europa vs. Rayo Vallecano واللي بعده، Europa Vs Rayo: 88.35m squad meets 1.60m hosts وآخر حاجة، Europa Hosts Rayo Vallecano in Copa del Rey Second Round واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "google classroom.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، US parents sue Google to ‘eliminate’ Gemini AI technology from schools واللي بعده، Parents sue Google to bar Gemini AI tools from classrooms وآخر حاجة، Opinion واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "نادي أوروبا ضد رايو فاليكانو.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "نادي أوروبا ضد رايو فاليكانو",
+          "text": "google classroom.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "google classroom",
+          "image": "trends/trend-4-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
+          "q": "US parents sue Google to ‘eliminate’ Gemini AI technology fr",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، CE Europa vs. Rayo Vallecano",
-          "q": "CE Europa vs. Rayo Vallecano",
+          "text": "واللي بعده، Parents sue Google to bar Gemini AI tools from classrooms",
+          "q": "Parents sue Google to bar Gemini AI tools from classrooms",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Europa Vs Rayo: 88.35m squad meets 1.60m hosts",
-          "q": "Europa Vs Rayo: 88.35m squad meets 1.60m hosts",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Europa Hosts Rayo Vallecano in Copa del Rey Second Round",
-          "q": "Europa Hosts Rayo Vallecano in Copa del Rey Second Round",
-          "image": null
+          "text": "وآخر حاجة، Opinion",
+          "q": "Opinion",
+          "image": "trends/trend-4-seg3.jpg"
         },
         {
           "role": "outro",
@@ -255,10 +269,24 @@
           "image": null
         }
       ],
-      "meta": "📌 نادي أوروبا ضد رايو فاليكانو 🔥 تريند مصر\n\n#نادي #أوروبا #رايو #فاليكانو #تريند #الخامس #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 google classroom 🔥 تريند مصر\n\n#google #classroom #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-4.mp3",
-      "images": [],
-      "credits": []
+      "images": [
+        "trends/trend-4-seg0.jpg",
+        "trends/trend-4-seg3.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/3924/14947005389_1830b05cf2_b.jpg",
+          "license": "by-nc",
+          "creator": "ditchthattextbook"
+        },
+        {
+          "src": "https://live.staticflickr.com/2193/2425324000_b51a9d9b25_b.jpg",
+          "license": "by-nc",
+          "creator": "iceman9294"
+        }
+      ]
     }
   ]
 }
