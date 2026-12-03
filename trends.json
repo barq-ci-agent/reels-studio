@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-02T19:56:21.937032+00:00",
+  "generated_at": "2026-12-03T02:16:30.893381+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "aston villa vs everton",
-      "traffic": "200+",
+      "title": "وزارة الداخلية",
+      "traffic": "100+",
       "headlines": [
-        "Aston Villa vs Everton LIVE! Premier League score updates, news, prediction, lineups and how to watch or stream",
-        "Emery determined to improve Villa's home record against Everton",
-        "Aston Villa injury news: Ruggeri back in training as Emery names unchanged squad for Everton"
+        "طوارئ بغرف عمليات المرور لمتابعة احتمالية سقوط أمطار مجددا على الطرق السريعة",
+        "سيارات الإغاثة والأوناش.. الداخلية تكثف انتشارها لمواجهة تداعيات الأمطار | فيديو وصور",
+        "5 خطوات قد تنقذ سيارتك من التلف بعد غرقها بمياه الأمطار"
       ],
-      "script": "aston villa vs everton.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Aston Villa vs Everton LIVE! Premier League score updates, news, prediction, lineups an... واللي بعده، Emery determined to improve Villa's home record against Everton وآخر حاجة، Aston Villa injury news: Ruggeri back in training as Emery names unchanged squad for Ev... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "وزارة الداخلية.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، طوارئ بغرف عمليات المرور لمتابعة احتمالية سقوط أمطار مجددا على الطرق السريعة واللي بعده، سيارات الإغاثة والأوناش.. الداخلية تكثف انتشارها لمواجهة تداعيات الأمطار وآخر حاجة، 5 خطوات قد تنقذ سيارتك من التلف بعد غرقها بمياه الأمطار واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "aston villa vs everton.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "aston villa vs everton",
+          "text": "وزارة الداخلية.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "وزارة الداخلية",
           "image": "trends/trend-0-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Aston Villa vs Everton LIVE! Premier League score updates, news, prediction, lineups an...",
-          "q": "Aston Villa vs Everton LIVE! Premier League score updates, n",
+          "text": "بص يا صاحبي، طوارئ بغرف عمليات المرور لمتابعة احتمالية سقوط أمطار مجددا على الطرق السريعة",
+          "q": "طوارئ بغرف عمليات المرور لمتابعة احتمالية سقوط أمطار مجددا ع",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Emery determined to improve Villa's home record against Everton",
-          "q": "Emery determined to improve Villa's home record against Ever",
+          "text": "واللي بعده، سيارات الإغاثة والأوناش.. الداخلية تكثف انتشارها لمواجهة تداعيات الأمطار",
+          "q": "سيارات الإغاثة والأوناش.. الداخلية تكثف انتشارها لمواجهة تدا",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Aston Villa injury news: Ruggeri back in training as Emery names unchanged squad for Ev...",
-          "q": "Aston Villa injury news: Ruggeri back in training as Emery n",
+          "text": "وآخر حاجة، 5 خطوات قد تنقذ سيارتك من التلف بعد غرقها بمياه الأمطار",
+          "q": "5 خطوات قد تنقذ سيارتك من التلف بعد غرقها بمياه الأمطار",
           "image": null
         },
         {
@@ -43,52 +43,52 @@
           "image": null
         }
       ],
-      "meta": "📌 aston villa vs everton 🔥 تريند مصر\n\n#aston #villa #everton #تريند #الأول #النهارده #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 وزارة الداخلية 🔥 تريند مصر\n\n#وزارة #الداخلية #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-0.mp3",
       "images": [
         "trends/trend-0-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/7031/6841862111_d03dea625c_b.jpg",
-          "license": "by-nc-nd",
-          "creator": "EA SPORTS FIFA"
+          "src": "https://live.staticflickr.com/5131/5404928486_5fe6f7dd30_b.jpg",
+          "license": "by-sa",
+          "creator": "Hossam el-Hamalawy حسام الحملاوي"
         }
       ]
     },
     {
       "id": 1,
-      "title": "أردا غولر",
-      "traffic": "100+",
+      "title": "مشاهده مسلسل عنبر الموت",
+      "traffic": "200+",
       "headlines": [
-        "أوزيل يكشف كواليس \"هوس\" رونالدو.. وسر قدرته على بلوغ الهدف الألف",
-        "أوزيل خلال حوار ناري: مورينيو آلمني.. وأنصح جولر ألا يختبئ",
-        "ليلة \"الجبان مسعود أوزيل\" .. نجم ريال مدريد السابق يروي كواليس خلافه مع \"أستاذ علم النفس\" مورينيو"
+        "الأعلى للإعلام يتلقى شكوى ضد مسلسل \"عنبر الموت\" من النقابة العامة للتمريض",
+        "بين مقارنات أحمد زكي ويحيى الفخراني وجدل مشهد المرافعة.. نقاد يقيمون أداء علي قاسم في «عنبر الموت",
+        "بعد تصدره التريند.. تحليل نفسي لشخصية منة شلبي في مسلسل \"عنبر الموت\""
       ],
-      "script": "أردا غولر.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، أوزيل يكشف كواليس \"هوس\" رونالدو.. وسر قدرته على بلوغ الهدف الألف واللي بعده، أوزيل خلال حوار ناري: مورينيو آلمني.. وأنصح جولر ألا يختبئ وآخر حاجة، ليلة \"الجبان مسعود أوزيل\" .. نجم ريال مدريد السابق يروي كواليس خلافه مع \"أستاذ علم النف... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "مشاهده مسلسل عنبر الموت.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، الأعلى للإعلام يتلقى شكوى ضد مسلسل \"عنبر الموت\" من النقابة العامة للتمريض واللي بعده، بين مقارنات أحمد زكي ويحيى الفخراني وجدل مشهد المرافعة.. نقاد يقيمون أداء علي قاسم في «... وآخر حاجة، بعد تصدره التريند.. تحليل نفسي لشخصية منة شلبي في مسلسل \"عنبر الموت\" واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "أردا غولر.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "أردا غولر",
-          "image": "trends/trend-1-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، أوزيل يكشف كواليس \"هوس\" رونالدو.. وسر قدرته على بلوغ الهدف الألف",
-          "q": "أوزيل يكشف كواليس \"هوس\" رونالدو.. وسر قدرته على بلوغ الهدف ا",
+          "text": "مشاهده مسلسل عنبر الموت.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "مشاهده مسلسل عنبر الموت",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، أوزيل خلال حوار ناري: مورينيو آلمني.. وأنصح جولر ألا يختبئ",
-          "q": "أوزيل خلال حوار ناري: مورينيو آلمني.. وأنصح جولر ألا يختبئ",
+          "text": "بص يا صاحبي، الأعلى للإعلام يتلقى شكوى ضد مسلسل \"عنبر الموت\" من النقابة العامة للتمريض",
+          "q": "الأعلى للإعلام يتلقى شكوى ضد مسلسل \"عنبر الموت\" من النقابة ا",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، ليلة \"الجبان مسعود أوزيل\" .. نجم ريال مدريد السابق يروي كواليس خلافه مع \"أستاذ علم النف...",
-          "q": "ليلة \"الجبان مسعود أوزيل\" .. نجم ريال مدريد السابق يروي كوال",
+          "text": "واللي بعده، بين مقارنات أحمد زكي ويحيى الفخراني وجدل مشهد المرافعة.. نقاد يقيمون أداء علي قاسم في «...",
+          "q": "بين مقارنات أحمد زكي ويحيى الفخراني وجدل مشهد المرافعة.. نقا",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، بعد تصدره التريند.. تحليل نفسي لشخصية منة شلبي في مسلسل \"عنبر الموت\"",
+          "q": "بعد تصدره التريند.. تحليل نفسي لشخصية منة شلبي في مسلسل \"عنب",
           "image": null
         },
         {
@@ -98,52 +98,44 @@
           "image": null
         }
       ],
-      "meta": "📌 أردا غولر 🔥 تريند مصر\n\n#أردا #غولر #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [
-        "trends/trend-1-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/Derbide_Fenerbah%C3%A7e_Yedek_Oyuncu_Arda_G%C3%BCler_%282021-22_S%C3%BCper_Lig_-_Cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
-        }
-      ]
+      "meta": "📌 مشاهده مسلسل عنبر الموت 🔥 تريند مصر\n\n#مشاهده #مسلسل #عنبر #الموت #تريند #التاني #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-1.mp3",
+      "images": [],
+      "credits": []
     },
     {
       "id": 2,
-      "title": "wetter morgen",
-      "traffic": "200+",
+      "title": "fc barcelona vs atlético madrid standings",
+      "traffic": "10000+",
       "headlines": [
-        "Wetter heute im Kosovo",
-        "Wetter morgen und in den nächsten Tagen",
-        "Das Wetter im Kosovo ist heute kalt und frostig – daher wird zu erhöhter Vorsicht im Straßenverkehr aufgerufen"
+        "Barcelona beat Atletico to restore six-point lead",
+        "Yamal shines as Liga leaders Barcelona beat rivals Atletico - World - Sports",
+        "Simeone: We lack Messi, Cristiano and Mbappe, and I wished I had Yamal for 20 minutes"
       ],
-      "script": "wetter morgen.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Wetter heute im Kosovo واللي بعده، Wetter morgen und in den nächsten Tagen وآخر حاجة، Das Wetter im Kosovo ist heute kalt und frostig – daher wird zu erhöhter Vorsicht im St... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "fc barcelona vs atlético madrid standings.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Barcelona beat Atletico to restore six-point lead واللي بعده، Yamal shines as Liga leaders Barcelona beat rivals Atletico وآخر حاجة، Simeone: We lack Messi, Cristiano and Mbappe, and I wished I had Yamal for 20 minutes واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "wetter morgen.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "wetter morgen",
-          "image": "trends/trend-2-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Wetter heute im Kosovo",
-          "q": "Wetter heute im Kosovo",
+          "text": "fc barcelona vs atlético madrid standings.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "fc barcelona vs atlético madrid standings",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Wetter morgen und in den nächsten Tagen",
-          "q": "Wetter morgen und in den nächsten Tagen",
+          "text": "بص يا صاحبي، Barcelona beat Atletico to restore six-point lead",
+          "q": "Barcelona beat Atletico to restore six-point lead",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Das Wetter im Kosovo ist heute kalt und frostig – daher wird zu erhöhter Vorsicht im St...",
-          "q": "Das Wetter im Kosovo ist heute kalt und frostig – daher wird",
+          "text": "واللي بعده، Yamal shines as Liga leaders Barcelona beat rivals Atletico",
+          "q": "Yamal shines as Liga leaders Barcelona beat rivals Atletico",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Simeone: We lack Messi, Cristiano and Mbappe, and I wished I had Yamal for 20 minutes",
+          "q": "Simeone: We lack Messi, Cristiano and Mbappe, and I wished I",
           "image": null
         },
         {
@@ -153,52 +145,44 @@
           "image": null
         }
       ],
-      "meta": "📌 wetter morgen 🔥 تريند مصر\n\n#wetter #morgen #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 fc barcelona vs atlético madrid standings 🔥 تريند مصر\n\n#barcelona #atltico #madrid #standings #تريند #التالت #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-2.mp3",
-      "images": [
-        "trends/trend-2-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://live.staticflickr.com/7337/27482451286_0f8171b86b_b.jpg",
-          "license": "by-nc",
-          "creator": "schneeengel 2.0"
-        }
-      ]
+      "images": [],
+      "credits": []
     },
     {
       "id": 3,
-      "title": "نيوكاسل يونايتد ضد مان يونايتد",
-      "traffic": "1000+",
+      "title": "brentford f.c. vs arsenal f.c. standings",
+      "traffic": "5000+",
       "headlines": [
-        "أمام نيوكاسل.. مانشستر يونايتد على أعتاب رقم سلبي غير مسبوق منذ 67 عامًا",
-        "مانشستر يونايتد يسعى للخروج من دوامة الهزائم أمام نيوكاسل الليلة",
-        "ما القنوات الناقلة لمباراة نيوكاسل يونايتد ومانشستر يونايتد في الدوري الإنجليزي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟"
+        "Team news: Saliba back in as one of five changes",
+        "Brentford 1-1 Arsenal: Dango Ouattara cancels out Eberechi Eze opener",
+        "Brentford 1-1 Arsenal highlights"
       ],
-      "script": "نيوكاسل يونايتد ضد مان يونايتد.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، أمام نيوكاسل.. مانشستر يونايتد على أعتاب رقم سلبي غير مسبوق منذ 67 عامًا واللي بعده، مانشستر يونايتد يسعى للخروج من دوامة الهزائم أمام نيوكاسل الليلة وآخر حاجة، ما القنوات الناقلة لمباراة نيوكاسل يونايتد ومانشستر يونايتد في الدوري الإنجليزي 2026-20... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "brentford f.c. vs arsenal f.c. standings.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Team news: Saliba back in as one of five changes واللي بعده، Brentford 1-1 Arsenal: Dango Ouattara cancels out Eberechi Eze opener وآخر حاجة، Brentford 1-1 Arsenal highlights واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "نيوكاسل يونايتد ضد مان يونايتد.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "نيوكاسل يونايتد ضد مان يونايتد",
+          "text": "brentford f.c. vs arsenal f.c. standings.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "brentford f.c. vs arsenal f.c. standings",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، أمام نيوكاسل.. مانشستر يونايتد على أعتاب رقم سلبي غير مسبوق منذ 67 عامًا",
-          "q": "أمام نيوكاسل.. مانشستر يونايتد على أعتاب رقم سلبي غير مسبوق ",
+          "text": "بص يا صاحبي، Team news: Saliba back in as one of five changes",
+          "q": "Team news: Saliba back in as one of five changes",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، مانشستر يونايتد يسعى للخروج من دوامة الهزائم أمام نيوكاسل الليلة",
-          "q": "مانشستر يونايتد يسعى للخروج من دوامة الهزائم أمام نيوكاسل ال",
+          "text": "واللي بعده، Brentford 1-1 Arsenal: Dango Ouattara cancels out Eberechi Eze opener",
+          "q": "Brentford 1-1 Arsenal: Dango Ouattara cancels out Eberechi E",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، ما القنوات الناقلة لمباراة نيوكاسل يونايتد ومانشستر يونايتد في الدوري الإنجليزي 2026-20...",
-          "q": "ما القنوات الناقلة لمباراة نيوكاسل يونايتد ومانشستر يونايتد ",
+          "text": "وآخر حاجة، Brentford 1-1 Arsenal highlights",
+          "q": "Brentford 1-1 Arsenal highlights",
           "image": null
         },
         {
@@ -208,45 +192,45 @@
           "image": null
         }
       ],
-      "meta": "📌 نيوكاسل يونايتد ضد مان يونايتد 🔥 تريند مصر\n\n#نيوكاسل #يونايتد #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 brentford f.c. vs arsenal f.c. standings 🔥 تريند مصر\n\n#brentford #arsenal #standings #تريند #الرابع #النهارده #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-3.mp3",
       "images": [],
       "credits": []
     },
     {
       "id": 4,
-      "title": "newcastle vs man utd",
-      "traffic": "1000+",
+      "title": "محمد فضل",
+      "traffic": "200+",
       "headlines": [
-        "Newcastle vs Man Utd: Get 50/1 on a goal to be scored with Paddy Power",
-        "Former Newcastle star expects Manchester United to stay up",
-        "'Not even 1%' - Matthias Jaissle warns Newcastle against St James' Park complacency as desperate Man Utd chase Premier League lifeline"
+        "محمد فضل وزوجته يكشفان كيف حولا ذكرى وفاة ابنهما إسماعيل ليوم مبهج في رمضان",
+        "محمد فضل وزوجته ضيفا منى الشاذلي في حلقة خاصة على قناة ON غدًا",
+        "محمد فضل عن دعم زوجته في انتخابات نادي الصيد: أنا بحب مراتي أكتر من النادي"
       ],
-      "script": "newcastle vs man utd.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Newcastle vs Man Utd: Get 50/1 on a goal to be scored with Paddy Power واللي بعده، Former Newcastle star expects Manchester United to stay up وآخر حاجة، 'Not even 1%' واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "محمد فضل.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، محمد فضل وزوجته يكشفان كيف حولا ذكرى وفاة ابنهما إسماعيل ليوم مبهج في رمضان واللي بعده، محمد فضل وزوجته ضيفا منى الشاذلي في حلقة خاصة على قناة ON غدًا وآخر حاجة، محمد فضل عن دعم زوجته في انتخابات نادي الصيد: أنا بحب مراتي أكتر من النادي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "newcastle vs man utd.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "newcastle vs man utd",
+          "text": "محمد فضل.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "محمد فضل",
           "image": "trends/trend-4-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Newcastle vs Man Utd: Get 50/1 on a goal to be scored with Paddy Power",
-          "q": "Newcastle vs Man Utd: Get 50/1 on a goal to be scored with P",
+          "text": "بص يا صاحبي، محمد فضل وزوجته يكشفان كيف حولا ذكرى وفاة ابنهما إسماعيل ليوم مبهج في رمضان",
+          "q": "محمد فضل وزوجته يكشفان كيف حولا ذكرى وفاة ابنهما إسماعيل ليو",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Former Newcastle star expects Manchester United to stay up",
-          "q": "Former Newcastle star expects Manchester United to stay up",
+          "text": "واللي بعده، محمد فضل وزوجته ضيفا منى الشاذلي في حلقة خاصة على قناة ON غدًا",
+          "q": "محمد فضل وزوجته ضيفا منى الشاذلي في حلقة خاصة على قناة ON غد",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، 'Not even 1%'",
-          "q": "'Not even 1%'",
-          "image": "trends/trend-4-seg3.jpg"
+          "text": "وآخر حاجة، محمد فضل عن دعم زوجته في انتخابات نادي الصيد: أنا بحب مراتي أكتر من النادي",
+          "q": "محمد فضل عن دعم زوجته في انتخابات نادي الصيد: أنا بحب مراتي ",
+          "image": null
         },
         {
           "role": "outro",
@@ -255,22 +239,16 @@
           "image": null
         }
       ],
-      "meta": "📌 newcastle vs man utd 🔥 تريند مصر\n\n#newcastle #تريند #الخامس #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 محمد فضل 🔥 تريند مصر\n\n#محمد #تريند #الخامس #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-4.mp3",
       "images": [
-        "trends/trend-4-seg0.jpg",
-        "trends/trend-4-seg3.jpg"
+        "trends/trend-4-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/5507/9554824277_bbaeafa153_b.jpg",
-          "license": "by",
-          "creator": "ROR-Q"
-        },
-        {
-          "src": "https://live.staticflickr.com/5035/7216310464_52ba0a8e45_b.jpg",
-          "license": "by-nc-nd",
-          "creator": "kentclark333"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%D8%B4%D8%B9%D8%A7%D8%B1_%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85_%D9%85%D8%AD%D9%85%D8%AF_%D9%81%D8%B6%D9%84_%D8%AD%D8%A7%D9%83%D9%85_%D9%84%D9%84%D8%AA%D9%85%D9%8A%D8%B2_%D9%88%D8%A7%D9%84%D8%A5%D8%A8%D8%AF%D8%A7%D8%B9_%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A.jpg",
+          "license": "by-sa",
+          "creator": "الأمانة العامة لجائزة الشيخ عبدالرحيم حاكم"
         }
       ]
     }
