@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-03T19:55:29.201769+00:00",
+  "generated_at": "2026-12-04T02:13:57.595705+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "wetter morgen",
-      "traffic": "500+",
+      "title": "chess",
+      "traffic": "100+",
       "headlines": [
-        "Elf Grad Temperaturunterschied in Deutschland am Freitag",
-        "Ostwind, Nebel und vielleicht auch Sonne",
-        "Das Wetter für den 4. Dezember"
+        "Gukesh Dommaraju draws another blank as Javokhir Sindarov inches closer to world chess title",
+        "FIDE World Championship 2026 Game 8: Sindarov Holds Quick Draw, Pressure Builds As Gukesh Trails",
+        "Daniel King analyses Game 8"
       ],
-      "script": "wetter morgen.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Elf Grad Temperaturunterschied in Deutschland am Freitag واللي بعده، Ostwind, Nebel und vielleicht auch Sonne وآخر حاجة، Das Wetter für den 4. Dezember واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "chess.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Gukesh Dommaraju draws another blank as Javokhir Sindarov inches closer to world chess ... واللي بعده، FIDE World Championship 2026 Game 8: Sindarov Holds Quick Draw, Pressure Builds As Guke... وآخر حاجة، Daniel King analyses Game 8 واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "wetter morgen.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "wetter morgen",
+          "text": "chess.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "chess",
           "image": "trends/trend-0-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Elf Grad Temperaturunterschied in Deutschland am Freitag",
-          "q": "Elf Grad Temperaturunterschied in Deutschland am Freitag",
+          "text": "بص يا صاحبي، Gukesh Dommaraju draws another blank as Javokhir Sindarov inches closer to world chess ...",
+          "q": "Gukesh Dommaraju draws another blank as Javokhir Sindarov in",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Ostwind, Nebel und vielleicht auch Sonne",
-          "q": "Ostwind, Nebel und vielleicht auch Sonne",
+          "text": "واللي بعده، FIDE World Championship 2026 Game 8: Sindarov Holds Quick Draw, Pressure Builds As Guke...",
+          "q": "FIDE World Championship 2026 Game 8: Sindarov Holds Quick Dr",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Das Wetter für den 4. Dezember",
-          "q": "Das Wetter für den 4. Dezember",
+          "text": "وآخر حاجة، Daniel King analyses Game 8",
+          "q": "Daniel King analyses Game 8",
           "image": null
         },
         {
@@ -43,52 +43,52 @@
           "image": null
         }
       ],
-      "meta": "📌 wetter morgen 🔥 تريند مصر\n\n#wetter #morgen #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 chess 🔥 تريند مصر\n\n#chess #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
       "images": [
         "trends/trend-0-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/7337/27482451286_0f8171b86b_b.jpg",
-          "license": "by-nc",
-          "creator": "schneeengel 2.0"
+          "src": "https://live.staticflickr.com/2793/4270300276_087b43b575_b.jpg",
+          "license": "by-nd",
+          "creator": "Darien Library"
         }
       ]
     },
     {
       "id": 1,
-      "title": "لعب",
-      "traffic": "100+",
+      "title": "مشاهدة مسلسل عنبر الموت",
+      "traffic": "200+",
       "headlines": [
-        "فوانيس رمضان تزين شارع تحت الربع.. بشاير الشهر الكريم (فيديو)",
-        "رمضان 2027 على الأبواب.. مفاجأة في أسعار «فانوس الزيت»",
-        "انخفاض \"فانوس الزيت\".. شعبة لعب الأطفال توضح أسعار فوانيس رمضان هذا العام"
+        "مصر.. الأعلى للإعلام يحفظ شكوى التمريض ضد \"عنبر الموت\"",
+        "الأعلى للإعلام يتلقى شكوى ضد مسلسل \"عنبر الموت\" من النقابة العامة للتمريض",
+        "تصاعد الشكوك حول وفيات المرضى في الحلقة الخامسة من «عنبر الموت»"
       ],
-      "script": "لعب.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، فوانيس رمضان تزين شارع تحت الربع.. بشاير الشهر الكريم (فيديو) واللي بعده، رمضان 2027 على الأبواب.. مفاجأة في أسعار «فانوس الزيت» وآخر حاجة، انخفاض \"فانوس الزيت\".. شعبة لعب الأطفال توضح أسعار فوانيس رمضان هذا العام واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "مشاهدة مسلسل عنبر الموت.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، مصر.. الأعلى للإعلام يحفظ شكوى التمريض ضد \"عنبر الموت\" واللي بعده، الأعلى للإعلام يتلقى شكوى ضد مسلسل \"عنبر الموت\" من النقابة العامة للتمريض وآخر حاجة، تصاعد الشكوك حول وفيات المرضى في الحلقة الخامسة من «عنبر الموت» واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "لعب.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "لعب",
-          "image": "trends/trend-1-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، فوانيس رمضان تزين شارع تحت الربع.. بشاير الشهر الكريم (فيديو)",
-          "q": "فوانيس رمضان تزين شارع تحت الربع.. بشاير الشهر الكريم (فيديو",
+          "text": "مشاهدة مسلسل عنبر الموت.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "مشاهدة مسلسل عنبر الموت",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، رمضان 2027 على الأبواب.. مفاجأة في أسعار «فانوس الزيت»",
-          "q": "رمضان 2027 على الأبواب.. مفاجأة في أسعار «فانوس الزيت»",
+          "text": "بص يا صاحبي، مصر.. الأعلى للإعلام يحفظ شكوى التمريض ضد \"عنبر الموت\"",
+          "q": "مصر.. الأعلى للإعلام يحفظ شكوى التمريض ضد \"عنبر الموت\"",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، انخفاض \"فانوس الزيت\".. شعبة لعب الأطفال توضح أسعار فوانيس رمضان هذا العام",
-          "q": "انخفاض \"فانوس الزيت\".. شعبة لعب الأطفال توضح أسعار فوانيس رم",
+          "text": "واللي بعده، الأعلى للإعلام يتلقى شكوى ضد مسلسل \"عنبر الموت\" من النقابة العامة للتمريض",
+          "q": "الأعلى للإعلام يتلقى شكوى ضد مسلسل \"عنبر الموت\" من النقابة ا",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، تصاعد الشكوك حول وفيات المرضى في الحلقة الخامسة من «عنبر الموت»",
+          "q": "تصاعد الشكوك حول وفيات المرضى في الحلقة الخامسة من «عنبر الم",
           "image": null
         },
         {
@@ -98,52 +98,44 @@
           "image": null
         }
       ],
-      "meta": "📌 لعب 🔥 تريند مصر\n\n#تريند #التاني #النهارده #واسمع #الحكاية #صاحبي #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 مشاهدة مسلسل عنبر الموت 🔥 تريند مصر\n\n#مشاهدة #مسلسل #عنبر #الموت #تريند #التاني #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-1.mp3",
-      "images": [
-        "trends/trend-1-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://live.staticflickr.com/5065/5833727947_7650a3476e.jpg",
-          "license": "by-nc-sa",
-          "creator": "-cancel-"
-        }
-      ]
+      "images": [],
+      "credits": []
     },
     {
       "id": 2,
-      "title": "find my audio twin",
-      "traffic": "100+",
+      "title": "احمد عبده ماهر",
+      "traffic": "200+",
       "headlines": [
-        "Here’s Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet",
-        "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
-        "Bad Bunny Is Spotify’s Global Top Artist for a Record Fifth Time"
+        "محام: القبض على أحمد عبده ماهر على خلفية بلاغات بسب صحابة الرسول",
+        "القبض على أحمد عبده ماهر بتهمة الإساءة لمقام النبوة",
+        "محامٍ: القبض على أحمد عبده ماهر تنفيذًا لقرار ضبطه وإحضاره في بلاغات تتهمه بإهانة مقام النبوة وسب الصحابة"
       ],
-      "script": "find my audio twin.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Here’s Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet واللي بعده، Spotify Wrapped: What this year's streaming stats tell us about the state of music وآخر حاجة، Bad Bunny Is Spotify’s Global Top Artist for a Record Fifth Time واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "احمد عبده ماهر.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، محام: القبض على أحمد عبده ماهر على خلفية بلاغات بسب صحابة الرسول واللي بعده، القبض على أحمد عبده ماهر بتهمة الإساءة لمقام النبوة وآخر حاجة، محامٍ: القبض على أحمد عبده ماهر تنفيذًا لقرار ضبطه وإحضاره في بلاغات تتهمه بإهانة مقام ... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "find my audio twin.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "find my audio twin",
+          "text": "احمد عبده ماهر.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "احمد عبده ماهر",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Here’s Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet",
-          "q": "Here’s Everything That Makes 2026 Wrapped Your Most Personal",
+          "text": "بص يا صاحبي، محام: القبض على أحمد عبده ماهر على خلفية بلاغات بسب صحابة الرسول",
+          "q": "محام: القبض على أحمد عبده ماهر على خلفية بلاغات بسب صحابة ال",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Spotify Wrapped: What this year's streaming stats tell us about the state of music",
-          "q": "Spotify Wrapped: What this year's streaming stats tell us ab",
+          "text": "واللي بعده، القبض على أحمد عبده ماهر بتهمة الإساءة لمقام النبوة",
+          "q": "القبض على أحمد عبده ماهر بتهمة الإساءة لمقام النبوة",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Bad Bunny Is Spotify’s Global Top Artist for a Record Fifth Time",
-          "q": "Bad Bunny Is Spotify’s Global Top Artist for a Record Fifth ",
+          "text": "وآخر حاجة، محامٍ: القبض على أحمد عبده ماهر تنفيذًا لقرار ضبطه وإحضاره في بلاغات تتهمه بإهانة مقام ...",
+          "q": "محامٍ: القبض على أحمد عبده ماهر تنفيذًا لقرار ضبطه وإحضاره ف",
           "image": null
         },
         {
@@ -153,44 +145,44 @@
           "image": null
         }
       ],
-      "meta": "📌 find my audio twin 🔥 تريند مصر\n\n#find #audio #twin #تريند #التالت #النهارده #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 احمد عبده ماهر 🔥 تريند مصر\n\n#احمد #عبده #ماهر #تريند #التالت #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-2.mp3",
       "images": [],
       "credits": []
     },
     {
       "id": 3,
-      "title": "يوفنتوس ضد ساسولو",
-      "traffic": "500+",
+      "title": "حسين امين",
+      "traffic": "100+",
       "headlines": [
-        "يوفنتوس للتعويض وإنتر تأهل في «الكأس»",
-        "القنوات الناقلة لـ بث مباشر مباراة يوفنتوس ضد ساسولو الآن في كأس إيطاليا 2026-2027 والموعد",
-        "ميليك يعود إلى قائمة يوفنتوس بعد غياب 241 يومًا.. هل تكون مشاركته الأخيرة؟"
+        "\"العلاج أثر على قوته البدنية\".. شقيقة نجم منتخب الشباب السابق تكشف تفاصيل حالته",
+        "بيراميدز يكلف «زاهر» بالتواصل مع أسرة حسين أمين",
+        "\"يعاني من مرض نفسي\".. شقيقة حسين أمين تكشف تطورات حالته الصحية (فيديو)"
       ],
-      "script": "يوفنتوس ضد ساسولو.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، يوفنتوس للتعويض وإنتر تأهل في «الكأس» واللي بعده، القنوات الناقلة لـ بث مباشر مباراة يوفنتوس ضد ساسولو الآن في كأس إيطاليا 2026-2027 والموعد وآخر حاجة، ميليك يعود إلى قائمة يوفنتوس بعد غياب 241 يومًا.. هل تكون مشاركته الأخيرة؟ واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "حسين امين.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، \"العلاج أثر على قوته البدنية\".. شقيقة نجم منتخب الشباب السابق تكشف تفاصيل حالته واللي بعده، بيراميدز يكلف «زاهر» بالتواصل مع أسرة حسين أمين وآخر حاجة، \"يعاني من مرض نفسي\".. شقيقة حسين أمين تكشف تطورات حالته الصحية (فيديو) واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "يوفنتوس ضد ساسولو.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "يوفنتوس ضد ساسولو",
+          "text": "حسين امين.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "حسين امين",
+          "image": "trends/trend-3-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، \"العلاج أثر على قوته البدنية\".. شقيقة نجم منتخب الشباب السابق تكشف تفاصيل حالته",
+          "q": "\"العلاج أثر على قوته البدنية\".. شقيقة نجم منتخب الشباب الساب",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، يوفنتوس للتعويض وإنتر تأهل في «الكأس»",
-          "q": "يوفنتوس للتعويض وإنتر تأهل في «الكأس»",
+          "text": "واللي بعده، بيراميدز يكلف «زاهر» بالتواصل مع أسرة حسين أمين",
+          "q": "بيراميدز يكلف «زاهر» بالتواصل مع أسرة حسين أمين",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، القنوات الناقلة لـ بث مباشر مباراة يوفنتوس ضد ساسولو الآن في كأس إيطاليا 2026-2027 والموعد",
-          "q": "القنوات الناقلة لـ بث مباشر مباراة يوفنتوس ضد ساسولو الآن في",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، ميليك يعود إلى قائمة يوفنتوس بعد غياب 241 يومًا.. هل تكون مشاركته الأخيرة؟",
-          "q": "ميليك يعود إلى قائمة يوفنتوس بعد غياب 241 يومًا.. هل تكون مش",
+          "text": "وآخر حاجة، \"يعاني من مرض نفسي\".. شقيقة حسين أمين تكشف تطورات حالته الصحية (فيديو)",
+          "q": "\"يعاني من مرض نفسي\".. شقيقة حسين أمين تكشف تطورات حالته الصح",
           "image": null
         },
         {
@@ -200,44 +192,52 @@
           "image": null
         }
       ],
-      "meta": "📌 يوفنتوس ضد ساسولو 🔥 تريند مصر\n\n#يوفنتوس #ساسولو #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [],
-      "credits": []
+      "meta": "📌 حسين امين 🔥 تريند مصر\n\n#حسين #امين #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-3.mp3",
+      "images": [
+        "trends/trend-3-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/%D9%85%D8%B3%D9%84%D8%B3%D9%84_%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9.jpg",
+          "license": "by-sa",
+          "creator": "مسلسل العمارة"
+        }
+      ]
     },
     {
       "id": 4,
-      "title": "juventus vs sassuolo",
-      "traffic": "500+",
+      "title": "القاهرة",
+      "traffic": "1000+",
       "headlines": [
-        "Spalletti: \"We need to rebuild the right spirit for the next match\"",
-        "Arkadiusz Milik returns to Juventus squad after 241 days out",
-        "Coppa Italia: Juventus vs Sassuolo"
+        "محاولة تخريب تطال أحد تماثيل الكباش وسط القاهرة",
+        "\"مهتز نفسياً\".. \"الداخلية\" المصرية تعلق على واقعة \"تسلق شخص تمثالاً بميدان التحرير\"",
+        "بعد تعرضه للتخريب.. بدء أعمال ترميم تمثال الكباش بميدان التحرير"
       ],
-      "script": "juventus vs sassuolo.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Spalletti: \"We need to rebuild the right spirit for the next match\" واللي بعده، Arkadiusz Milik returns to Juventus squad after 241 days out وآخر حاجة، Coppa Italia: Juventus vs Sassuolo واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "القاهرة.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، محاولة تخريب تطال أحد تماثيل الكباش وسط القاهرة واللي بعده، \"مهتز نفسياً\".. \"الداخلية\" المصرية تعلق على واقعة \"تسلق شخص تمثالاً بميدان التحرير\" وآخر حاجة، بعد تعرضه للتخريب.. بدء أعمال ترميم تمثال الكباش بميدان التحرير واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "juventus vs sassuolo.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "juventus vs sassuolo",
+          "text": "القاهرة.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "القاهرة",
+          "image": "trends/trend-4-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، محاولة تخريب تطال أحد تماثيل الكباش وسط القاهرة",
+          "q": "محاولة تخريب تطال أحد تماثيل الكباش وسط القاهرة",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Spalletti: \"We need to rebuild the right spirit for the next match\"",
-          "q": "Spalletti: \"We need to rebuild the right spirit for the next",
+          "text": "واللي بعده، \"مهتز نفسياً\".. \"الداخلية\" المصرية تعلق على واقعة \"تسلق شخص تمثالاً بميدان التحرير\"",
+          "q": "\"مهتز نفسياً\".. \"الداخلية\" المصرية تعلق على واقعة \"تسلق شخص ",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Arkadiusz Milik returns to Juventus squad after 241 days out",
-          "q": "Arkadiusz Milik returns to Juventus squad after 241 days out",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Coppa Italia: Juventus vs Sassuolo",
-          "q": "Coppa Italia: Juventus vs Sassuolo",
+          "text": "وآخر حاجة، بعد تعرضه للتخريب.. بدء أعمال ترميم تمثال الكباش بميدان التحرير",
+          "q": "بعد تعرضه للتخريب.. بدء أعمال ترميم تمثال الكباش بميدان التح",
           "image": null
         },
         {
@@ -247,10 +247,18 @@
           "image": null
         }
       ],
-      "meta": "📌 juventus vs sassuolo 🔥 تريند مصر\n\n#juventus #sassuolo #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 القاهرة 🔥 تريند مصر\n\n#القاهرة #تريند #الخامس #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-4.mp3",
-      "images": [],
-      "credits": []
+      "images": [
+        "trends/trend-4-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/%D9%85%D8%AD%D8%B7%D8%A9_%D8%B1%D9%88%D8%B6_%D8%A7%D9%84%D9%81%D8%B1%D8%AC-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.jpg",
+          "license": "by-sa",
+          "creator": "Faris knight"
+        }
+      ]
     }
   ]
 }
