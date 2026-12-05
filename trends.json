@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-05T12:59:18.709260+00:00",
+  "generated_at": "2026-12-05T18:50:47.458684+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "مدرب",
-      "traffic": "500+",
+      "title": "برايتون",
+      "traffic": "200+",
       "headlines": [
-        "الأهلي يُجمّد مفاوضات المدرب الجديد بسبب قرار الخطيب وياسين منصور",
-        "\"كاريزما وصدامات وجرأة\" ..هل وجد الأهلي نسخة جديدة من جوزيه؟.. 7 أوجه تشابه مع ستانكوفيتش",
-        "تقرير صربي: الأهلي يعرض على ستانكوفيتش 100 ألف يورو لتدريب الفريق"
+        "توقعات مباراة نوتنغهام فورست وبرايتون: يواجه الفريق المضيف تحدياً كبيراً.",
+        "تشكيل مباراة نوتنجهام وبرايتون في الدوري الإنجليزي",
+        "مشاهدة مباراة نوتينغهام وبرايتون في الدوري الإنجليزي الممتاز بث مباشر"
       ],
-      "script": "مدرب.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، الأهلي يُجمّد مفاوضات المدرب الجديد بسبب قرار الخطيب وياسين منصور واللي بعده، \"كاريزما وصدامات وجرأة\" ..هل وجد الأهلي نسخة جديدة من جوزيه؟.. 7 أوجه تشابه مع ستانكوفيتش وآخر حاجة، تقرير صربي: الأهلي يعرض على ستانكوفيتش 100 ألف يورو لتدريب الفريق واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "برايتون.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، توقعات مباراة نوتنغهام فورست وبرايتون: يواجه الفريق المضيف تحدياً كبيراً. واللي بعده، تشكيل مباراة نوتنجهام وبرايتون في الدوري الإنجليزي وآخر حاجة، مشاهدة مباراة نوتينغهام وبرايتون في الدوري الإنجليزي الممتاز بث مباشر واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "مدرب.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "مدرب",
+          "text": "برايتون.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "برايتون",
           "image": "trends/trend-0-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، الأهلي يُجمّد مفاوضات المدرب الجديد بسبب قرار الخطيب وياسين منصور",
-          "q": "الأهلي يُجمّد مفاوضات المدرب الجديد بسبب قرار الخطيب وياسين ",
+          "text": "بص يا صاحبي، توقعات مباراة نوتنغهام فورست وبرايتون: يواجه الفريق المضيف تحدياً كبيراً.",
+          "q": "توقعات مباراة نوتنغهام فورست وبرايتون: يواجه الفريق المضيف ت",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، \"كاريزما وصدامات وجرأة\" ..هل وجد الأهلي نسخة جديدة من جوزيه؟.. 7 أوجه تشابه مع ستانكوفيتش",
-          "q": "\"كاريزما وصدامات وجرأة\" ..هل وجد الأهلي نسخة جديدة من جوزيه؟",
+          "text": "واللي بعده، تشكيل مباراة نوتنجهام وبرايتون في الدوري الإنجليزي",
+          "q": "تشكيل مباراة نوتنجهام وبرايتون في الدوري الإنجليزي",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، تقرير صربي: الأهلي يعرض على ستانكوفيتش 100 ألف يورو لتدريب الفريق",
-          "q": "تقرير صربي: الأهلي يعرض على ستانكوفيتش 100 ألف يورو لتدريب ا",
+          "text": "وآخر حاجة، مشاهدة مباراة نوتينغهام وبرايتون في الدوري الإنجليزي الممتاز بث مباشر",
+          "q": "مشاهدة مباراة نوتينغهام وبرايتون في الدوري الإنجليزي الممتاز",
           "image": null
         },
         {
@@ -43,52 +43,52 @@
           "image": null
         }
       ],
-      "meta": "📌 مدرب 🔥 تريند مصر\n\n#مدرب #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 برايتون 🔥 تريند مصر\n\n#برايتون #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": null,
       "images": [
         "trends/trend-0-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/%D8%A7%D9%84%D9%83%D8%A7%D8%A8%D8%AA%D9%86_%D8%A7%D8%B3%D8%B9%D8%AF_%D9%85%D8%B9_%D9%85%D8%AF%D8%B1%D8%A8_%D8%A7%D9%84%D9%85%D8%AA%D8%AE%D8%A8_%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A.jpg",
-          "license": "by-sa",
-          "creator": "Mohdcls"
+          "src": "https://live.staticflickr.com/3182/2678123749_2c8266ec80_b.jpg",
+          "license": "by",
+          "creator": "Hossam el-Hamalawy حسام الحملاوي"
         }
       ]
     },
     {
       "id": 1,
-      "title": "تشيلسي ضد ليفربول",
-      "traffic": "10000+",
+      "title": "serie a",
+      "traffic": "100+",
       "headlines": [
-        "إيزاك ضد ويلبيك.. تشكيل مباراة ليفربول وتشيلسي في الدوري الإنجليزي",
-        "مواعيد مباريات اليوم السبت 5 - 12 - 2026 والقنوات الناقلة",
-        "التشكيل الرسمي لمباراة تشيلسي و ليفربول ببطولة الدوري الإنجليزي"
+        "Napoli, i convocati per il Lecce: in lista Di Lorenzo e Badiashile. Ancora out De Bruyne",
+        "Prove di 4-4-2 in casa Allegri: il punto",
+        "Napoli-Lecce, dove vedere la partita in tv: gli orari"
       ],
-      "script": "تشيلسي ضد ليفربول.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، إيزاك ضد ويلبيك.. تشكيل مباراة ليفربول وتشيلسي في الدوري الإنجليزي واللي بعده، مواعيد مباريات اليوم السبت 5 وآخر حاجة، التشكيل الرسمي لمباراة تشيلسي و ليفربول ببطولة الدوري الإنجليزي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "serie a.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Napoli, i convocati per il Lecce: in lista Di Lorenzo e Badiashile. Ancora out De Bruyne واللي بعده، Prove di 4-4-2 in casa Allegri: il punto وآخر حاجة، Napoli-Lecce, dove vedere la partita in tv: gli orari واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "تشيلسي ضد ليفربول.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "تشيلسي ضد ليفربول",
+          "text": "serie a.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "serie a",
+          "image": "trends/trend-1-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Napoli, i convocati per il Lecce: in lista Di Lorenzo e Badiashile. Ancora out De Bruyne",
+          "q": "Napoli, i convocati per il Lecce: in lista Di Lorenzo e Badi",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، إيزاك ضد ويلبيك.. تشكيل مباراة ليفربول وتشيلسي في الدوري الإنجليزي",
-          "q": "إيزاك ضد ويلبيك.. تشكيل مباراة ليفربول وتشيلسي في الدوري الإ",
+          "text": "واللي بعده، Prove di 4-4-2 in casa Allegri: il punto",
+          "q": "Prove di 4-4-2 in casa Allegri: il punto",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، مواعيد مباريات اليوم السبت 5",
-          "q": "مواعيد مباريات اليوم السبت 5",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، التشكيل الرسمي لمباراة تشيلسي و ليفربول ببطولة الدوري الإنجليزي",
-          "q": "التشكيل الرسمي لمباراة تشيلسي و ليفربول ببطولة الدوري الإنجل",
+          "text": "وآخر حاجة، Napoli-Lecce, dove vedere la partita in tv: gli orari",
+          "q": "Napoli-Lecce, dove vedere la partita in tv: gli orari",
           "image": null
         },
         {
@@ -98,45 +98,53 @@
           "image": null
         }
       ],
-      "meta": "📌 تشيلسي ضد ليفربول 🔥 تريند مصر\n\n#تشيلسي #ليفربول #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [],
-      "credits": []
+      "meta": "📌 serie a 🔥 تريند مصر\n\n#serie #تريند #التاني #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-1.mp3",
+      "images": [
+        "trends/trend-1-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/5452/18666753020_2e84f651b4_b.jpg",
+          "license": "by",
+          "creator": "@Tuncay"
+        }
+      ]
     },
     {
       "id": 2,
-      "title": "chelsea vs liverpool",
-      "traffic": "5000+",
+      "title": "android 18",
+      "traffic": "100+",
       "headlines": [
-        "Chelsea vs Liverpool: Premier League preview, team news, stats & head-to-head",
-        "Team news: Confirmed Liverpool line-up v Chelsea",
-        "Confirmed Chelsea line up vs Liverpool | News | Official Site"
+        "Google rolling out Android 18 Beta 1 for Pixel",
+        "Android 18's dessert codename is a Japanese treat you've probably never tried",
+        "How to Download Android 18 on Your Pixel Phone"
       ],
-      "script": "chelsea vs liverpool.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Chelsea vs Liverpool: Premier League preview, team news, stats & head-to-head واللي بعده، Team news: Confirmed Liverpool line-up v Chelsea وآخر حاجة، Confirmed Chelsea line up vs Liverpool واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "android 18.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Google rolling out Android 18 Beta 1 for Pixel واللي بعده، Android 18's dessert codename is a Japanese treat you've probably never tried وآخر حاجة، How to Download Android 18 on Your Pixel Phone واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "chelsea vs liverpool.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "chelsea vs liverpool",
+          "text": "android 18.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "android 18",
           "image": "trends/trend-2-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Chelsea vs Liverpool: Premier League preview, team news, stats & head-to-head",
-          "q": "Chelsea vs Liverpool: Premier League preview, team news, sta",
+          "text": "بص يا صاحبي، Google rolling out Android 18 Beta 1 for Pixel",
+          "q": "Google rolling out Android 18 Beta 1 for Pixel",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Team news: Confirmed Liverpool line-up v Chelsea",
-          "q": "Team news: Confirmed Liverpool line-up v Chelsea",
+          "text": "واللي بعده، Android 18's dessert codename is a Japanese treat you've probably never tried",
+          "q": "Android 18's dessert codename is a Japanese treat you've pro",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Confirmed Chelsea line up vs Liverpool",
-          "q": "Confirmed Chelsea line up vs Liverpool",
-          "image": "trends/trend-2-seg3.jpg"
+          "text": "وآخر حاجة، How to Download Android 18 on Your Pixel Phone",
+          "q": "How to Download Android 18 on Your Pixel Phone",
+          "image": null
         },
         {
           "role": "outro",
@@ -145,58 +153,52 @@
           "image": null
         }
       ],
-      "meta": "📌 chelsea vs liverpool 🔥 تريند مصر\n\n#chelsea #liverpool #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 android 18 🔥 تريند مصر\n\n#android #تريند #التالت #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": null,
       "images": [
-        "trends/trend-2-seg0.jpg",
-        "trends/trend-2-seg3.jpg"
+        "trends/trend-2-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/60/186287371_dbde957450_b.jpg",
-          "license": "by",
-          "creator": "Paul Keller"
-        },
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Chelsea_vs_Liverpool_2008-04-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
+          "src": "https://live.staticflickr.com/735/21264040726_e82c882751_b.jpg",
+          "license": "by-nc-sa",
+          "creator": "Alain-Christian"
         }
       ]
     },
     {
       "id": 3,
-      "title": "هالة صدقي",
+      "title": "حسين أمين",
       "traffic": "500+",
       "headlines": [
-        "هالة صدقي: أحمد زكي صفعني.. وعادل إمام فاجأني برد فعله",
-        "هالة صدقي: سعاد حسني عاشت نجمة منذ طفولتها ولم تستطع التصالح مع فكرة تقدم العمر",
-        "خلطة سعاد حسنى السرية.. خفة ظل وموهبة أجادت أصعب الأدوار"
+        "\"النادي لن يتخلى عن أبنائه\".. الخطيب يستقبل حسين أمين في مقر الأهلي (صور)",
+        "الأهلي يتعهد برعايته.. حسين أمين من برونزية مونديال الشباب إلى محنة المرض",
+        "مش هيسبنا.. شقيقة حسين أمين تكشف وعد محمود الخطيب للأسرة"
       ],
-      "script": "هالة صدقي.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، هالة صدقي: أحمد زكي صفعني.. وعادل إمام فاجأني برد فعله واللي بعده، هالة صدقي: سعاد حسني عاشت نجمة منذ طفولتها ولم تستطع التصالح مع فكرة تقدم العمر وآخر حاجة، خلطة سعاد حسنى السرية.. خفة ظل وموهبة أجادت أصعب الأدوار واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "حسين أمين.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، \"النادي لن يتخلى عن أبنائه\".. الخطيب يستقبل حسين أمين في مقر الأهلي (صور) واللي بعده، الأهلي يتعهد برعايته.. حسين أمين من برونزية مونديال الشباب إلى محنة المرض وآخر حاجة، مش هيسبنا.. شقيقة حسين أمين تكشف وعد محمود الخطيب للأسرة واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "هالة صدقي.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "هالة صدقي",
+          "text": "حسين أمين.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "حسين أمين",
           "image": "trends/trend-3-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، هالة صدقي: أحمد زكي صفعني.. وعادل إمام فاجأني برد فعله",
-          "q": "هالة صدقي: أحمد زكي صفعني.. وعادل إمام فاجأني برد فعله",
+          "text": "بص يا صاحبي، \"النادي لن يتخلى عن أبنائه\".. الخطيب يستقبل حسين أمين في مقر الأهلي (صور)",
+          "q": "\"النادي لن يتخلى عن أبنائه\".. الخطيب يستقبل حسين أمين في مقر",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، هالة صدقي: سعاد حسني عاشت نجمة منذ طفولتها ولم تستطع التصالح مع فكرة تقدم العمر",
-          "q": "هالة صدقي: سعاد حسني عاشت نجمة منذ طفولتها ولم تستطع التصالح",
+          "text": "واللي بعده، الأهلي يتعهد برعايته.. حسين أمين من برونزية مونديال الشباب إلى محنة المرض",
+          "q": "الأهلي يتعهد برعايته.. حسين أمين من برونزية مونديال الشباب إ",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، خلطة سعاد حسنى السرية.. خفة ظل وموهبة أجادت أصعب الأدوار",
-          "q": "خلطة سعاد حسنى السرية.. خفة ظل وموهبة أجادت أصعب الأدوار",
+          "text": "وآخر حاجة، مش هيسبنا.. شقيقة حسين أمين تكشف وعد محمود الخطيب للأسرة",
+          "q": "مش هيسبنا.. شقيقة حسين أمين تكشف وعد محمود الخطيب للأسرة",
           "image": null
         },
         {
@@ -206,52 +208,52 @@
           "image": null
         }
       ],
-      "meta": "📌 هالة صدقي 🔥 تريند مصر\n\n#هالة #صدقي #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-3.mp3",
+      "meta": "📌 حسين أمين 🔥 تريند مصر\n\n#حسين #أمين #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
       "images": [
         "trends/trend-3-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Sherifa_shoukry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/%D8%AD%D8%B3%D9%8A%D9%86_%D8%A3%D9%85%D9%8A%D9%86.jpg",
+          "license": "by-sa",
+          "creator": "حسين أمين"
         }
       ]
     },
     {
       "id": 4,
-      "title": "إخلاء",
-      "traffic": "500+",
+      "title": "man utd vs coventry city",
+      "traffic": "100+",
       "headlines": [
-        "نتائج وتوصيات معاينة «المهندسين» لمبنى السنبلاوين المائل",
-        "العمارة المائلة.. حاسبوا من أمالها.. لا من استعدلها",
-        "اللجنة المشكلة لفحص عقار الدقهلية المائل: لم نلحظ الميل المذكور في التقارير"
+        "Man Utd vs Coventry LIVE! Premier League match updates, news and score",
+        "Manchester United game to take place after fan protest causes delay",
+        "Manchester United face Coventry after protest delay; Nottingham Forest v Brighton: football - live"
       ],
-      "script": "إخلاء.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، نتائج وتوصيات معاينة «المهندسين» لمبنى السنبلاوين المائل واللي بعده، العمارة المائلة.. حاسبوا من أمالها.. لا من استعدلها وآخر حاجة، اللجنة المشكلة لفحص عقار الدقهلية المائل: لم نلحظ الميل المذكور في التقارير واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "man utd vs coventry city.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Man Utd vs Coventry LIVE! Premier League match updates, news and score واللي بعده، Manchester United game to take place after fan protest causes delay وآخر حاجة، Manchester United face Coventry after protest delay; Nottingham Forest v Brighton: foot... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "إخلاء.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "إخلاء",
-          "image": "trends/trend-4-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، نتائج وتوصيات معاينة «المهندسين» لمبنى السنبلاوين المائل",
-          "q": "نتائج وتوصيات معاينة «المهندسين» لمبنى السنبلاوين المائل",
+          "text": "man utd vs coventry city.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "man utd vs coventry city",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، العمارة المائلة.. حاسبوا من أمالها.. لا من استعدلها",
-          "q": "العمارة المائلة.. حاسبوا من أمالها.. لا من استعدلها",
+          "text": "بص يا صاحبي، Man Utd vs Coventry LIVE! Premier League match updates, news and score",
+          "q": "Man Utd vs Coventry LIVE! Premier League match updates, news",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، اللجنة المشكلة لفحص عقار الدقهلية المائل: لم نلحظ الميل المذكور في التقارير",
-          "q": "اللجنة المشكلة لفحص عقار الدقهلية المائل: لم نلحظ الميل المذ",
+          "text": "واللي بعده، Manchester United game to take place after fan protest causes delay",
+          "q": "Manchester United game to take place after fan protest cause",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Manchester United face Coventry after protest delay; Nottingham Forest v Brighton: foot...",
+          "q": "Manchester United face Coventry after protest delay; Notting",
           "image": null
         },
         {
@@ -261,18 +263,10 @@
           "image": null
         }
       ],
-      "meta": "📌 إخلاء 🔥 تريند مصر\n\n#إخلاء #تريند #الخامس #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-4.mp3",
-      "images": [
-        "trends/trend-4-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://live.staticflickr.com/2873/12669020833_c6ed721beb_b.jpg",
-          "license": "by-nc-nd",
-          "creator": "Tarek RABAA's case"
-        }
-      ]
+      "meta": "📌 man utd vs coventry city 🔥 تريند مصر\n\n#coventry #city #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
+      "images": [],
+      "credits": []
     }
   ]
 }
