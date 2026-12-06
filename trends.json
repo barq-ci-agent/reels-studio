@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-05T18:50:47.458684+00:00",
+  "generated_at": "2026-12-06T01:05:02.038478+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "برايتون",
-      "traffic": "200+",
+      "title": "gta6",
+      "traffic": "100+",
       "headlines": [
-        "توقعات مباراة نوتنغهام فورست وبرايتون: يواجه الفريق المضيف تحدياً كبيراً.",
-        "تشكيل مباراة نوتنجهام وبرايتون في الدوري الإنجليزي",
-        "مشاهدة مباراة نوتينغهام وبرايتون في الدوري الإنجليزي الممتاز بث مباشر"
+        "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
+        "Rockstar Donates GTA VI Archive to National Library of France",
+        "GTA VI design documents join collections of France's national library"
       ],
-      "script": "برايتون.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، توقعات مباراة نوتنغهام فورست وبرايتون: يواجه الفريق المضيف تحدياً كبيراً. واللي بعده، تشكيل مباراة نوتنجهام وبرايتون في الدوري الإنجليزي وآخر حاجة، مشاهدة مباراة نوتينغهام وبرايتون في الدوري الإنجليزي الممتاز بث مباشر واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "gta6.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Rockstar Just Preserved GTA 6's Development In An Unprecedented Way واللي بعده، Rockstar Donates GTA VI Archive to National Library of France وآخر حاجة، GTA VI design documents join collections of France's national library واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "برايتون.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "برايتون",
+          "text": "gta6.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "gta6",
           "image": "trends/trend-0-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، توقعات مباراة نوتنغهام فورست وبرايتون: يواجه الفريق المضيف تحدياً كبيراً.",
-          "q": "توقعات مباراة نوتنغهام فورست وبرايتون: يواجه الفريق المضيف ت",
+          "text": "بص يا صاحبي، Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
+          "q": "Rockstar Just Preserved GTA 6's Development In An Unpreceden",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، تشكيل مباراة نوتنجهام وبرايتون في الدوري الإنجليزي",
-          "q": "تشكيل مباراة نوتنجهام وبرايتون في الدوري الإنجليزي",
+          "text": "واللي بعده، Rockstar Donates GTA VI Archive to National Library of France",
+          "q": "Rockstar Donates GTA VI Archive to National Library of Franc",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، مشاهدة مباراة نوتينغهام وبرايتون في الدوري الإنجليزي الممتاز بث مباشر",
-          "q": "مشاهدة مباراة نوتينغهام وبرايتون في الدوري الإنجليزي الممتاز",
+          "text": "وآخر حاجة، GTA VI design documents join collections of France's national library",
+          "q": "GTA VI design documents join collections of France's nationa",
           "image": null
         },
         {
@@ -43,52 +43,52 @@
           "image": null
         }
       ],
-      "meta": "📌 برايتون 🔥 تريند مصر\n\n#برايتون #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 gta6 🔥 تريند مصر\n\n#gta6 #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-0.mp3",
       "images": [
         "trends/trend-0-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/3182/2678123749_2c8266ec80_b.jpg",
-          "license": "by",
-          "creator": "Hossam el-Hamalawy حسام الحملاوي"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Grand_Theft_Auto_VI_trailer_1_date.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
         }
       ]
     },
     {
       "id": 1,
-      "title": "serie a",
+      "title": "هاتف ذكي",
       "traffic": "100+",
       "headlines": [
-        "Napoli, i convocati per il Lecce: in lista Di Lorenzo e Badiashile. Ancora out De Bruyne",
-        "Prove di 4-4-2 in casa Allegri: il punto",
-        "Napoli-Lecce, dove vedere la partita in tv: gli orari"
+        "ميتا تدرس تطوير جهاز محمول ينافس الهواتف الذكية",
+        "بـ 299 دولارا واتصال 5G مجاني لعام.. هل يستحق جهاز Meta Muse Charm أن يكون جهازا إضافيا في جيبك ؟",
+        "«ميتا» تطرح «ميوز تشارم» بسعر 299 دولارًا.. هل تبدأ مرحلة ما بعد الهواتف الذكية؟"
       ],
-      "script": "serie a.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Napoli, i convocati per il Lecce: in lista Di Lorenzo e Badiashile. Ancora out De Bruyne واللي بعده، Prove di 4-4-2 in casa Allegri: il punto وآخر حاجة، Napoli-Lecce, dove vedere la partita in tv: gli orari واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "هاتف ذكي.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، ميتا تدرس تطوير جهاز محمول ينافس الهواتف الذكية واللي بعده، بـ 299 دولارا واتصال 5G مجاني لعام.. هل يستحق جهاز Meta Muse Charm أن يكون جهازا إضافيا... وآخر حاجة، «ميتا» تطرح «ميوز تشارم» بسعر 299 دولارًا.. هل تبدأ مرحلة ما بعد الهواتف الذكية؟ واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "serie a.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "serie a",
-          "image": "trends/trend-1-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Napoli, i convocati per il Lecce: in lista Di Lorenzo e Badiashile. Ancora out De Bruyne",
-          "q": "Napoli, i convocati per il Lecce: in lista Di Lorenzo e Badi",
+          "text": "هاتف ذكي.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "هاتف ذكي",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Prove di 4-4-2 in casa Allegri: il punto",
-          "q": "Prove di 4-4-2 in casa Allegri: il punto",
+          "text": "بص يا صاحبي، ميتا تدرس تطوير جهاز محمول ينافس الهواتف الذكية",
+          "q": "ميتا تدرس تطوير جهاز محمول ينافس الهواتف الذكية",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Napoli-Lecce, dove vedere la partita in tv: gli orari",
-          "q": "Napoli-Lecce, dove vedere la partita in tv: gli orari",
+          "text": "واللي بعده، بـ 299 دولارا واتصال 5G مجاني لعام.. هل يستحق جهاز Meta Muse Charm أن يكون جهازا إضافيا...",
+          "q": "بـ 299 دولارا واتصال 5G مجاني لعام.. هل يستحق جهاز Meta Muse",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، «ميتا» تطرح «ميوز تشارم» بسعر 299 دولارًا.. هل تبدأ مرحلة ما بعد الهواتف الذكية؟",
+          "q": "«ميتا» تطرح «ميوز تشارم» بسعر 299 دولارًا.. هل تبدأ مرحلة ما",
           "image": null
         },
         {
@@ -98,52 +98,44 @@
           "image": null
         }
       ],
-      "meta": "📌 serie a 🔥 تريند مصر\n\n#serie #تريند #التاني #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 هاتف ذكي 🔥 تريند مصر\n\n#هاتف #تريند #التاني #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-1.mp3",
-      "images": [
-        "trends/trend-1-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://live.staticflickr.com/5452/18666753020_2e84f651b4_b.jpg",
-          "license": "by",
-          "creator": "@Tuncay"
-        }
-      ]
+      "images": [],
+      "credits": []
     },
     {
       "id": 2,
-      "title": "android 18",
-      "traffic": "100+",
+      "title": "fc barcelona vs rc celta de vigo standings",
+      "traffic": "5000+",
       "headlines": [
-        "Google rolling out Android 18 Beta 1 for Pixel",
-        "Android 18's dessert codename is a Japanese treat you've probably never tried",
-        "How to Download Android 18 on Your Pixel Phone"
+        "Barcelona 4-1 Celta Vigo: Raphinha hits 100th goal as Barca stretch La Liga lead",
+        "Licensable picture: FC Barcelona v RC Celta de Vigo - LaLiga EA Sports 2026/27",
+        "Triple blow: Flick in a bind ahead of Manchester City clash"
       ],
-      "script": "android 18.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Google rolling out Android 18 Beta 1 for Pixel واللي بعده، Android 18's dessert codename is a Japanese treat you've probably never tried وآخر حاجة، How to Download Android 18 on Your Pixel Phone واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "fc barcelona vs rc celta de vigo standings.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Barcelona 4-1 Celta Vigo: Raphinha hits 100th goal as Barca stretch La Liga lead واللي بعده، Licensable picture: FC Barcelona v RC Celta de Vigo وآخر حاجة، Triple blow: Flick in a bind ahead of Manchester City clash واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "android 18.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "android 18",
-          "image": "trends/trend-2-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Google rolling out Android 18 Beta 1 for Pixel",
-          "q": "Google rolling out Android 18 Beta 1 for Pixel",
+          "text": "fc barcelona vs rc celta de vigo standings.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "fc barcelona vs rc celta de vigo standings",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Android 18's dessert codename is a Japanese treat you've probably never tried",
-          "q": "Android 18's dessert codename is a Japanese treat you've pro",
+          "text": "بص يا صاحبي، Barcelona 4-1 Celta Vigo: Raphinha hits 100th goal as Barca stretch La Liga lead",
+          "q": "Barcelona 4-1 Celta Vigo: Raphinha hits 100th goal as Barca ",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، How to Download Android 18 on Your Pixel Phone",
-          "q": "How to Download Android 18 on Your Pixel Phone",
+          "text": "واللي بعده، Licensable picture: FC Barcelona v RC Celta de Vigo",
+          "q": "Licensable picture: FC Barcelona v RC Celta de Vigo",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Triple blow: Flick in a bind ahead of Manchester City clash",
+          "q": "Triple blow: Flick in a bind ahead of Manchester City clash",
           "image": null
         },
         {
@@ -153,52 +145,44 @@
           "image": null
         }
       ],
-      "meta": "📌 android 18 🔥 تريند مصر\n\n#android #تريند #التالت #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [
-        "trends/trend-2-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://live.staticflickr.com/735/21264040726_e82c882751_b.jpg",
-          "license": "by-nc-sa",
-          "creator": "Alain-Christian"
-        }
-      ]
+      "meta": "📌 fc barcelona vs rc celta de vigo standings 🔥 تريند مصر\n\n#barcelona #celta #vigo #standings #تريند #التالت #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-2.mp3",
+      "images": [],
+      "credits": []
     },
     {
       "id": 3,
-      "title": "حسين أمين",
-      "traffic": "500+",
+      "title": "ترتيب",
+      "traffic": "200+",
       "headlines": [
-        "\"النادي لن يتخلى عن أبنائه\".. الخطيب يستقبل حسين أمين في مقر الأهلي (صور)",
-        "الأهلي يتعهد برعايته.. حسين أمين من برونزية مونديال الشباب إلى محنة المرض",
-        "مش هيسبنا.. شقيقة حسين أمين تكشف وعد محمود الخطيب للأسرة"
+        "عشرة أسئلة رئيسية حول مباريات الجولة الـ 14",
+        "أرسنال \"المتعثر\" يتصدر.. ترتيب الدوري الإنجليزي قبل الجولة 14",
+        "مواجهات من العيار الثقيل ترسم ملامح المنافسة فى «البريميرليج»"
       ],
-      "script": "حسين أمين.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، \"النادي لن يتخلى عن أبنائه\".. الخطيب يستقبل حسين أمين في مقر الأهلي (صور) واللي بعده، الأهلي يتعهد برعايته.. حسين أمين من برونزية مونديال الشباب إلى محنة المرض وآخر حاجة، مش هيسبنا.. شقيقة حسين أمين تكشف وعد محمود الخطيب للأسرة واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "ترتيب.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، عشرة أسئلة رئيسية حول مباريات الجولة الـ 14 واللي بعده، أرسنال \"المتعثر\" يتصدر.. ترتيب الدوري الإنجليزي قبل الجولة 14 وآخر حاجة، مواجهات من العيار الثقيل ترسم ملامح المنافسة فى «البريميرليج» واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "حسين أمين.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "حسين أمين",
+          "text": "ترتيب.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "ترتيب",
           "image": "trends/trend-3-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، \"النادي لن يتخلى عن أبنائه\".. الخطيب يستقبل حسين أمين في مقر الأهلي (صور)",
-          "q": "\"النادي لن يتخلى عن أبنائه\".. الخطيب يستقبل حسين أمين في مقر",
+          "text": "بص يا صاحبي، عشرة أسئلة رئيسية حول مباريات الجولة الـ 14",
+          "q": "عشرة أسئلة رئيسية حول مباريات الجولة الـ 14",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، الأهلي يتعهد برعايته.. حسين أمين من برونزية مونديال الشباب إلى محنة المرض",
-          "q": "الأهلي يتعهد برعايته.. حسين أمين من برونزية مونديال الشباب إ",
+          "text": "واللي بعده، أرسنال \"المتعثر\" يتصدر.. ترتيب الدوري الإنجليزي قبل الجولة 14",
+          "q": "أرسنال \"المتعثر\" يتصدر.. ترتيب الدوري الإنجليزي قبل الجولة 1",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، مش هيسبنا.. شقيقة حسين أمين تكشف وعد محمود الخطيب للأسرة",
-          "q": "مش هيسبنا.. شقيقة حسين أمين تكشف وعد محمود الخطيب للأسرة",
+          "text": "وآخر حاجة، مواجهات من العيار الثقيل ترسم ملامح المنافسة فى «البريميرليج»",
+          "q": "مواجهات من العيار الثقيل ترسم ملامح المنافسة فى «البريميرليج",
           "image": null
         },
         {
@@ -208,52 +192,52 @@
           "image": null
         }
       ],
-      "meta": "📌 حسين أمين 🔥 تريند مصر\n\n#حسين #أمين #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 ترتيب 🔥 تريند مصر\n\n#ترتيب #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-3.mp3",
       "images": [
         "trends/trend-3-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/%D8%AD%D8%B3%D9%8A%D9%86_%D8%A3%D9%85%D9%8A%D9%86.jpg",
-          "license": "by-sa",
-          "creator": "حسين أمين"
+          "src": "https://live.staticflickr.com/65535/51348783552_b357d4c949_b.jpg",
+          "license": "by",
+          "creator": "Dr.Kh.Qalam"
         }
       ]
     },
     {
       "id": 4,
-      "title": "man utd vs coventry city",
-      "traffic": "100+",
+      "title": "اهلي طرابلس",
+      "traffic": "200+",
       "headlines": [
-        "Man Utd vs Coventry LIVE! Premier League match updates, news and score",
-        "Manchester United game to take place after fan protest causes delay",
-        "Manchester United face Coventry after protest delay; Nottingham Forest v Brighton: football - live"
+        "بقيادة البدري وبصمة ماييلي.. أهلي طرابلس يفوز على الجيش الملكي في الكونفدرالية",
+        "الأهلي طرابلس يواصل التألق وينتصر على الجيش الملكي",
+        "أهلي طرابلس يستهدف الفوز العاشر تواليًا مع حسام البدري أمام الجيش الملكي"
       ],
-      "script": "man utd vs coventry city.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Man Utd vs Coventry LIVE! Premier League match updates, news and score واللي بعده، Manchester United game to take place after fan protest causes delay وآخر حاجة، Manchester United face Coventry after protest delay; Nottingham Forest v Brighton: foot... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "اهلي طرابلس.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، بقيادة البدري وبصمة ماييلي.. أهلي طرابلس يفوز على الجيش الملكي في الكونفدرالية واللي بعده، الأهلي طرابلس يواصل التألق وينتصر على الجيش الملكي وآخر حاجة، أهلي طرابلس يستهدف الفوز العاشر تواليًا مع حسام البدري أمام الجيش الملكي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "man utd vs coventry city.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "man utd vs coventry city",
+          "text": "اهلي طرابلس.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "اهلي طرابلس",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Man Utd vs Coventry LIVE! Premier League match updates, news and score",
-          "q": "Man Utd vs Coventry LIVE! Premier League match updates, news",
+          "text": "بص يا صاحبي، بقيادة البدري وبصمة ماييلي.. أهلي طرابلس يفوز على الجيش الملكي في الكونفدرالية",
+          "q": "بقيادة البدري وبصمة ماييلي.. أهلي طرابلس يفوز على الجيش المل",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Manchester United game to take place after fan protest causes delay",
-          "q": "Manchester United game to take place after fan protest cause",
+          "text": "واللي بعده، الأهلي طرابلس يواصل التألق وينتصر على الجيش الملكي",
+          "q": "الأهلي طرابلس يواصل التألق وينتصر على الجيش الملكي",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Manchester United face Coventry after protest delay; Nottingham Forest v Brighton: foot...",
-          "q": "Manchester United face Coventry after protest delay; Notting",
+          "text": "وآخر حاجة، أهلي طرابلس يستهدف الفوز العاشر تواليًا مع حسام البدري أمام الجيش الملكي",
+          "q": "أهلي طرابلس يستهدف الفوز العاشر تواليًا مع حسام البدري أمام ",
           "image": null
         },
         {
@@ -263,8 +247,8 @@
           "image": null
         }
       ],
-      "meta": "📌 man utd vs coventry city 🔥 تريند مصر\n\n#coventry #city #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 اهلي طرابلس 🔥 تريند مصر\n\n#اهلي #طرابلس #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-4.mp3",
       "images": [],
       "credits": []
     }
