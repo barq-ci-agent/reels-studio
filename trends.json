@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-11T01:32:59.909216+00:00",
+  "generated_at": "2026-12-11T07:46:46.357419+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "the game awards",
+      "title": "محمد بن سلمان",
       "traffic": "100+",
       "headlines": [
-        "Watch The Game Awards 2026 Live On Disney+",
-        "Game Awards odds: GTA VI at 96% for Game of the Year, leads seven of eight categories",
-        "The Game Awards 2026—Everything Announced"
+        "السعودية.. محمد بن سلمان يحضر حفل زواج أمير سعودي",
+        "ولي العهد يشرّف حفل زواج الأمير فيصل بن أحمد بن سلمان",
+        "حفيد الملك سلمان يتزوج حفيدة خالد الفيصل مساء الخميس"
       ],
-      "script": "the game awards.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Watch The Game Awards 2026 Live On Disney+ واللي بعده، Game Awards odds: GTA VI at 96% for Game of the Year, leads seven of eight categories وآخر حاجة، The Game Awards 2026—Everything Announced واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "محمد بن سلمان.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، السعودية.. محمد بن سلمان يحضر حفل زواج أمير سعودي واللي بعده، ولي العهد يشرّف حفل زواج الأمير فيصل بن أحمد بن سلمان وآخر حاجة، حفيد الملك سلمان يتزوج حفيدة خالد الفيصل مساء الخميس واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "the game awards.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "the game awards",
+          "text": "محمد بن سلمان.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "محمد بن سلمان",
           "image": "trends/trend-0-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Watch The Game Awards 2026 Live On Disney+",
-          "q": "Watch The Game Awards 2026 Live On Disney+",
+          "text": "بص يا صاحبي، السعودية.. محمد بن سلمان يحضر حفل زواج أمير سعودي",
+          "q": "السعودية.. محمد بن سلمان يحضر حفل زواج أمير سعودي",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Game Awards odds: GTA VI at 96% for Game of the Year, leads seven of eight categories",
-          "q": "Game Awards odds: GTA VI at 96% for Game of the Year, leads ",
+          "text": "واللي بعده، ولي العهد يشرّف حفل زواج الأمير فيصل بن أحمد بن سلمان",
+          "q": "ولي العهد يشرّف حفل زواج الأمير فيصل بن أحمد بن سلمان",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، The Game Awards 2026—Everything Announced",
-          "q": "The Game Awards 2026—Everything Announced",
+          "text": "وآخر حاجة، حفيد الملك سلمان يتزوج حفيدة خالد الفيصل مساء الخميس",
+          "q": "حفيد الملك سلمان يتزوج حفيدة خالد الفيصل مساء الخميس",
           "image": null
         },
         {
@@ -43,53 +43,31 @@
           "image": null
         }
       ],
-      "meta": "📌 the game awards 🔥 تريند مصر\n\n#game #awards #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 محمد بن سلمان 🔥 تريند مصر\n\n#محمد #سلمان #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
       "images": [
         "trends/trend-0-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Hidetaka_Miyazaki%2C_The_Game_Awards_2022_%28cropped%29.png",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/%D8%A7%D9%84%D8%B5%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9_%D9%84%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%B3%D9%84%D9%85%D8%A7%D9%86_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF_%28%D9%85%D9%82%D8%B5%D9%88%D8%B5%D8%A9%29.jpg",
           "license": "by-sa",
-          "creator": "Zion Grassl"
+          "creator": "وكالة الأنباء السعودية"
         }
       ]
     },
     {
       "id": 1,
-      "title": "twitch",
-      "traffic": "200+",
-      "headlines": [
-        "Creator Kai Cenat signs groundbreaking multiyear deal with Amazon",
-        "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
-        "Influencers Are The New Athletes: Livestreamer Kai Cenat Just Signed A Reported $125 MILLION Deal With Amazon To Cover His Distribution"
-      ],
-      "script": "twitch.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Creator Kai Cenat signs groundbreaking multiyear deal with Amazon واللي بعده، Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video وآخر حاجة، Influencers Are The New Athletes: Livestreamer Kai Cenat Just Signed A Reported $125 MI... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "title": "pogoda",
+      "traffic": "100+",
+      "headlines": [],
+      "script": "pogoda.. ده تريند التاني في مصر النهارده، واسمع الحكاية! واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "twitch.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "twitch",
+          "text": "pogoda.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "pogoda",
           "image": "trends/trend-1-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Creator Kai Cenat signs groundbreaking multiyear deal with Amazon",
-          "q": "Creator Kai Cenat signs groundbreaking multiyear deal with A",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
-          "q": "Amazon signs content creator Kai Cenat to multiyear deal spa",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Influencers Are The New Athletes: Livestreamer Kai Cenat Just Signed A Reported $125 MI...",
-          "q": "Influencers Are The New Athletes: Livestreamer Kai Cenat Jus",
-          "image": null
         },
         {
           "role": "outro",
@@ -98,52 +76,52 @@
           "image": null
         }
       ],
-      "meta": "📌 twitch 🔥 تريند مصر\n\n#twitch #تريند #التاني #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 pogoda 🔥 تريند مصر\n\n#pogoda #تريند #التاني #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-1.mp3",
       "images": [
         "trends/trend-1-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/4696/40542943411_b2ac9daed5_b.jpg",
-          "license": "by-nc",
-          "creator": "BrickinNick"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/20160810_Bawbawgyi_Pogoda_Sri_Ksetra_Pyay_Myanmar_9252.jpg",
+          "license": "by-sa",
+          "creator": "Jakub Hałun"
         }
       ]
     },
     {
       "id": 2,
-      "title": "brighton & hove albion f.c. vs as monaco fc standings",
-      "traffic": "1000+",
+      "title": "برج فلكي",
+      "traffic": "200+",
       "headlines": [
-        "Brighton 2-2 Monaco: Edan Diop scores two in quick succession as Seagulls collapse in Conference League",
-        "Brighton 2-2 Monaco (Dec 10, 2026) Game Analysis",
-        "Sussex and Surrey buses disrupted in second strike over pay"
+        "برج الحوت.. حظك اليوم الجمعة 11 ديسمبر: تحلى بالصبر",
+        "توقعات الأبراج الفلكية اليوم الجمعة 11 ديسمبر 2026",
+        "حظك اليوم برج الجدي.. قرارات مهمة في العمل وبداية مرحلة من الاستقرار العاطفي"
       ],
-      "script": "brighton & hove albion f.c. vs as monaco fc standings.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Brighton 2-2 Monaco: Edan Diop scores two in quick succession as Seagulls collapse in C... واللي بعده، Brighton 2-2 Monaco (Dec 10, 2026) Game Analysis وآخر حاجة، Sussex and Surrey buses disrupted in second strike over pay واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "برج فلكي.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، برج الحوت.. حظك اليوم الجمعة 11 ديسمبر: تحلى بالصبر واللي بعده، توقعات الأبراج الفلكية اليوم الجمعة 11 ديسمبر 2026 وآخر حاجة، حظك اليوم برج الجدي.. قرارات مهمة في العمل وبداية مرحلة من الاستقرار العاطفي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "brighton & hove albion f.c. vs as monaco fc standings.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "brighton & hove albion f.c. vs as monaco fc standings",
+          "text": "برج فلكي.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "برج فلكي",
+          "image": "trends/trend-2-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، برج الحوت.. حظك اليوم الجمعة 11 ديسمبر: تحلى بالصبر",
+          "q": "برج الحوت.. حظك اليوم الجمعة 11 ديسمبر: تحلى بالصبر",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Brighton 2-2 Monaco: Edan Diop scores two in quick succession as Seagulls collapse in C...",
-          "q": "Brighton 2-2 Monaco: Edan Diop scores two in quick successio",
+          "text": "واللي بعده، توقعات الأبراج الفلكية اليوم الجمعة 11 ديسمبر 2026",
+          "q": "توقعات الأبراج الفلكية اليوم الجمعة 11 ديسمبر 2026",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Brighton 2-2 Monaco (Dec 10, 2026) Game Analysis",
-          "q": "Brighton 2-2 Monaco (Dec 10, 2026) Game Analysis",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Sussex and Surrey buses disrupted in second strike over pay",
-          "q": "Sussex and Surrey buses disrupted in second strike over pay",
+          "text": "وآخر حاجة، حظك اليوم برج الجدي.. قرارات مهمة في العمل وبداية مرحلة من الاستقرار العاطفي",
+          "q": "حظك اليوم برج الجدي.. قرارات مهمة في العمل وبداية مرحلة من ا",
           "image": null
         },
         {
@@ -153,99 +131,107 @@
           "image": null
         }
       ],
-      "meta": "📌 brighton & hove albion f.c. vs as monaco fc standings 🔥 تريند مصر\n\n#brighton #hove #albion #monaco #standings #تريند #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 برج فلكي 🔥 تريند مصر\n\n#فلكي #تريند #التالت #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-2.mp3",
-      "images": [],
-      "credits": []
-    },
-    {
-      "id": 3,
-      "title": "ac milan vs sunderland a.f.c. standings",
-      "traffic": "500+",
-      "headlines": [
-        "Watch: Jashari scores second in two games to double Milan’s lead against Sunderland",
-        "Milan’s Camarda makes history with first goal for the club in Europe",
-        "Licensable picture: SOCCER - UEFA Europa League - AC Milan vs. Sunderland AFC"
-      ],
-      "script": "ac milan vs sunderland a.f.c. standings.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Watch: Jashari scores second in two games to double Milan’s lead against Sunderland واللي بعده، Milan’s Camarda makes history with first goal for the club in Europe وآخر حاجة، Licensable picture: SOCCER واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "ac milan vs sunderland a.f.c. standings.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "ac milan vs sunderland a.f.c. standings",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Watch: Jashari scores second in two games to double Milan’s lead against Sunderland",
-          "q": "Watch: Jashari scores second in two games to double Milan’s ",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، Milan’s Camarda makes history with first goal for the club in Europe",
-          "q": "Milan’s Camarda makes history with first goal for the club i",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Licensable picture: SOCCER",
-          "q": "Licensable picture: SOCCER",
-          "image": "trends/trend-3-seg3.jpg"
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 ac milan vs sunderland a.f.c. standings 🔥 تريند مصر\n\n#milan #sunderland #standings #تريند #الرابع #النهارده #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-3.mp3",
       "images": [
-        "trends/trend-3-seg3.jpg"
+        "trends/trend-2-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/2612/4161381276_476a26fdf5_b.jpg",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Mirror_with_Zodiac_Signs%2C_12th_to_13th_century%2C_Kory%C5%8F_Dynasty_Fitzwilliam_Museum_Cambridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "big walk",
+      "traffic": "100+",
+      "headlines": [
+        "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’",
+        "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+        "'Untitled Goose Game' creator calls for XBOX boycott at the Game Awards"
+      ],
+      "script": "big walk.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Co... واللي بعده، Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards وآخر حاجة، 'Untitled Goose Game' creator calls for XBOX boycott at the Game Awards واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "big walk.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "big walk",
+          "image": "trends/trend-3-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Co...",
+          "q": "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox B",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+          "q": "Big Walk developer says ‘Free Palestine’ and calls for Xbox ",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، 'Untitled Goose Game' creator calls for XBOX boycott at the Game Awards",
+          "q": "'Untitled Goose Game' creator calls for XBOX boycott at the ",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 big walk 🔥 تريند مصر\n\n#walk #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-3.mp3",
+      "images": [
+        "trends/trend-3-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/4213/35170555691_69938001f3.jpg",
           "license": "by",
-          "creator": "Anonymous9000"
+          "creator": "Eden Project Communities"
         }
       ]
     },
     {
       "id": 4,
-      "title": "بنفيكا ضد أوفي",
-      "traffic": "100+",
+      "title": "game of the year 2026",
+      "traffic": "500+",
       "headlines": [
-        "رياضي / بنفيكا يفوز على هراكليوس بسداسية في الدوري الأوروبي",
-        "سقوط مفاجئ لبورنموث يمنح يوفنتوس صدارة الدوري الأوروبي",
-        "مباراة ميلان ضد سندرلاند بث مباشر اليوم – القنوات الناقلة ومشاهدة الدوري الأوروبي مجانًا HD | All Football"
+        "The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List)",
+        "The Game Awards Winners List And GOTY With Live Updates",
+        "The Weeknd & Michael McDonald Perform Their GTA 6 Songs At The Game Awards, Justice Drop Score Feat. Djo, Boys Noize, & More"
       ],
-      "script": "بنفيكا ضد أوفي.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، رياضي / بنفيكا يفوز على هراكليوس بسداسية في الدوري الأوروبي واللي بعده، سقوط مفاجئ لبورنموث يمنح يوفنتوس صدارة الدوري الأوروبي وآخر حاجة، مباراة ميلان ضد سندرلاند بث مباشر اليوم – القنوات الناقلة ومشاهدة الدوري الأوروبي مجانً... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "game of the year 2026.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List) واللي بعده، The Game Awards Winners List And GOTY With Live Updates وآخر حاجة، The Weeknd & Michael McDonald Perform Their GTA 6 Songs At The Game Awards, Justice Dro... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "بنفيكا ضد أوفي.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "بنفيكا ضد أوفي",
+          "text": "game of the year 2026.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "game of the year 2026",
+          "image": "trends/trend-4-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List)",
+          "q": "The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، رياضي / بنفيكا يفوز على هراكليوس بسداسية في الدوري الأوروبي",
-          "q": "رياضي / بنفيكا يفوز على هراكليوس بسداسية في الدوري الأوروبي",
+          "text": "واللي بعده، The Game Awards Winners List And GOTY With Live Updates",
+          "q": "The Game Awards Winners List And GOTY With Live Updates",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، سقوط مفاجئ لبورنموث يمنح يوفنتوس صدارة الدوري الأوروبي",
-          "q": "سقوط مفاجئ لبورنموث يمنح يوفنتوس صدارة الدوري الأوروبي",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، مباراة ميلان ضد سندرلاند بث مباشر اليوم – القنوات الناقلة ومشاهدة الدوري الأوروبي مجانً...",
-          "q": "مباراة ميلان ضد سندرلاند بث مباشر اليوم – القنوات الناقلة وم",
+          "text": "وآخر حاجة، The Weeknd & Michael McDonald Perform Their GTA 6 Songs At The Game Awards, Justice Dro...",
+          "q": "The Weeknd & Michael McDonald Perform Their GTA 6 Songs At T",
           "image": null
         },
         {
@@ -255,10 +241,18 @@
           "image": null
         }
       ],
-      "meta": "📌 بنفيكا ضد أوفي 🔥 تريند مصر\n\n#بنفيكا #أوفي #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 game of the year 2026 🔥 تريند مصر\n\n#game #year #2026 #تريند #الخامس #النهارده #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-4.mp3",
-      "images": [],
-      "credits": []
+      "images": [
+        "trends/trend-4-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Laura_Prepon_at_2026_Comiccon_Holland_-_2026-05-09_17-03-10_ILCE-7CM2_DSCMT3068_DxO.jpg",
+          "license": "by-sa",
+          "creator": "Miguel Discart & Kiri Karma"
+        }
+      ]
     }
   ]
 }
