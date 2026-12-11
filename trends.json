@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-10T19:22:28.786190+00:00",
+  "generated_at": "2026-12-11T01:32:59.909216+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "trabzonspor",
-      "traffic": "500+",
+      "title": "the game awards",
+      "traffic": "100+",
       "headlines": [
-        "Trabzonspor'da Fenerbahçe derbisi öncesi Salah'tan korkutan haber",
-        "Bordo-mavililer Avrupa’da 162. sınavında",
-        "Trabzonspor'un genç yeteneğinden forma mesajı! \"Elimden gelen en iyisini yapmaya hazırım\""
+        "Watch The Game Awards 2026 Live On Disney+",
+        "Game Awards odds: GTA VI at 96% for Game of the Year, leads seven of eight categories",
+        "The Game Awards 2026—Everything Announced"
       ],
-      "script": "trabzonspor.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Trabzonspor'da Fenerbahçe derbisi öncesi Salah'tan korkutan haber واللي بعده، Bordo-mavililer Avrupa’da 162. sınavında وآخر حاجة، Trabzonspor'un genç yeteneğinden forma mesajı! \"Elimden gelen en iyisini yapmaya hazırım\" واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "the game awards.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Watch The Game Awards 2026 Live On Disney+ واللي بعده، Game Awards odds: GTA VI at 96% for Game of the Year, leads seven of eight categories وآخر حاجة، The Game Awards 2026—Everything Announced واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "trabzonspor.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "trabzonspor",
+          "text": "the game awards.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "the game awards",
           "image": "trends/trend-0-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Trabzonspor'da Fenerbahçe derbisi öncesi Salah'tan korkutan haber",
-          "q": "Trabzonspor'da Fenerbahçe derbisi öncesi Salah'tan korkutan ",
+          "text": "بص يا صاحبي، Watch The Game Awards 2026 Live On Disney+",
+          "q": "Watch The Game Awards 2026 Live On Disney+",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Bordo-mavililer Avrupa’da 162. sınavında",
-          "q": "Bordo-mavililer Avrupa’da 162. sınavında",
+          "text": "واللي بعده، Game Awards odds: GTA VI at 96% for Game of the Year, leads seven of eight categories",
+          "q": "Game Awards odds: GTA VI at 96% for Game of the Year, leads ",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Trabzonspor'un genç yeteneğinden forma mesajı! \"Elimden gelen en iyisini yapmaya hazırım\"",
-          "q": "Trabzonspor'un genç yeteneğinden forma mesajı! \"Elimden gele",
+          "text": "وآخر حاجة، The Game Awards 2026—Everything Announced",
+          "q": "The Game Awards 2026—Everything Announced",
           "image": null
         },
         {
@@ -43,52 +43,52 @@
           "image": null
         }
       ],
-      "meta": "📌 trabzonspor 🔥 تريند مصر\n\n#trabzonspor #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 the game awards 🔥 تريند مصر\n\n#game #awards #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
       "images": [
         "trends/trend-0-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/6102/6311589286_272404ed00_b.jpg",
-          "license": "by-nc-sa",
-          "creator": "CharlesFred"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Hidetaka_Miyazaki%2C_The_Game_Awards_2022_%28cropped%29.png",
+          "license": "by-sa",
+          "creator": "Zion Grassl"
         }
       ]
     },
     {
       "id": 1,
-      "title": "مولودية الجزائر ضد وفاق سطيف",
-      "traffic": "500+",
+      "title": "twitch",
+      "traffic": "200+",
       "headlines": [
-        "مشاهدة مباراة مولودية الجزائر ووفاق سطيف في الرابطة المحترفة الجزائرية الأولى بث مباشر",
-        "الرابطة المحترفة تكشف عن حكام الجولتين المتأخرتين السادسة والتاسعة",
-        "قمتان واعدتان بملعبي الدويرة و5 جويلية الأولمبي"
+        "Creator Kai Cenat signs groundbreaking multiyear deal with Amazon",
+        "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+        "Influencers Are The New Athletes: Livestreamer Kai Cenat Just Signed A Reported $125 MILLION Deal With Amazon To Cover His Distribution"
       ],
-      "script": "مولودية الجزائر ضد وفاق سطيف.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، مشاهدة مباراة مولودية الجزائر ووفاق سطيف في الرابطة المحترفة الجزائرية الأولى بث مباشر واللي بعده، الرابطة المحترفة تكشف عن حكام الجولتين المتأخرتين السادسة والتاسعة وآخر حاجة، قمتان واعدتان بملعبي الدويرة و5 جويلية الأولمبي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "twitch.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Creator Kai Cenat signs groundbreaking multiyear deal with Amazon واللي بعده، Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video وآخر حاجة، Influencers Are The New Athletes: Livestreamer Kai Cenat Just Signed A Reported $125 MI... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "مولودية الجزائر ضد وفاق سطيف.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "مولودية الجزائر ضد وفاق سطيف",
+          "text": "twitch.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "twitch",
+          "image": "trends/trend-1-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Creator Kai Cenat signs groundbreaking multiyear deal with Amazon",
+          "q": "Creator Kai Cenat signs groundbreaking multiyear deal with A",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، مشاهدة مباراة مولودية الجزائر ووفاق سطيف في الرابطة المحترفة الجزائرية الأولى بث مباشر",
-          "q": "مشاهدة مباراة مولودية الجزائر ووفاق سطيف في الرابطة المحترفة",
+          "text": "واللي بعده، Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+          "q": "Amazon signs content creator Kai Cenat to multiyear deal spa",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، الرابطة المحترفة تكشف عن حكام الجولتين المتأخرتين السادسة والتاسعة",
-          "q": "الرابطة المحترفة تكشف عن حكام الجولتين المتأخرتين السادسة وا",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، قمتان واعدتان بملعبي الدويرة و5 جويلية الأولمبي",
-          "q": "قمتان واعدتان بملعبي الدويرة و5 جويلية الأولمبي",
+          "text": "وآخر حاجة، Influencers Are The New Athletes: Livestreamer Kai Cenat Just Signed A Reported $125 MI...",
+          "q": "Influencers Are The New Athletes: Livestreamer Kai Cenat Jus",
           "image": null
         },
         {
@@ -98,105 +98,52 @@
           "image": null
         }
       ],
-      "meta": "📌 مولودية الجزائر ضد وفاق سطيف 🔥 تريند مصر\n\n#مولودية #الجزائر #وفاق #سطيف #تريند #التاني #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 twitch 🔥 تريند مصر\n\n#twitch #تريند #التاني #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-1.mp3",
-      "images": [],
-      "credits": []
-    },
-    {
-      "id": 2,
-      "title": "europa league",
-      "traffic": "100+",
-      "headlines": [
-        "Cyprus Europa League Soccer",
-        "APTOPIX Cyprus Europa League Soccer",
-        "APTOPIX Cyprus Europa League Soccer"
-      ],
-      "script": "europa league.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Cyprus Europa League Soccer واللي بعده، APTOPIX Cyprus Europa League Soccer وآخر حاجة، APTOPIX Cyprus Europa League Soccer واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "europa league.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "europa league",
-          "image": "trends/trend-2-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Cyprus Europa League Soccer",
-          "q": "Cyprus Europa League Soccer",
-          "image": "trends/trend-2-seg1.jpg"
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، APTOPIX Cyprus Europa League Soccer",
-          "q": "APTOPIX Cyprus Europa League Soccer",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، APTOPIX Cyprus Europa League Soccer",
-          "q": "APTOPIX Cyprus Europa League Soccer",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 europa league 🔥 تريند مصر\n\n#europa #league #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
       "images": [
-        "trends/trend-2-seg0.jpg",
-        "trends/trend-2-seg1.jpg"
+        "trends/trend-1-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2012-13_Europa_League_final_-_Chelsea_FC_vs._SL_Benfica%2C_Amsterdam_ArenA%2C_kick-off.jpg",
-          "license": "by-sa",
-          "creator": "Syrcro"
-        },
-        {
-          "src": "https://live.staticflickr.com/727/33282250416_20fab9995d.jpg",
-          "license": "by-nc-sa",
-          "creator": "rscanderlecht"
+          "src": "https://live.staticflickr.com/4696/40542943411_b2ac9daed5_b.jpg",
+          "license": "by-nc",
+          "creator": "BrickinNick"
         }
       ]
     },
     {
-      "id": 3,
-      "title": "بي بي سي عربي",
-      "traffic": "500+",
+      "id": 2,
+      "title": "brighton & hove albion f.c. vs as monaco fc standings",
+      "traffic": "1000+",
       "headlines": [
-        "\"دول الخليج غاضبة من دونالد ترامب والديمقراطيين على حد سواء\" - الإيكونوميست",
-        "من النووي السعودي إلى الصحراء الغربية.. هل تكفي صداقة ترامب لحماية المصالح العربية؟",
-        "محورية الدور.. كيف أثر الإعلام الأمريكي في انتخابات الكونجرس وتداعياته على الشرق الأوسط؟"
+        "Brighton 2-2 Monaco: Edan Diop scores two in quick succession as Seagulls collapse in Conference League",
+        "Brighton 2-2 Monaco (Dec 10, 2026) Game Analysis",
+        "Sussex and Surrey buses disrupted in second strike over pay"
       ],
-      "script": "بي بي سي عربي.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، \"دول الخليج غاضبة من دونالد ترامب والديمقراطيين على حد سواء\" واللي بعده، من النووي السعودي إلى الصحراء الغربية.. هل تكفي صداقة ترامب لحماية المصالح العربية؟ وآخر حاجة، محورية الدور.. كيف أثر الإعلام الأمريكي في انتخابات الكونجرس وتداعياته على الشرق الأوسط؟ واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "brighton & hove albion f.c. vs as monaco fc standings.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Brighton 2-2 Monaco: Edan Diop scores two in quick succession as Seagulls collapse in C... واللي بعده، Brighton 2-2 Monaco (Dec 10, 2026) Game Analysis وآخر حاجة، Sussex and Surrey buses disrupted in second strike over pay واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "بي بي سي عربي.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "بي بي سي عربي",
-          "image": "trends/trend-3-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، \"دول الخليج غاضبة من دونالد ترامب والديمقراطيين على حد سواء\"",
-          "q": "\"دول الخليج غاضبة من دونالد ترامب والديمقراطيين على حد سواء\"",
+          "text": "brighton & hove albion f.c. vs as monaco fc standings.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "brighton & hove albion f.c. vs as monaco fc standings",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، من النووي السعودي إلى الصحراء الغربية.. هل تكفي صداقة ترامب لحماية المصالح العربية؟",
-          "q": "من النووي السعودي إلى الصحراء الغربية.. هل تكفي صداقة ترامب ",
+          "text": "بص يا صاحبي، Brighton 2-2 Monaco: Edan Diop scores two in quick succession as Seagulls collapse in C...",
+          "q": "Brighton 2-2 Monaco: Edan Diop scores two in quick successio",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، محورية الدور.. كيف أثر الإعلام الأمريكي في انتخابات الكونجرس وتداعياته على الشرق الأوسط؟",
-          "q": "محورية الدور.. كيف أثر الإعلام الأمريكي في انتخابات الكونجرس",
+          "text": "واللي بعده، Brighton 2-2 Monaco (Dec 10, 2026) Game Analysis",
+          "q": "Brighton 2-2 Monaco (Dec 10, 2026) Game Analysis",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Sussex and Surrey buses disrupted in second strike over pay",
+          "q": "Sussex and Surrey buses disrupted in second strike over pay",
           "image": null
         },
         {
@@ -206,52 +153,99 @@
           "image": null
         }
       ],
-      "meta": "📌 بي بي سي عربي 🔥 تريند مصر\n\n#عربي #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 brighton & hove albion f.c. vs as monaco fc standings 🔥 تريند مصر\n\n#brighton #hove #albion #monaco #standings #تريند #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-2.mp3",
+      "images": [],
+      "credits": []
+    },
+    {
+      "id": 3,
+      "title": "ac milan vs sunderland a.f.c. standings",
+      "traffic": "500+",
+      "headlines": [
+        "Watch: Jashari scores second in two games to double Milan’s lead against Sunderland",
+        "Milan’s Camarda makes history with first goal for the club in Europe",
+        "Licensable picture: SOCCER - UEFA Europa League - AC Milan vs. Sunderland AFC"
+      ],
+      "script": "ac milan vs sunderland a.f.c. standings.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Watch: Jashari scores second in two games to double Milan’s lead against Sunderland واللي بعده، Milan’s Camarda makes history with first goal for the club in Europe وآخر حاجة، Licensable picture: SOCCER واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "ac milan vs sunderland a.f.c. standings.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "ac milan vs sunderland a.f.c. standings",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Watch: Jashari scores second in two games to double Milan’s lead against Sunderland",
+          "q": "Watch: Jashari scores second in two games to double Milan’s ",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، Milan’s Camarda makes history with first goal for the club in Europe",
+          "q": "Milan’s Camarda makes history with first goal for the club i",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Licensable picture: SOCCER",
+          "q": "Licensable picture: SOCCER",
+          "image": "trends/trend-3-seg3.jpg"
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 ac milan vs sunderland a.f.c. standings 🔥 تريند مصر\n\n#milan #sunderland #standings #تريند #الرابع #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-3.mp3",
       "images": [
-        "trends/trend-3-seg0.jpg"
+        "trends/trend-3-seg3.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/%D9%85%DA%A9%D8%AA%D8%A8_%D9%87%D8%A7%D9%8A_%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A_%D8%AF%D8%B1_%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86_%D8%AF%D8%B1_%D8%AF%D9%88%D8%B1%D9%87_%D8%A7%D9%85%D8%A7%D9%86_%D8%A7%D9%84%D9%84%D9%87_%D8%AC_%D8%AE%D8%A7%D9%86_%D9%85%D8%B7%D8%A7%D8%A8%D9%82_%D8%A8%D8%A7_%D9%85%D8%B9%D9%84%D9%88%D9%85%DB%8C%D8%A7%D8%AA_%D8%A8%D9%8A_%D8%A8%D9%8A_%D8%B3%D9%8A_%D9%81%D8%A7%D8%B1%D8%B3%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
+          "src": "https://live.staticflickr.com/2612/4161381276_476a26fdf5_b.jpg",
+          "license": "by",
+          "creator": "Anonymous9000"
         }
       ]
     },
     {
       "id": 4,
-      "title": "europa conference league",
-      "traffic": "200+",
+      "title": "بنفيكا ضد أوفي",
+      "traffic": "100+",
       "headlines": [
-        "Licensable picture: UEFA Conference League - SC Freiburg v Panathinaikos",
-        "Copenhagen – Lugano – live · stream · lineups | UEFA Conference League | All Football",
-        "Freiburg vs Panathinaikos LIVE, Score and Europa Conference League Updates (2-1)"
+        "رياضي / بنفيكا يفوز على هراكليوس بسداسية في الدوري الأوروبي",
+        "سقوط مفاجئ لبورنموث يمنح يوفنتوس صدارة الدوري الأوروبي",
+        "مباراة ميلان ضد سندرلاند بث مباشر اليوم – القنوات الناقلة ومشاهدة الدوري الأوروبي مجانًا HD | All Football"
       ],
-      "script": "europa conference league.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Licensable picture: UEFA Conference League واللي بعده، Copenhagen – Lugano – live · stream · lineups وآخر حاجة، Freiburg vs Panathinaikos LIVE, Score and Europa Conference League Updates (2-1) واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "بنفيكا ضد أوفي.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، رياضي / بنفيكا يفوز على هراكليوس بسداسية في الدوري الأوروبي واللي بعده، سقوط مفاجئ لبورنموث يمنح يوفنتوس صدارة الدوري الأوروبي وآخر حاجة، مباراة ميلان ضد سندرلاند بث مباشر اليوم – القنوات الناقلة ومشاهدة الدوري الأوروبي مجانً... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "europa conference league.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "europa conference league",
+          "text": "بنفيكا ضد أوفي.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "بنفيكا ضد أوفي",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Licensable picture: UEFA Conference League",
-          "q": "Licensable picture: UEFA Conference League",
-          "image": "trends/trend-4-seg1.jpg"
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، Copenhagen – Lugano – live · stream · lineups",
-          "q": "Copenhagen – Lugano – live · stream · lineups",
+          "text": "بص يا صاحبي، رياضي / بنفيكا يفوز على هراكليوس بسداسية في الدوري الأوروبي",
+          "q": "رياضي / بنفيكا يفوز على هراكليوس بسداسية في الدوري الأوروبي",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Freiburg vs Panathinaikos LIVE, Score and Europa Conference League Updates (2-1)",
-          "q": "Freiburg vs Panathinaikos LIVE, Score and Europa Conference ",
+          "text": "واللي بعده، سقوط مفاجئ لبورنموث يمنح يوفنتوس صدارة الدوري الأوروبي",
+          "q": "سقوط مفاجئ لبورنموث يمنح يوفنتوس صدارة الدوري الأوروبي",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، مباراة ميلان ضد سندرلاند بث مباشر اليوم – القنوات الناقلة ومشاهدة الدوري الأوروبي مجانً...",
+          "q": "مباراة ميلان ضد سندرلاند بث مباشر اليوم – القنوات الناقلة وم",
           "image": null
         },
         {
@@ -261,18 +255,10 @@
           "image": null
         }
       ],
-      "meta": "📌 europa conference league 🔥 تريند مصر\n\n#europa #conference #league #تريند #الخامس #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 بنفيكا ضد أوفي 🔥 تريند مصر\n\n#بنفيكا #أوفي #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-4.mp3",
-      "images": [
-        "trends/trend-4-seg1.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/UEFA_Europa_Conference_League_CSKA_Sofia_-_Roma%2C_2021-12-09_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
-        }
-      ]
+      "images": [],
+      "credits": []
     }
   ]
 }
