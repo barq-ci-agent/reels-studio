@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-11T07:46:46.357419+00:00",
+  "generated_at": "2026-12-11T13:33:33.192497+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "محمد بن سلمان",
-      "traffic": "100+",
+      "title": "مصطفى محمد",
+      "traffic": "200+",
       "headlines": [
-        "السعودية.. محمد بن سلمان يحضر حفل زواج أمير سعودي",
-        "ولي العهد يشرّف حفل زواج الأمير فيصل بن أحمد بن سلمان",
-        "حفيد الملك سلمان يتزوج حفيدة خالد الفيصل مساء الخميس"
+        "بيراميدز يتحرك لإنقاذ مصطفى محمد من جحيم كونيا سبور.. اعرف التفاصيل",
+        "3 عروض لرحيله.. مصطفى محمد يقترب من مغادرة كونيا سبور التركي",
+        "كونيا سبور يكشف لـ \"مصراوي\" حقيقة عروض مصطفى محمد.. وموقف النادي من رحيله"
       ],
-      "script": "محمد بن سلمان.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، السعودية.. محمد بن سلمان يحضر حفل زواج أمير سعودي واللي بعده، ولي العهد يشرّف حفل زواج الأمير فيصل بن أحمد بن سلمان وآخر حاجة، حفيد الملك سلمان يتزوج حفيدة خالد الفيصل مساء الخميس واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "مصطفى محمد.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، بيراميدز يتحرك لإنقاذ مصطفى محمد من جحيم كونيا سبور.. اعرف التفاصيل واللي بعده، 3 عروض لرحيله.. مصطفى محمد يقترب من مغادرة كونيا سبور التركي وآخر حاجة، كونيا سبور يكشف لـ \"مصراوي\" حقيقة عروض مصطفى محمد.. وموقف النادي من رحيله واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "محمد بن سلمان.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "محمد بن سلمان",
+          "text": "مصطفى محمد.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "مصطفى محمد",
           "image": "trends/trend-0-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، السعودية.. محمد بن سلمان يحضر حفل زواج أمير سعودي",
-          "q": "السعودية.. محمد بن سلمان يحضر حفل زواج أمير سعودي",
+          "text": "بص يا صاحبي، بيراميدز يتحرك لإنقاذ مصطفى محمد من جحيم كونيا سبور.. اعرف التفاصيل",
+          "q": "بيراميدز يتحرك لإنقاذ مصطفى محمد من جحيم كونيا سبور.. اعرف ا",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، ولي العهد يشرّف حفل زواج الأمير فيصل بن أحمد بن سلمان",
-          "q": "ولي العهد يشرّف حفل زواج الأمير فيصل بن أحمد بن سلمان",
+          "text": "واللي بعده، 3 عروض لرحيله.. مصطفى محمد يقترب من مغادرة كونيا سبور التركي",
+          "q": "3 عروض لرحيله.. مصطفى محمد يقترب من مغادرة كونيا سبور التركي",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، حفيد الملك سلمان يتزوج حفيدة خالد الفيصل مساء الخميس",
-          "q": "حفيد الملك سلمان يتزوج حفيدة خالد الفيصل مساء الخميس",
+          "text": "وآخر حاجة، كونيا سبور يكشف لـ \"مصراوي\" حقيقة عروض مصطفى محمد.. وموقف النادي من رحيله",
+          "q": "كونيا سبور يكشف لـ \"مصراوي\" حقيقة عروض مصطفى محمد.. وموقف ال",
           "image": null
         },
         {
@@ -43,31 +43,53 @@
           "image": null
         }
       ],
-      "meta": "📌 محمد بن سلمان 🔥 تريند مصر\n\n#محمد #سلمان #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-0.mp3",
+      "meta": "📌 مصطفى محمد 🔥 تريند مصر\n\n#مصطفى #محمد #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
       "images": [
         "trends/trend-0-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/%D8%A7%D9%84%D8%B5%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9_%D9%84%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%B3%D9%84%D9%85%D8%A7%D9%86_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF_%28%D9%85%D9%82%D8%B5%D9%88%D8%B5%D8%A9%29.jpg",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/%D9%85%D8%B5%D8%B7%D9%81%D9%89_%D9%85%D8%AD%D9%85%D8%AF_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%A7%D9%84%D8%AC%D9%8A%D8%AF_%D9%8A%D9%88%D9%86%D8%B3.jpg",
           "license": "by-sa",
-          "creator": "وكالة الأنباء السعودية"
+          "creator": "شيماء سيف"
         }
       ]
     },
     {
       "id": 1,
-      "title": "pogoda",
+      "title": "t",
       "traffic": "100+",
-      "headlines": [],
-      "script": "pogoda.. ده تريند التاني في مصر النهارده، واسمع الحكاية! واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "headlines": [
+        "GOP Sen. Rand Paul called for a stock trading ban, after buying Nvidia shares amid the spy scandal",
+        "Democrats don’t want to vote for a GOP stock trading ban because they want to make sure another Trump could never happen again",
+        "House passes bill that would ban lawmakers from buying stocks"
+      ],
+      "script": "t.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، GOP Sen. Rand Paul called for a stock trading ban, after buying Nvidia shares amid the ... واللي بعده، Democrats don’t want to vote for a GOP stock trading ban because they want to make sure... وآخر حاجة، House passes bill that would ban lawmakers from buying stocks واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "pogoda.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "pogoda",
+          "text": "t.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "t",
           "image": "trends/trend-1-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، GOP Sen. Rand Paul called for a stock trading ban, after buying Nvidia shares amid the ...",
+          "q": "GOP Sen. Rand Paul called for a stock trading ban, after buy",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، Democrats don’t want to vote for a GOP stock trading ban because they want to make sure...",
+          "q": "Democrats don’t want to vote for a GOP stock trading ban bec",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، House passes bill that would ban lawmakers from buying stocks",
+          "q": "House passes bill that would ban lawmakers from buying stock",
+          "image": null
         },
         {
           "role": "outro",
@@ -76,52 +98,52 @@
           "image": null
         }
       ],
-      "meta": "📌 pogoda 🔥 تريند مصر\n\n#pogoda #تريند #التاني #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-1.mp3",
+      "meta": "📌 t 🔥 تريند مصر\n\n#تريند #التاني #النهارده #واسمع #الحكاية #صاحبي #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
       "images": [
         "trends/trend-1-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/20160810_Bawbawgyi_Pogoda_Sri_Ksetra_Pyay_Myanmar_9252.jpg",
-          "license": "by-sa",
-          "creator": "Jakub Hałun"
+          "src": "https://live.staticflickr.com/7/9814406_5d2294e192.jpg",
+          "license": "by-nc-sa",
+          "creator": "FlickrDelusions"
         }
       ]
     },
     {
       "id": 2,
-      "title": "برج فلكي",
-      "traffic": "200+",
+      "title": "سبيكة ذهب",
+      "traffic": "2000+",
       "headlines": [
-        "برج الحوت.. حظك اليوم الجمعة 11 ديسمبر: تحلى بالصبر",
-        "توقعات الأبراج الفلكية اليوم الجمعة 11 ديسمبر 2026",
-        "حظك اليوم برج الجدي.. قرارات مهمة في العمل وبداية مرحلة من الاستقرار العاطفي"
+        "أسعار الذهب اليوم فى مصر.. الجنيه الذهب يسجل 47920 جنيها",
+        "ارتفاع عيار 24.. كم تسجل أسعار سبائك الذهب اليوم؟",
+        "سعر الذهب اليوم الجمعة في مصر 11 ديسمبر 2026 صباحًا"
       ],
-      "script": "برج فلكي.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، برج الحوت.. حظك اليوم الجمعة 11 ديسمبر: تحلى بالصبر واللي بعده، توقعات الأبراج الفلكية اليوم الجمعة 11 ديسمبر 2026 وآخر حاجة، حظك اليوم برج الجدي.. قرارات مهمة في العمل وبداية مرحلة من الاستقرار العاطفي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "سبيكة ذهب.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، أسعار الذهب اليوم فى مصر.. الجنيه الذهب يسجل 47920 جنيها واللي بعده، ارتفاع عيار 24.. كم تسجل أسعار سبائك الذهب اليوم؟ وآخر حاجة، سعر الذهب اليوم الجمعة في مصر 11 ديسمبر 2026 صباحًا واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "برج فلكي.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "برج فلكي",
+          "text": "سبيكة ذهب.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "سبيكة ذهب",
           "image": "trends/trend-2-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، برج الحوت.. حظك اليوم الجمعة 11 ديسمبر: تحلى بالصبر",
-          "q": "برج الحوت.. حظك اليوم الجمعة 11 ديسمبر: تحلى بالصبر",
+          "text": "بص يا صاحبي، أسعار الذهب اليوم فى مصر.. الجنيه الذهب يسجل 47920 جنيها",
+          "q": "أسعار الذهب اليوم فى مصر.. الجنيه الذهب يسجل 47920 جنيها",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، توقعات الأبراج الفلكية اليوم الجمعة 11 ديسمبر 2026",
-          "q": "توقعات الأبراج الفلكية اليوم الجمعة 11 ديسمبر 2026",
+          "text": "واللي بعده، ارتفاع عيار 24.. كم تسجل أسعار سبائك الذهب اليوم؟",
+          "q": "ارتفاع عيار 24.. كم تسجل أسعار سبائك الذهب اليوم؟",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، حظك اليوم برج الجدي.. قرارات مهمة في العمل وبداية مرحلة من الاستقرار العاطفي",
-          "q": "حظك اليوم برج الجدي.. قرارات مهمة في العمل وبداية مرحلة من ا",
+          "text": "وآخر حاجة، سعر الذهب اليوم الجمعة في مصر 11 ديسمبر 2026 صباحًا",
+          "q": "سعر الذهب اليوم الجمعة في مصر 11 ديسمبر 2026 صباحًا",
           "image": null
         },
         {
@@ -131,14 +153,14 @@
           "image": null
         }
       ],
-      "meta": "📌 برج فلكي 🔥 تريند مصر\n\n#فلكي #تريند #التالت #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 سبيكة ذهب 🔥 تريند مصر\n\n#سبيكة #تريند #التالت #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-2.mp3",
       "images": [
         "trends/trend-2-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Mirror_with_Zodiac_Signs%2C_12th_to_13th_century%2C_Kory%C5%8F_Dynasty_Fitzwilliam_Museum_Cambridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Gold_Ingots_on_white_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
           "license": "commons",
           "creator": ""
         }
@@ -146,37 +168,37 @@
     },
     {
       "id": 3,
-      "title": "big walk",
+      "title": "سوق مالية",
       "traffic": "100+",
       "headlines": [
-        "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’",
-        "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-        "'Untitled Goose Game' creator calls for XBOX boycott at the Game Awards"
+        "الأسهم الأميركية تهبط بحدة مع تصاعد مخاوف تمويل الذكاء الاصطناعي",
+        "داو يهبط 1500 نقطة مع تصاعد مخاوف الذكاء الاصطناعي والتضخم",
+        "رهانات رفع الفائدة الأمريكية تعصف بمؤشرات «وول ستريت» وبورصات أوروبا"
       ],
-      "script": "big walk.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Co... واللي بعده، Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards وآخر حاجة، 'Untitled Goose Game' creator calls for XBOX boycott at the Game Awards واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "سوق مالية.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، الأسهم الأميركية تهبط بحدة مع تصاعد مخاوف تمويل الذكاء الاصطناعي واللي بعده، داو يهبط 1500 نقطة مع تصاعد مخاوف الذكاء الاصطناعي والتضخم وآخر حاجة، رهانات رفع الفائدة الأمريكية تعصف بمؤشرات «وول ستريت» وبورصات أوروبا واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "big walk.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "big walk",
+          "text": "سوق مالية.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "سوق مالية",
           "image": "trends/trend-3-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Co...",
-          "q": "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox B",
+          "text": "بص يا صاحبي، الأسهم الأميركية تهبط بحدة مع تصاعد مخاوف تمويل الذكاء الاصطناعي",
+          "q": "الأسهم الأميركية تهبط بحدة مع تصاعد مخاوف تمويل الذكاء الاصط",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-          "q": "Big Walk developer says ‘Free Palestine’ and calls for Xbox ",
+          "text": "واللي بعده، داو يهبط 1500 نقطة مع تصاعد مخاوف الذكاء الاصطناعي والتضخم",
+          "q": "داو يهبط 1500 نقطة مع تصاعد مخاوف الذكاء الاصطناعي والتضخم",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، 'Untitled Goose Game' creator calls for XBOX boycott at the Game Awards",
-          "q": "'Untitled Goose Game' creator calls for XBOX boycott at the ",
+          "text": "وآخر حاجة، رهانات رفع الفائدة الأمريكية تعصف بمؤشرات «وول ستريت» وبورصات أوروبا",
+          "q": "رهانات رفع الفائدة الأمريكية تعصف بمؤشرات «وول ستريت» وبورصا",
           "image": null
         },
         {
@@ -186,52 +208,52 @@
           "image": null
         }
       ],
-      "meta": "📌 big walk 🔥 تريند مصر\n\n#walk #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 سوق مالية 🔥 تريند مصر\n\n#مالية #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-3.mp3",
       "images": [
         "trends/trend-3-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/4213/35170555691_69938001f3.jpg",
-          "license": "by",
-          "creator": "Eden Project Communities"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Etrade_financial_center_market_st_san_francisco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
         }
       ]
     },
     {
       "id": 4,
-      "title": "game of the year 2026",
-      "traffic": "500+",
+      "title": "يسرا اللوزي",
+      "traffic": "100+",
       "headlines": [
-        "The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List)",
-        "The Game Awards Winners List And GOTY With Live Updates",
-        "The Weeknd & Michael McDonald Perform Their GTA 6 Songs At The Game Awards, Justice Drop Score Feat. Djo, Boys Noize, & More"
+        "يسرا اللوزي مفاجأة كليب «قلبي قلبي» لـ محمد رمضان والطرح غدا.. فيديو",
+        "محمد رمضان يؤجل طرح أغنيته الجديدة \"قلبي يا قلبي\" ويكشف الموعد الجديد",
+        "محمد رمضان يطرح أغنيته الجديدة اليوم بمشاركة يسرا اللوزي"
       ],
-      "script": "game of the year 2026.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List) واللي بعده، The Game Awards Winners List And GOTY With Live Updates وآخر حاجة، The Weeknd & Michael McDonald Perform Their GTA 6 Songs At The Game Awards, Justice Dro... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "يسرا اللوزي.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، يسرا اللوزي مفاجأة كليب «قلبي قلبي» لـ محمد رمضان والطرح غدا.. فيديو واللي بعده، محمد رمضان يؤجل طرح أغنيته الجديدة \"قلبي يا قلبي\" ويكشف الموعد الجديد وآخر حاجة، محمد رمضان يطرح أغنيته الجديدة اليوم بمشاركة يسرا اللوزي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "game of the year 2026.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "game of the year 2026",
+          "text": "يسرا اللوزي.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "يسرا اللوزي",
           "image": "trends/trend-4-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List)",
-          "q": "The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins",
+          "text": "بص يا صاحبي، يسرا اللوزي مفاجأة كليب «قلبي قلبي» لـ محمد رمضان والطرح غدا.. فيديو",
+          "q": "يسرا اللوزي مفاجأة كليب «قلبي قلبي» لـ محمد رمضان والطرح غدا",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، The Game Awards Winners List And GOTY With Live Updates",
-          "q": "The Game Awards Winners List And GOTY With Live Updates",
+          "text": "واللي بعده، محمد رمضان يؤجل طرح أغنيته الجديدة \"قلبي يا قلبي\" ويكشف الموعد الجديد",
+          "q": "محمد رمضان يؤجل طرح أغنيته الجديدة \"قلبي يا قلبي\" ويكشف المو",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، The Weeknd & Michael McDonald Perform Their GTA 6 Songs At The Game Awards, Justice Dro...",
-          "q": "The Weeknd & Michael McDonald Perform Their GTA 6 Songs At T",
+          "text": "وآخر حاجة، محمد رمضان يطرح أغنيته الجديدة اليوم بمشاركة يسرا اللوزي",
+          "q": "محمد رمضان يطرح أغنيته الجديدة اليوم بمشاركة يسرا اللوزي",
           "image": null
         },
         {
@@ -241,16 +263,16 @@
           "image": null
         }
       ],
-      "meta": "📌 game of the year 2026 🔥 تريند مصر\n\n#game #year #2026 #تريند #الخامس #النهارده #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-4.mp3",
+      "meta": "📌 يسرا اللوزي 🔥 تريند مصر\n\n#يسرا #اللوزي #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
       "images": [
         "trends/trend-4-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Laura_Prepon_at_2026_Comiccon_Holland_-_2026-05-09_17-03-10_ILCE-7CM2_DSCMT3068_DxO.jpg",
+          "src": "https://live.staticflickr.com/4110/5410337318_df8c1e3c20_b.jpg",
           "license": "by-sa",
-          "creator": "Miguel Discart & Kiri Karma"
+          "creator": "Hossam el-Hamalawy حسام الحملاوي"
         }
       ]
     }
