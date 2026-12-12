@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-12T01:31:01.255437+00:00",
+  "generated_at": "2026-12-12T07:30:27.595401+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "برنامج دولة التلاوة اليوم",
-      "traffic": "500+",
+      "title": "إثيل كاترهام",
+      "traffic": "100+",
       "headlines": [
-        "روح المحبة تتصدر مشهد خروج محمد رضا العشري من برنامج دولة التلاوة",
-        "محمد عبدالرحمن يتفوق على محمد رضا في الإعادة ويودع الأخير دولة التلاوة",
-        "بقراءة من سورة فصلت، محمد أيمن عبد العزيز يأسر قلوب لجنة تحكيم دولة التلاوة"
+        "رحيل عميدة البشرية.. أكبر معمّرة في العالم تفارق الحياة عن 117 عاما",
+        "إثيل كاترهام.. رحيل أكبر معمّرة في العالم",
+        "وفاة أكبر معمرة فى العالم عن عمر ناهز 117 عاما"
       ],
-      "script": "برنامج دولة التلاوة اليوم.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، روح المحبة تتصدر مشهد خروج محمد رضا العشري من برنامج دولة التلاوة واللي بعده، محمد عبدالرحمن يتفوق على محمد رضا في الإعادة ويودع الأخير دولة التلاوة وآخر حاجة، بقراءة من سورة فصلت، محمد أيمن عبد العزيز يأسر قلوب لجنة تحكيم دولة التلاوة واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "إثيل كاترهام.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، رحيل عميدة البشرية.. أكبر معمّرة في العالم تفارق الحياة عن 117 عاما واللي بعده، إثيل كاترهام.. رحيل أكبر معمّرة في العالم وآخر حاجة، وفاة أكبر معمرة فى العالم عن عمر ناهز 117 عاما واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "برنامج دولة التلاوة اليوم.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "برنامج دولة التلاوة اليوم",
+          "text": "إثيل كاترهام.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "إثيل كاترهام",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، روح المحبة تتصدر مشهد خروج محمد رضا العشري من برنامج دولة التلاوة",
-          "q": "روح المحبة تتصدر مشهد خروج محمد رضا العشري من برنامج دولة ال",
+          "text": "بص يا صاحبي، رحيل عميدة البشرية.. أكبر معمّرة في العالم تفارق الحياة عن 117 عاما",
+          "q": "رحيل عميدة البشرية.. أكبر معمّرة في العالم تفارق الحياة عن 1",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، محمد عبدالرحمن يتفوق على محمد رضا في الإعادة ويودع الأخير دولة التلاوة",
-          "q": "محمد عبدالرحمن يتفوق على محمد رضا في الإعادة ويودع الأخير دو",
+          "text": "واللي بعده، إثيل كاترهام.. رحيل أكبر معمّرة في العالم",
+          "q": "إثيل كاترهام.. رحيل أكبر معمّرة في العالم",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، بقراءة من سورة فصلت، محمد أيمن عبد العزيز يأسر قلوب لجنة تحكيم دولة التلاوة",
-          "q": "بقراءة من سورة فصلت، محمد أيمن عبد العزيز يأسر قلوب لجنة تحك",
+          "text": "وآخر حاجة، وفاة أكبر معمرة فى العالم عن عمر ناهز 117 عاما",
+          "q": "وفاة أكبر معمرة فى العالم عن عمر ناهز 117 عاما",
           "image": null
         },
         {
@@ -43,44 +43,44 @@
           "image": null
         }
       ],
-      "meta": "📌 برنامج دولة التلاوة اليوم 🔥 تريند مصر\n\n#برنامج #دولة #التلاوة #اليوم #تريند #الأول #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 إثيل كاترهام 🔥 تريند مصر\n\n#إثيل #كاترهام #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
       "images": [],
       "credits": []
     },
     {
       "id": 1,
-      "title": "anthony joshua vs tyson fury",
+      "title": "pogoda",
       "traffic": "100+",
       "headlines": [
-        "Best Bookie Offers for AJ vs Fury Fight, Plus MORE",
-        "Polymarket Promo Code SIBONUS: Deposit $10 to Get $25 Bonus for the full Fury vs. Joshua Boxing Card",
-        "DraftKings Sportsbook: How to Bet on the Anthony Joshua vs. Tyson Fury Fight"
+        "Pogoda na weekend. Śnieżyce, zamiecie i oblodzenie [PROGNOZA]",
+        "Silne śnieżyce uderzą w Polskę. W tych regionach spadnie nawet 30 cm śniegu",
+        "IMGW: W Tatrach zapowiadają się białe święta; w weekend intensywne opady śniegu"
       ],
-      "script": "anthony joshua vs tyson fury.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Best Bookie Offers for AJ vs Fury Fight, Plus MORE واللي بعده، Polymarket Promo Code SIBONUS: Deposit $10 to Get $25 Bonus for the full Fury vs. Joshu... وآخر حاجة، DraftKings Sportsbook: How to Bet on the Anthony Joshua vs. Tyson Fury Fight واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "pogoda.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Pogoda na weekend. Śnieżyce, zamiecie i oblodzenie [PROGNOZA] واللي بعده، Silne śnieżyce uderzą w Polskę. W tych regionach spadnie nawet 30 cm śniegu وآخر حاجة، IMGW: W Tatrach zapowiadają się białe święta; w weekend intensywne opady śniegu واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "anthony joshua vs tyson fury.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "anthony joshua vs tyson fury",
+          "text": "pogoda.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "pogoda",
           "image": "trends/trend-1-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Best Bookie Offers for AJ vs Fury Fight, Plus MORE",
-          "q": "Best Bookie Offers for AJ vs Fury Fight, Plus MORE",
+          "text": "بص يا صاحبي، Pogoda na weekend. Śnieżyce, zamiecie i oblodzenie [PROGNOZA]",
+          "q": "Pogoda na weekend. Śnieżyce, zamiecie i oblodzenie [PROGNOZA",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Polymarket Promo Code SIBONUS: Deposit $10 to Get $25 Bonus for the full Fury vs. Joshu...",
-          "q": "Polymarket Promo Code SIBONUS: Deposit $10 to Get $25 Bonus ",
+          "text": "واللي بعده، Silne śnieżyce uderzą w Polskę. W tych regionach spadnie nawet 30 cm śniegu",
+          "q": "Silne śnieżyce uderzą w Polskę. W tych regionach spadnie naw",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، DraftKings Sportsbook: How to Bet on the Anthony Joshua vs. Tyson Fury Fight",
-          "q": "DraftKings Sportsbook: How to Bet on the Anthony Joshua vs. ",
+          "text": "وآخر حاجة، IMGW: W Tatrach zapowiadają się białe święta; w weekend intensywne opady śniegu",
+          "q": "IMGW: W Tatrach zapowiadają się białe święta; w weekend inte",
           "image": null
         },
         {
@@ -90,52 +90,52 @@
           "image": null
         }
       ],
-      "meta": "📌 anthony joshua vs tyson fury 🔥 تريند مصر\n\n#anthony #joshua #tyson #fury #تريند #التاني #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 pogoda 🔥 تريند مصر\n\n#pogoda #تريند #التاني #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-1.mp3",
       "images": [
         "trends/trend-1-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Anthony_Joshua_2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/20160810_Bawbawgyi_Pogoda_Sri_Ksetra_Pyay_Myanmar_9252.jpg",
+          "license": "by-sa",
+          "creator": "Jakub Hałun"
         }
       ]
     },
     {
       "id": 2,
-      "title": "هذا البحر سوف يفيض",
-      "traffic": "100+",
+      "title": "wetter",
+      "traffic": "500+",
       "headlines": [
-        "مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 42 مترجمة وكاملة بجودة عالية",
-        "مسلسل هذا البحر سوف يفيض الحلقة 42.. عادل كوتشاري يعود من الموت ويدفن شريف حياً بعد تفجير مخطط تيمور",
-        "مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 42.. رابط مباشر وملخص الأحداث"
+        "Wetter: Wo es glatt werden kann - und wo es viel Schnee gibt",
+        "Berchtesgadener Alpen erwarten weiteren Schneefall mit bis zu 25 Zentimetern Neuschnee",
+        "Leichte Frostwarnung für den Kreis Berchtesgadener Land, den Kreis Bad Tölz-Wolfratshausen und weitere Gebiete"
       ],
-      "script": "هذا البحر سوف يفيض.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 42 مترجمة وكاملة بجودة عالية واللي بعده، مسلسل هذا البحر سوف يفيض الحلقة 42.. عادل كوتشاري يعود من الموت ويدفن شريف حياً بعد تفج... وآخر حاجة، مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 42.. رابط مباشر وملخص الأحداث واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "wetter.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Wetter: Wo es glatt werden kann واللي بعده، Berchtesgadener Alpen erwarten weiteren Schneefall mit bis zu 25 Zentimetern Neuschnee وآخر حاجة، Leichte Frostwarnung für den Kreis Berchtesgadener Land, den Kreis Bad Tölz-Wolfratshau... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "هذا البحر سوف يفيض.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "هذا البحر سوف يفيض",
+          "text": "wetter.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "wetter",
+          "image": "trends/trend-2-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Wetter: Wo es glatt werden kann",
+          "q": "Wetter: Wo es glatt werden kann",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 42 مترجمة وكاملة بجودة عالية",
-          "q": "مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 42 مترجمة وكاملة بجود",
+          "text": "واللي بعده، Berchtesgadener Alpen erwarten weiteren Schneefall mit bis zu 25 Zentimetern Neuschnee",
+          "q": "Berchtesgadener Alpen erwarten weiteren Schneefall mit bis z",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، مسلسل هذا البحر سوف يفيض الحلقة 42.. عادل كوتشاري يعود من الموت ويدفن شريف حياً بعد تفج...",
-          "q": "مسلسل هذا البحر سوف يفيض الحلقة 42.. عادل كوتشاري يعود من ال",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 42.. رابط مباشر وملخص الأحداث",
-          "q": "مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 42.. رابط مباشر وملخص",
+          "text": "وآخر حاجة، Leichte Frostwarnung für den Kreis Berchtesgadener Land, den Kreis Bad Tölz-Wolfratshau...",
+          "q": "Leichte Frostwarnung für den Kreis Berchtesgadener Land, den",
           "image": null
         },
         {
@@ -145,99 +145,52 @@
           "image": null
         }
       ],
-      "meta": "📌 هذا البحر سوف يفيض 🔥 تريند مصر\n\n#البحر #يفيض #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 wetter 🔥 تريند مصر\n\n#wetter #تريند #التالت #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-2.mp3",
-      "images": [],
-      "credits": []
-    },
-    {
-      "id": 3,
-      "title": "الشرق الأوسط",
-      "traffic": "200+",
-      "headlines": [
-        "منظمة التجارة: تجارة السلع العالمية تحافظ على قوتها حتى نهاية 2026 بدعم نمو الصادرات والذكاء الاصطناعي",
-        "مقياس منظمة التجارة العالمية: مرونة التجارة السلعية حتى أواخر 2026 - الأخبار والإحصاءات",
-        "منظمة: التجارة تحافظ على قوتها رغم الصراع بالشرق الأوسط"
-      ],
-      "script": "الشرق الأوسط.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، منظمة التجارة: تجارة السلع العالمية تحافظ على قوتها حتى نهاية 2026 بدعم نمو الصادرات وا... واللي بعده، مقياس منظمة التجارة العالمية: مرونة التجارة السلعية حتى أواخر 2026 وآخر حاجة، منظمة: التجارة تحافظ على قوتها رغم الصراع بالشرق الأوسط واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "الشرق الأوسط.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "الشرق الأوسط",
-          "image": "trends/trend-3-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، منظمة التجارة: تجارة السلع العالمية تحافظ على قوتها حتى نهاية 2026 بدعم نمو الصادرات وا...",
-          "q": "منظمة التجارة: تجارة السلع العالمية تحافظ على قوتها حتى نهاي",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، مقياس منظمة التجارة العالمية: مرونة التجارة السلعية حتى أواخر 2026",
-          "q": "مقياس منظمة التجارة العالمية: مرونة التجارة السلعية حتى أواخ",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، منظمة: التجارة تحافظ على قوتها رغم الصراع بالشرق الأوسط",
-          "q": "منظمة: التجارة تحافظ على قوتها رغم الصراع بالشرق الأوسط",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 الشرق الأوسط 🔥 تريند مصر\n\n#الشرق #الأوسط #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-3.mp3",
       "images": [
-        "trends/trend-3-seg0.jpg"
+        "trends/trend-2-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/2003/2509526035_b99e6e85f0_b.jpg",
-          "license": "by-nd",
-          "creator": "David C. Foster"
+          "src": "https://live.staticflickr.com/5656/23432855353_d166b24386_b.jpg",
+          "license": "by-nc",
+          "creator": "Markus Jaschke"
         }
       ]
     },
     {
-      "id": 4,
-      "title": "tyson fury vs anthony joshua",
+      "id": 3,
+      "title": "نادي بترول أسيوط",
       "traffic": "200+",
       "headlines": [
-        "Live Results & Scorecards | Fury vs Joshua",
-        "Watch the Tyson Fury vs. Anthony Joshua Prelims Live Right Here",
-        "Fury v Joshua: Netflix fight in Cardiff sees all-night trains and extra police"
+        "الأهلي وبترول أسيوط.. موعد المباراة والقناة الناقلة فى الدوري المصري",
+        "بعد الفوز على غزل المحلة.. موعد مباراة الأهلي القادمة",
+        "الأهلى يطوى صفحة المحلة ويستعد لبترول أسيوط قمصان يصعد 3 ناشئين فى يناير.. واليوم افتتاح بطولة إفريقيا لسيدات السلة"
       ],
-      "script": "tyson fury vs anthony joshua.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Live Results & Scorecards واللي بعده، Watch the Tyson Fury vs. Anthony Joshua Prelims Live Right Here وآخر حاجة، Fury v Joshua: Netflix fight in Cardiff sees all-night trains and extra police واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "نادي بترول أسيوط.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، الأهلي وبترول أسيوط.. موعد المباراة والقناة الناقلة فى الدوري المصري واللي بعده، بعد الفوز على غزل المحلة.. موعد مباراة الأهلي القادمة وآخر حاجة، الأهلى يطوى صفحة المحلة ويستعد لبترول أسيوط قمصان يصعد 3 ناشئين فى يناير.. واليوم افتتا... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "tyson fury vs anthony joshua.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "tyson fury vs anthony joshua",
-          "image": "trends/trend-4-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Live Results & Scorecards",
-          "q": "Live Results & Scorecards",
+          "text": "نادي بترول أسيوط.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "نادي بترول أسيوط",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Watch the Tyson Fury vs. Anthony Joshua Prelims Live Right Here",
-          "q": "Watch the Tyson Fury vs. Anthony Joshua Prelims Live Right H",
+          "text": "بص يا صاحبي، الأهلي وبترول أسيوط.. موعد المباراة والقناة الناقلة فى الدوري المصري",
+          "q": "الأهلي وبترول أسيوط.. موعد المباراة والقناة الناقلة فى الدور",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Fury v Joshua: Netflix fight in Cardiff sees all-night trains and extra police",
-          "q": "Fury v Joshua: Netflix fight in Cardiff sees all-night train",
+          "text": "واللي بعده، بعد الفوز على غزل المحلة.. موعد مباراة الأهلي القادمة",
+          "q": "بعد الفوز على غزل المحلة.. موعد مباراة الأهلي القادمة",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، الأهلى يطوى صفحة المحلة ويستعد لبترول أسيوط قمصان يصعد 3 ناشئين فى يناير.. واليوم افتتا...",
+          "q": "الأهلى يطوى صفحة المحلة ويستعد لبترول أسيوط قمصان يصعد 3 ناش",
           "image": null
         },
         {
@@ -247,16 +200,63 @@
           "image": null
         }
       ],
-      "meta": "📌 tyson fury vs anthony joshua 🔥 تريند مصر\n\n#tyson #fury #anthony #joshua #تريند #الخامس #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 نادي بترول أسيوط 🔥 تريند مصر\n\n#نادي #بترول #أسيوط #تريند #الرابع #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-3.mp3",
+      "images": [],
+      "credits": []
+    },
+    {
+      "id": 4,
+      "title": "نفط",
+      "traffic": "200+",
+      "headlines": [
+        "U.S. Crude Oil Stockpiles Extend Build to Four Weeks",
+        "Grades mixed even as US data shows rise in domestic crude stocks",
+        "EIA: US crude oil inventories up 3.3 million bbl"
+      ],
+      "script": "نفط.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، U.S. Crude Oil Stockpiles Extend Build to Four Weeks واللي بعده، Grades mixed even as US data shows rise in domestic crude stocks وآخر حاجة، EIA: US crude oil inventories up 3.3 million bbl واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "نفط.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "نفط",
+          "image": "trends/trend-4-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، U.S. Crude Oil Stockpiles Extend Build to Four Weeks",
+          "q": "U.S. Crude Oil Stockpiles Extend Build to Four Weeks",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، Grades mixed even as US data shows rise in domestic crude stocks",
+          "q": "Grades mixed even as US data shows rise in domestic crude st",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، EIA: US crude oil inventories up 3.3 million bbl",
+          "q": "EIA: US crude oil inventories up 3.3 million bbl",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 نفط 🔥 تريند مصر\n\n#تريند #الخامس #النهارده #واسمع #الحكاية #صاحبي #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-4.mp3",
       "images": [
         "trends/trend-4-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Anthony_Joshua_2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/%D8%B4%D8%B1%D9%83%D8%A9_%D8%AA%D9%86%D9%85%D9%8A%D8%A9_%D9%86%D9%81%D8%B7_%D8%B9%D9%85%D8%A7%D9%86.jpg",
+          "license": "cc0",
+          "creator": "AhmedMRH"
         }
       ]
     }
