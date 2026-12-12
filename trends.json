@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-11T19:18:24.355824+00:00",
+  "generated_at": "2026-12-12T01:31:01.255437+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "سيدي بشر",
-      "traffic": "100+",
+      "title": "برنامج دولة التلاوة اليوم",
+      "traffic": "500+",
       "headlines": [
-        "صادر له قرار ترميم منذ 2024.. ماذا حدث قبل سقوط أجزاء من عقار بسيدي بشر؟ (صور)",
-        "تحطم 5 سيارات أسفل عقار سيدي بشر بالإسكندرية.. سقوط أجزاء من الطابق السادس",
-        "انهيار أجزاء من عقار قديم في سيدي بشر بالإسكندرية وتحطم 5 سيارات (صور)"
+        "روح المحبة تتصدر مشهد خروج محمد رضا العشري من برنامج دولة التلاوة",
+        "محمد عبدالرحمن يتفوق على محمد رضا في الإعادة ويودع الأخير دولة التلاوة",
+        "بقراءة من سورة فصلت، محمد أيمن عبد العزيز يأسر قلوب لجنة تحكيم دولة التلاوة"
       ],
-      "script": "سيدي بشر.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، صادر له قرار ترميم منذ 2024.. ماذا حدث قبل سقوط أجزاء من عقار بسيدي بشر؟ (صور) واللي بعده، تحطم 5 سيارات أسفل عقار سيدي بشر بالإسكندرية.. سقوط أجزاء من الطابق السادس وآخر حاجة، انهيار أجزاء من عقار قديم في سيدي بشر بالإسكندرية وتحطم 5 سيارات (صور) واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "برنامج دولة التلاوة اليوم.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، روح المحبة تتصدر مشهد خروج محمد رضا العشري من برنامج دولة التلاوة واللي بعده، محمد عبدالرحمن يتفوق على محمد رضا في الإعادة ويودع الأخير دولة التلاوة وآخر حاجة، بقراءة من سورة فصلت، محمد أيمن عبد العزيز يأسر قلوب لجنة تحكيم دولة التلاوة واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "سيدي بشر.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "سيدي بشر",
-          "image": "trends/trend-0-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، صادر له قرار ترميم منذ 2024.. ماذا حدث قبل سقوط أجزاء من عقار بسيدي بشر؟ (صور)",
-          "q": "صادر له قرار ترميم منذ 2024.. ماذا حدث قبل سقوط أجزاء من عقا",
+          "text": "برنامج دولة التلاوة اليوم.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "برنامج دولة التلاوة اليوم",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، تحطم 5 سيارات أسفل عقار سيدي بشر بالإسكندرية.. سقوط أجزاء من الطابق السادس",
-          "q": "تحطم 5 سيارات أسفل عقار سيدي بشر بالإسكندرية.. سقوط أجزاء من",
+          "text": "بص يا صاحبي، روح المحبة تتصدر مشهد خروج محمد رضا العشري من برنامج دولة التلاوة",
+          "q": "روح المحبة تتصدر مشهد خروج محمد رضا العشري من برنامج دولة ال",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، انهيار أجزاء من عقار قديم في سيدي بشر بالإسكندرية وتحطم 5 سيارات (صور)",
-          "q": "انهيار أجزاء من عقار قديم في سيدي بشر بالإسكندرية وتحطم 5 سي",
+          "text": "واللي بعده، محمد عبدالرحمن يتفوق على محمد رضا في الإعادة ويودع الأخير دولة التلاوة",
+          "q": "محمد عبدالرحمن يتفوق على محمد رضا في الإعادة ويودع الأخير دو",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، بقراءة من سورة فصلت، محمد أيمن عبد العزيز يأسر قلوب لجنة تحكيم دولة التلاوة",
+          "q": "بقراءة من سورة فصلت، محمد أيمن عبد العزيز يأسر قلوب لجنة تحك",
           "image": null
         },
         {
@@ -43,31 +43,45 @@
           "image": null
         }
       ],
-      "meta": "📌 سيدي بشر 🔥 تريند مصر\n\n#سيدي #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 برنامج دولة التلاوة اليوم 🔥 تريند مصر\n\n#برنامج #دولة #التلاوة #اليوم #تريند #الأول #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
-      "images": [
-        "trends/trend-0-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B3%D9%8A%D8%AF%D9%8A_%D8%A8%D8%B4%D8%B1.jpg",
-          "license": "by-sa",
-          "creator": "Faris El-Gwely"
-        }
-      ]
+      "images": [],
+      "credits": []
     },
     {
       "id": 1,
-      "title": "погода завтра",
-      "traffic": "200+",
-      "headlines": [],
-      "script": "погода завтра.. ده تريند التاني في مصر النهارده، واسمع الحكاية! واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "title": "anthony joshua vs tyson fury",
+      "traffic": "100+",
+      "headlines": [
+        "Best Bookie Offers for AJ vs Fury Fight, Plus MORE",
+        "Polymarket Promo Code SIBONUS: Deposit $10 to Get $25 Bonus for the full Fury vs. Joshua Boxing Card",
+        "DraftKings Sportsbook: How to Bet on the Anthony Joshua vs. Tyson Fury Fight"
+      ],
+      "script": "anthony joshua vs tyson fury.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Best Bookie Offers for AJ vs Fury Fight, Plus MORE واللي بعده، Polymarket Promo Code SIBONUS: Deposit $10 to Get $25 Bonus for the full Fury vs. Joshu... وآخر حاجة، DraftKings Sportsbook: How to Bet on the Anthony Joshua vs. Tyson Fury Fight واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "погода завтра.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "погода завтра",
+          "text": "anthony joshua vs tyson fury.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "anthony joshua vs tyson fury",
           "image": "trends/trend-1-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Best Bookie Offers for AJ vs Fury Fight, Plus MORE",
+          "q": "Best Bookie Offers for AJ vs Fury Fight, Plus MORE",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، Polymarket Promo Code SIBONUS: Deposit $10 to Get $25 Bonus for the full Fury vs. Joshu...",
+          "q": "Polymarket Promo Code SIBONUS: Deposit $10 to Get $25 Bonus ",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، DraftKings Sportsbook: How to Bet on the Anthony Joshua vs. Tyson Fury Fight",
+          "q": "DraftKings Sportsbook: How to Bet on the Anthony Joshua vs. ",
+          "image": null
         },
         {
           "role": "outro",
@@ -76,52 +90,52 @@
           "image": null
         }
       ],
-      "meta": "📌 погода завтра 🔥 تريند مصر\n\n#تريند #التاني #النهارده #واسمع #الحكاية #واعمل #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 anthony joshua vs tyson fury 🔥 تريند مصر\n\n#anthony #joshua #tyson #fury #تريند #التاني #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-1.mp3",
       "images": [
         "trends/trend-1-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/8847/18645388395_4bed6b7bb9.jpg",
-          "license": "by-nc-nd",
-          "creator": "saufaus_ru"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Anthony_Joshua_2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
         }
       ]
     },
     {
       "id": 2,
-      "title": "dune",
+      "title": "هذا البحر سوف يفيض",
       "traffic": "100+",
       "headlines": [
-        "The Worm Turns—Mostly for the Better—in “Dune: Part Three”",
-        "Dune: Part Three review – Denis Villeneuve’s stunningly spectacular sci-fi fable reaches its monumental conclusion",
-        "Dune: Part Three First Reviews: Epic in Scope, Visually Stunning, and Packed with Spectacular Action"
+        "مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 42 مترجمة وكاملة بجودة عالية",
+        "مسلسل هذا البحر سوف يفيض الحلقة 42.. عادل كوتشاري يعود من الموت ويدفن شريف حياً بعد تفجير مخطط تيمور",
+        "مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 42.. رابط مباشر وملخص الأحداث"
       ],
-      "script": "dune.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، The Worm Turns—Mostly for the Better—in “Dune: Part Three” واللي بعده، Dune: Part Three review – Denis Villeneuve’s stunningly spectacular sci-fi fable reache... وآخر حاجة، Dune: Part Three First Reviews: Epic in Scope, Visually Stunning, and Packed with Spect... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "هذا البحر سوف يفيض.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 42 مترجمة وكاملة بجودة عالية واللي بعده، مسلسل هذا البحر سوف يفيض الحلقة 42.. عادل كوتشاري يعود من الموت ويدفن شريف حياً بعد تفج... وآخر حاجة، مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 42.. رابط مباشر وملخص الأحداث واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "dune.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "dune",
-          "image": "trends/trend-2-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، The Worm Turns—Mostly for the Better—in “Dune: Part Three”",
-          "q": "The Worm Turns—Mostly for the Better—in “Dune: Part Three”",
+          "text": "هذا البحر سوف يفيض.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "هذا البحر سوف يفيض",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Dune: Part Three review – Denis Villeneuve’s stunningly spectacular sci-fi fable reache...",
-          "q": "Dune: Part Three review – Denis Villeneuve’s stunningly spec",
+          "text": "بص يا صاحبي، مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 42 مترجمة وكاملة بجودة عالية",
+          "q": "مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 42 مترجمة وكاملة بجود",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Dune: Part Three First Reviews: Epic in Scope, Visually Stunning, and Packed with Spect...",
-          "q": "Dune: Part Three First Reviews: Epic in Scope, Visually Stun",
+          "text": "واللي بعده، مسلسل هذا البحر سوف يفيض الحلقة 42.. عادل كوتشاري يعود من الموت ويدفن شريف حياً بعد تفج...",
+          "q": "مسلسل هذا البحر سوف يفيض الحلقة 42.. عادل كوتشاري يعود من ال",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 42.. رابط مباشر وملخص الأحداث",
+          "q": "مشاهدة مسلسل هذا البحر سوف يفيض الحلقة 42.. رابط مباشر وملخص",
           "image": null
         },
         {
@@ -131,52 +145,44 @@
           "image": null
         }
       ],
-      "meta": "📌 dune 🔥 تريند مصر\n\n#dune #تريند #التالت #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [
-        "trends/trend-2-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://live.staticflickr.com/5049/5282834545_dab4a7a2f1_b.jpg",
-          "license": "by",
-          "creator": "D-Stanley"
-        }
-      ]
+      "meta": "📌 هذا البحر سوف يفيض 🔥 تريند مصر\n\n#البحر #يفيض #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-2.mp3",
+      "images": [],
+      "credits": []
     },
     {
       "id": 3,
-      "title": "كسوف الشمس",
-      "traffic": "1000+",
+      "title": "الشرق الأوسط",
+      "traffic": "200+",
       "headlines": [
-        "مصر على موعد مع ظاهرة فلكية استثنائية تتكرر كل 100 عام",
-        "دليل كسوف وخسوف عام 2027 .. كسوفان للشمس و3 خسوفات للقمر",
-        "قبل غلق كتالوجات الموسم .. مصر تطرح على الأمريكيين سماء قابلة للتسعير"
+        "منظمة التجارة: تجارة السلع العالمية تحافظ على قوتها حتى نهاية 2026 بدعم نمو الصادرات والذكاء الاصطناعي",
+        "مقياس منظمة التجارة العالمية: مرونة التجارة السلعية حتى أواخر 2026 - الأخبار والإحصاءات",
+        "منظمة: التجارة تحافظ على قوتها رغم الصراع بالشرق الأوسط"
       ],
-      "script": "كسوف الشمس.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، مصر على موعد مع ظاهرة فلكية استثنائية تتكرر كل 100 عام واللي بعده، دليل كسوف وخسوف عام 2027 .. كسوفان للشمس و3 خسوفات للقمر وآخر حاجة، قبل غلق كتالوجات الموسم .. مصر تطرح على الأمريكيين سماء قابلة للتسعير واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "الشرق الأوسط.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، منظمة التجارة: تجارة السلع العالمية تحافظ على قوتها حتى نهاية 2026 بدعم نمو الصادرات وا... واللي بعده، مقياس منظمة التجارة العالمية: مرونة التجارة السلعية حتى أواخر 2026 وآخر حاجة، منظمة: التجارة تحافظ على قوتها رغم الصراع بالشرق الأوسط واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "كسوف الشمس.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "كسوف الشمس",
+          "text": "الشرق الأوسط.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "الشرق الأوسط",
           "image": "trends/trend-3-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، مصر على موعد مع ظاهرة فلكية استثنائية تتكرر كل 100 عام",
-          "q": "مصر على موعد مع ظاهرة فلكية استثنائية تتكرر كل 100 عام",
+          "text": "بص يا صاحبي، منظمة التجارة: تجارة السلع العالمية تحافظ على قوتها حتى نهاية 2026 بدعم نمو الصادرات وا...",
+          "q": "منظمة التجارة: تجارة السلع العالمية تحافظ على قوتها حتى نهاي",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، دليل كسوف وخسوف عام 2027 .. كسوفان للشمس و3 خسوفات للقمر",
-          "q": "دليل كسوف وخسوف عام 2027 .. كسوفان للشمس و3 خسوفات للقمر",
+          "text": "واللي بعده، مقياس منظمة التجارة العالمية: مرونة التجارة السلعية حتى أواخر 2026",
+          "q": "مقياس منظمة التجارة العالمية: مرونة التجارة السلعية حتى أواخ",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، قبل غلق كتالوجات الموسم .. مصر تطرح على الأمريكيين سماء قابلة للتسعير",
-          "q": "قبل غلق كتالوجات الموسم .. مصر تطرح على الأمريكيين سماء قابل",
+          "text": "وآخر حاجة، منظمة: التجارة تحافظ على قوتها رغم الصراع بالشرق الأوسط",
+          "q": "منظمة: التجارة تحافظ على قوتها رغم الصراع بالشرق الأوسط",
           "image": null
         },
         {
@@ -186,52 +192,52 @@
           "image": null
         }
       ],
-      "meta": "📌 كسوف الشمس 🔥 تريند مصر\n\n#كسوف #الشمس #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 الشرق الأوسط 🔥 تريند مصر\n\n#الشرق #الأوسط #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-3.mp3",
       "images": [
         "trends/trend-3-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/5164/5329183311_e94ae91fc7_b.jpg",
-          "license": "by-nc-nd",
-          "creator": "fawaz albalagy فواز البلاجي"
+          "src": "https://live.staticflickr.com/2003/2509526035_b99e6e85f0_b.jpg",
+          "license": "by-nd",
+          "creator": "David C. Foster"
         }
       ]
     },
     {
       "id": 4,
-      "title": "اتحاد الجزائر ضد مولودية وهران",
+      "title": "tyson fury vs anthony joshua",
       "traffic": "200+",
       "headlines": [
-        "اتحاد العاصمة يعود إلى أجواء المنافسة المحلية بمواجهة مثيرة أمام مولودية وهران",
-        "طريقة مشاهدة مباراة اتحاد العاصمة ومولودية وهران بث مباشر",
-        "مبارك: \"نطمح للعودة بنتيجة ايجابية في مواجهة اتحاد العاصمة\""
+        "Live Results & Scorecards | Fury vs Joshua",
+        "Watch the Tyson Fury vs. Anthony Joshua Prelims Live Right Here",
+        "Fury v Joshua: Netflix fight in Cardiff sees all-night trains and extra police"
       ],
-      "script": "اتحاد الجزائر ضد مولودية وهران.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، اتحاد العاصمة يعود إلى أجواء المنافسة المحلية بمواجهة مثيرة أمام مولودية وهران واللي بعده، طريقة مشاهدة مباراة اتحاد العاصمة ومولودية وهران بث مباشر وآخر حاجة، مبارك: \"نطمح للعودة بنتيجة ايجابية في مواجهة اتحاد العاصمة\" واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "tyson fury vs anthony joshua.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Live Results & Scorecards واللي بعده، Watch the Tyson Fury vs. Anthony Joshua Prelims Live Right Here وآخر حاجة، Fury v Joshua: Netflix fight in Cardiff sees all-night trains and extra police واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "اتحاد الجزائر ضد مولودية وهران.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "اتحاد الجزائر ضد مولودية وهران",
+          "text": "tyson fury vs anthony joshua.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "tyson fury vs anthony joshua",
+          "image": "trends/trend-4-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Live Results & Scorecards",
+          "q": "Live Results & Scorecards",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، اتحاد العاصمة يعود إلى أجواء المنافسة المحلية بمواجهة مثيرة أمام مولودية وهران",
-          "q": "اتحاد العاصمة يعود إلى أجواء المنافسة المحلية بمواجهة مثيرة ",
+          "text": "واللي بعده، Watch the Tyson Fury vs. Anthony Joshua Prelims Live Right Here",
+          "q": "Watch the Tyson Fury vs. Anthony Joshua Prelims Live Right H",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، طريقة مشاهدة مباراة اتحاد العاصمة ومولودية وهران بث مباشر",
-          "q": "طريقة مشاهدة مباراة اتحاد العاصمة ومولودية وهران بث مباشر",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، مبارك: \"نطمح للعودة بنتيجة ايجابية في مواجهة اتحاد العاصمة\"",
-          "q": "مبارك: \"نطمح للعودة بنتيجة ايجابية في مواجهة اتحاد العاصمة\"",
+          "text": "وآخر حاجة، Fury v Joshua: Netflix fight in Cardiff sees all-night trains and extra police",
+          "q": "Fury v Joshua: Netflix fight in Cardiff sees all-night train",
           "image": null
         },
         {
@@ -241,10 +247,18 @@
           "image": null
         }
       ],
-      "meta": "📌 اتحاد الجزائر ضد مولودية وهران 🔥 تريند مصر\n\n#اتحاد #الجزائر #مولودية #وهران #تريند #الخامس #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 tyson fury vs anthony joshua 🔥 تريند مصر\n\n#tyson #fury #anthony #joshua #تريند #الخامس #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-4.mp3",
-      "images": [],
-      "credits": []
+      "images": [
+        "trends/trend-4-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Anthony_Joshua_2017.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
+        }
+      ]
     }
   ]
 }
