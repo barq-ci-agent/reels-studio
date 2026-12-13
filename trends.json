@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-12T19:07:09.702975+00:00",
+  "generated_at": "2026-12-13T01:40:56.234728+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "cristiano ronaldo",
-      "traffic": "100+",
+      "title": "ترتيبات ريال بيتيس – راسينغ سانتاندير",
+      "traffic": "500+",
       "headlines": [
-        "Father-son teaming up soon? 16-year-old Cristiano Ronaldo Jr reportedly set for nearly €1M-a-year Al-Nass",
-        "Cristiano Jr: European giants line up shock move for Ronaldo’s son",
-        "LaLiga: Real Madrid in shock move to sign Cristiano Ronaldo Jr"
+        "الدوري الإسباني.. إيسكو ينقذ بيتيس بالتعادل الإيجابي أمام راسينغ سانتاندير",
+        "تألق الزبيري مستمر.. راسينج يفرض التعادل على ريال بيتيس بالدوري الإسباني",
+        "مدرب راسينغ سانتاندير يحذر من خطورة الزلزولي ويكشف عن اهتمام أندية أوروبية كبيرة"
       ],
-      "script": "cristiano ronaldo.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Father-son teaming up soon? 16-year-old Cristiano Ronaldo Jr reportedly set for nearly ... واللي بعده، Cristiano Jr: European giants line up shock move for Ronaldo’s son وآخر حاجة، LaLiga: Real Madrid in shock move to sign Cristiano Ronaldo Jr واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "ترتيبات ريال بيتيس – راسينغ سانتاندير.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، الدوري الإسباني.. إيسكو ينقذ بيتيس بالتعادل الإيجابي أمام راسينغ سانتاندير واللي بعده، تألق الزبيري مستمر.. راسينج يفرض التعادل على ريال بيتيس بالدوري الإسباني وآخر حاجة، مدرب راسينغ سانتاندير يحذر من خطورة الزلزولي ويكشف عن اهتمام أندية أوروبية كبيرة واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "cristiano ronaldo.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "cristiano ronaldo",
-          "image": "trends/trend-0-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Father-son teaming up soon? 16-year-old Cristiano Ronaldo Jr reportedly set for nearly ...",
-          "q": "Father-son teaming up soon? 16-year-old Cristiano Ronaldo Jr",
+          "text": "ترتيبات ريال بيتيس – راسينغ سانتاندير.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "ترتيبات ريال بيتيس – راسينغ سانتاندير",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Cristiano Jr: European giants line up shock move for Ronaldo’s son",
-          "q": "Cristiano Jr: European giants line up shock move for Ronaldo",
+          "text": "بص يا صاحبي، الدوري الإسباني.. إيسكو ينقذ بيتيس بالتعادل الإيجابي أمام راسينغ سانتاندير",
+          "q": "الدوري الإسباني.. إيسكو ينقذ بيتيس بالتعادل الإيجابي أمام را",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، LaLiga: Real Madrid in shock move to sign Cristiano Ronaldo Jr",
-          "q": "LaLiga: Real Madrid in shock move to sign Cristiano Ronaldo ",
+          "text": "واللي بعده، تألق الزبيري مستمر.. راسينج يفرض التعادل على ريال بيتيس بالدوري الإسباني",
+          "q": "تألق الزبيري مستمر.. راسينج يفرض التعادل على ريال بيتيس بالد",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، مدرب راسينغ سانتاندير يحذر من خطورة الزلزولي ويكشف عن اهتمام أندية أوروبية كبيرة",
+          "q": "مدرب راسينغ سانتاندير يحذر من خطورة الزلزولي ويكشف عن اهتمام",
           "image": null
         },
         {
@@ -43,99 +43,44 @@
           "image": null
         }
       ],
-      "meta": "📌 cristiano ronaldo 🔥 تريند مصر\n\n#cristiano #ronaldo #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [
-        "trends/trend-0-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://live.staticflickr.com/2214/2228920165_bc98c4fe89.jpg",
-          "license": "by-nc-nd",
-          "creator": "Manuel Ribeiro"
-        }
-      ]
-    },
-    {
-      "id": 1,
-      "title": "al-nassr vs al shabab fc standings",
-      "traffic": "2000+",
-      "headlines": [
-        "Video: Cristiano Ronaldo scores career goal No. 989 for Al Nassr vs Al Shabab",
-        "🎥 Just 11 to go! CR7 clashes with rival, but wins it for Al-Nassr",
-        "Licensable picture: Al Nassr v Al Qadsiah - Saudi Pro League"
-      ],
-      "script": "al-nassr vs al shabab fc standings.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Video: Cristiano Ronaldo scores career goal No. 989 for Al Nassr vs Al Shabab واللي بعده، 🎥 Just 11 to go! CR7 clashes with rival, but wins it for Al-Nassr وآخر حاجة، Licensable picture: Al Nassr v Al Qadsiah واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "al-nassr vs al shabab fc standings.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "al-nassr vs al shabab fc standings",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Video: Cristiano Ronaldo scores career goal No. 989 for Al Nassr vs Al Shabab",
-          "q": "Video: Cristiano Ronaldo scores career goal No. 989 for Al N",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، 🎥 Just 11 to go! CR7 clashes with rival, but wins it for Al-Nassr",
-          "q": "🎥 Just 11 to go! CR7 clashes with rival, but wins it for Al-",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Licensable picture: Al Nassr v Al Qadsiah",
-          "q": "Licensable picture: Al Nassr v Al Qadsiah",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 al-nassr vs al shabab fc standings 🔥 تريند مصر\n\n#alnassr #shabab #standings #تريند #التاني #النهارده #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-1.mp3",
+      "meta": "📌 ترتيبات ريال بيتيس – راسينغ سانتاندير 🔥 تريند مصر\n\n#ترتيبات #ريال #بيتيس #راسينغ #سانتاندير #تريند #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-0.mp3",
       "images": [],
       "credits": []
     },
     {
-      "id": 2,
-      "title": "al nassr",
-      "traffic": "200+",
+      "id": 1,
+      "title": "benjamin netanyahu",
+      "traffic": "100+",
       "headlines": [
-        "Video: Al-Nassr player should have been sent off in Al-Shabab derby, refereeing expert claims in bombshell verdict",
-        "Video: shoves and provocation as Ronaldo and Félix destroy Al-Bulaihi",
-        "Video: Did the referee spare Ronaldo a red card in the Al-Nassr v Al-Shabab derby?"
+        "Trump on Netanyahu's departure: \"It was time\"",
+        "King of Morocco hopes for 'a new day' in relations with Israel: State media - Region - World",
+        "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight | Israel"
       ],
-      "script": "al nassr.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Video: Al-Nassr player should have been sent off in Al-Shabab derby, refereeing expert ... واللي بعده، Video: shoves and provocation as Ronaldo and Félix destroy Al-Bulaihi وآخر حاجة، Video: Did the referee spare Ronaldo a red card in the Al-Nassr v Al-Shabab derby? واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "benjamin netanyahu.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Trump on Netanyahu's departure: \"It was time\" واللي بعده، King of Morocco hopes for 'a new day' in relations with Israel: State media وآخر حاجة، Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "al nassr.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "al nassr",
-          "image": "trends/trend-2-seg0.jpg"
+          "text": "benjamin netanyahu.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "benjamin netanyahu",
+          "image": "trends/trend-1-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Video: Al-Nassr player should have been sent off in Al-Shabab derby, refereeing expert ...",
-          "q": "Video: Al-Nassr player should have been sent off in Al-Shaba",
+          "text": "بص يا صاحبي، Trump on Netanyahu's departure: \"It was time\"",
+          "q": "Trump on Netanyahu's departure: \"It was time\"",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Video: shoves and provocation as Ronaldo and Félix destroy Al-Bulaihi",
-          "q": "Video: shoves and provocation as Ronaldo and Félix destroy A",
+          "text": "واللي بعده، King of Morocco hopes for 'a new day' in relations with Israel: State media",
+          "q": "King of Morocco hopes for 'a new day' in relations with Isra",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Video: Did the referee spare Ronaldo a red card in the Al-Nassr v Al-Shabab derby?",
-          "q": "Video: Did the referee spare Ronaldo a red card in the Al-Na",
+          "text": "وآخر حاجة، Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has...",
+          "q": "Netanyahu’s fall may bring short-term relief to the Palestin",
           "image": null
         },
         {
@@ -145,52 +90,107 @@
           "image": null
         }
       ],
-      "meta": "📌 al nassr 🔥 تريند مصر\n\n#nassr #تريند #التالت #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 benjamin netanyahu 🔥 تريند مصر\n\n#benjamin #netanyahu #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-1.mp3",
+      "images": [
+        "trends/trend-1-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/4253/35801713566_b9c1a773ff_b.jpg",
+          "license": "by-nc-nd",
+          "creator": "Paul Kagame"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "علاء صادق",
+      "traffic": "200+",
+      "headlines": [
+        "وصف الجماهير بـ\"البلطجية\".. نادي غزل المحلة يرفع دعوى قضائية ضد إعلامي هارب",
+        "غزل المحلة يرفع دعوى قضائية ضد الهارب علاء صادق ويطالب بحظر صفحاته فى مصر",
+        "بسبب وصف جماهيره بالبلطجية.. غزل المحلة يقاضي علاء صادق ويطالب بحظر صفحاته في مصر"
+      ],
+      "script": "علاء صادق.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، وصف الجماهير بـ\"البلطجية\".. نادي غزل المحلة يرفع دعوى قضائية ضد إعلامي هارب واللي بعده، غزل المحلة يرفع دعوى قضائية ضد الهارب علاء صادق ويطالب بحظر صفحاته فى مصر وآخر حاجة، بسبب وصف جماهيره بالبلطجية.. غزل المحلة يقاضي علاء صادق ويطالب بحظر صفحاته في مصر واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "علاء صادق.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "علاء صادق",
+          "image": "trends/trend-2-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، وصف الجماهير بـ\"البلطجية\".. نادي غزل المحلة يرفع دعوى قضائية ضد إعلامي هارب",
+          "q": "وصف الجماهير بـ\"البلطجية\".. نادي غزل المحلة يرفع دعوى قضائية",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، غزل المحلة يرفع دعوى قضائية ضد الهارب علاء صادق ويطالب بحظر صفحاته فى مصر",
+          "q": "غزل المحلة يرفع دعوى قضائية ضد الهارب علاء صادق ويطالب بحظر ",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، بسبب وصف جماهيره بالبلطجية.. غزل المحلة يقاضي علاء صادق ويطالب بحظر صفحاته في مصر",
+          "q": "بسبب وصف جماهيره بالبلطجية.. غزل المحلة يقاضي علاء صادق ويطا",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 علاء صادق 🔥 تريند مصر\n\n#علاء #صادق #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-2.mp3",
       "images": [
         "trends/trend-2-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Cristiano_Ronaldo_playing_for_Al_Nassr_FC_against_Persepolis%2C_September_2023_%28cropped%29.jpg",
-          "license": "by",
-          "creator": "Mehrdad Esfahani/SNN"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%85%D8%AC%D9%8A%D8%AF_%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%B4%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
         }
       ]
     },
     {
       "id": 3,
-      "title": "موجة برد",
-      "traffic": "1000+",
+      "title": "أليس هوانغ",
+      "traffic": "100+",
       "headlines": [
-        "استعدوا لتقلبات الطقس.. أمطار ورياح وانخفاض الحرارة بداية من الثلاثاء",
-        "طقس السبت.. أمطار خفيفة وشبورة صباحية وبرودة شديدة ليلًا",
-        "الأرصاد: غطاء سحابي كثيف على مناطق متفرقة.. وفرص لسقوط الأمطار"
+        "فضيحة رقائق \"إنفيديا\" تتسع.. تفاصيل جديدة عن أليس هوانغ",
+        "خطة Nvidia الجديدة تمنع بيع رقائقها للحد من تهريبها للصين",
+        "ماذا فعل الكونجرس بمدير شركة إنفيديا؟"
       ],
-      "script": "موجة برد.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، استعدوا لتقلبات الطقس.. أمطار ورياح وانخفاض الحرارة بداية من الثلاثاء واللي بعده، طقس السبت.. أمطار خفيفة وشبورة صباحية وبرودة شديدة ليلًا وآخر حاجة، الأرصاد: غطاء سحابي كثيف على مناطق متفرقة.. وفرص لسقوط الأمطار واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "أليس هوانغ.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، فضيحة رقائق \"إنفيديا\" تتسع.. تفاصيل جديدة عن أليس هوانغ واللي بعده، خطة Nvidia الجديدة تمنع بيع رقائقها للحد من تهريبها للصين وآخر حاجة، ماذا فعل الكونجرس بمدير شركة إنفيديا؟ واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "موجة برد.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "موجة برد",
+          "text": "أليس هوانغ.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "أليس هوانغ",
           "image": "trends/trend-3-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، استعدوا لتقلبات الطقس.. أمطار ورياح وانخفاض الحرارة بداية من الثلاثاء",
-          "q": "استعدوا لتقلبات الطقس.. أمطار ورياح وانخفاض الحرارة بداية من",
+          "text": "بص يا صاحبي، فضيحة رقائق \"إنفيديا\" تتسع.. تفاصيل جديدة عن أليس هوانغ",
+          "q": "فضيحة رقائق \"إنفيديا\" تتسع.. تفاصيل جديدة عن أليس هوانغ",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، طقس السبت.. أمطار خفيفة وشبورة صباحية وبرودة شديدة ليلًا",
-          "q": "طقس السبت.. أمطار خفيفة وشبورة صباحية وبرودة شديدة ليلًا",
+          "text": "واللي بعده، خطة Nvidia الجديدة تمنع بيع رقائقها للحد من تهريبها للصين",
+          "q": "خطة Nvidia الجديدة تمنع بيع رقائقها للحد من تهريبها للصين",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، الأرصاد: غطاء سحابي كثيف على مناطق متفرقة.. وفرص لسقوط الأمطار",
-          "q": "الأرصاد: غطاء سحابي كثيف على مناطق متفرقة.. وفرص لسقوط الأمط",
+          "text": "وآخر حاجة، ماذا فعل الكونجرس بمدير شركة إنفيديا؟",
+          "q": "ماذا فعل الكونجرس بمدير شركة إنفيديا؟",
           "image": null
         },
         {
@@ -200,14 +200,14 @@
           "image": null
         }
       ],
-      "meta": "📌 موجة برد 🔥 تريند مصر\n\n#موجة #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 أليس هوانغ 🔥 تريند مصر\n\n#أليس #هوانغ #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-3.mp3",
       "images": [
         "trends/trend-3-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Snow_in_Gda%C5%84sk%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Koa_Moana_26-_U_S_Navy_Sailors_with_1st_MLG_provide_dental_care_to_locals_%289895804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
           "license": "commons",
           "creator": ""
         }
@@ -215,37 +215,37 @@
     },
     {
       "id": 4,
-      "title": "راتب",
-      "traffic": "200+",
+      "title": "النادي المكناسي ضد الرجاء",
+      "traffic": "100+",
       "headlines": [
-        "الزمالك يحدد موعد صرف جزء من مستحقات اللاعبين المتأخرة",
-        "أخبار | مصدر من الزمالك لـ في الجول: صرفنا قيمة شهرين من مستحقات الجهاز الفني ومدير الكرة",
-        "أزمة المليار جنيه.. الزمالك يكشف حقيقة العجز المالي"
+        "قبل مواجهة الأهلي.. الرجاء يخسر في الدوري المغربي أمام الرياضي المكناسي",
+        "المكناسي ضد الرجاء.. التعادل 1-1 يحسم الشوط الأول بالدوري المغربي",
+        "البطولة: الرجا غاديين فالخسران بهزيمة مع الكوديم اللي طلعو للصدارة"
       ],
-      "script": "راتب.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، الزمالك يحدد موعد صرف جزء من مستحقات اللاعبين المتأخرة واللي بعده، أخبار وآخر حاجة، أزمة المليار جنيه.. الزمالك يكشف حقيقة العجز المالي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "النادي المكناسي ضد الرجاء.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، قبل مواجهة الأهلي.. الرجاء يخسر في الدوري المغربي أمام الرياضي المكناسي واللي بعده، المكناسي ضد الرجاء.. التعادل 1-1 يحسم الشوط الأول بالدوري المغربي وآخر حاجة، البطولة: الرجا غاديين فالخسران بهزيمة مع الكوديم اللي طلعو للصدارة واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "راتب.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "راتب",
-          "image": "trends/trend-4-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، الزمالك يحدد موعد صرف جزء من مستحقات اللاعبين المتأخرة",
-          "q": "الزمالك يحدد موعد صرف جزء من مستحقات اللاعبين المتأخرة",
+          "text": "النادي المكناسي ضد الرجاء.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "النادي المكناسي ضد الرجاء",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، أخبار",
-          "q": "أخبار",
-          "image": "trends/trend-4-seg2.jpg"
+          "text": "بص يا صاحبي، قبل مواجهة الأهلي.. الرجاء يخسر في الدوري المغربي أمام الرياضي المكناسي",
+          "q": "قبل مواجهة الأهلي.. الرجاء يخسر في الدوري المغربي أمام الريا",
+          "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، أزمة المليار جنيه.. الزمالك يكشف حقيقة العجز المالي",
-          "q": "أزمة المليار جنيه.. الزمالك يكشف حقيقة العجز المالي",
+          "text": "واللي بعده، المكناسي ضد الرجاء.. التعادل 1-1 يحسم الشوط الأول بالدوري المغربي",
+          "q": "المكناسي ضد الرجاء.. التعادل 1-1 يحسم الشوط الأول بالدوري ال",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، البطولة: الرجا غاديين فالخسران بهزيمة مع الكوديم اللي طلعو للصدارة",
+          "q": "البطولة: الرجا غاديين فالخسران بهزيمة مع الكوديم اللي طلعو ل",
           "image": null
         },
         {
@@ -255,24 +255,10 @@
           "image": null
         }
       ],
-      "meta": "📌 راتب 🔥 تريند مصر\n\n#راتب #تريند #الخامس #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 النادي المكناسي ضد الرجاء 🔥 تريند مصر\n\n#النادي #المكناسي #الرجاء #تريند #الخامس #النهارده #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-4.mp3",
-      "images": [
-        "trends/trend-4-seg0.jpg",
-        "trends/trend-4-seg2.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D9%85%D8%AD%D9%85%D8%AF_%D8%B1%D8%A7%D8%AA%D8%A8_%D8%A7%D9%84%D9%86%D8%A7%D8%A8%D9%84%D8%B3%D9%8A.jpg",
-          "license": "by-sa",
-          "creator": "Ayman dhū alghiná"
-        },
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/%D8%A3%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D8%B2%D9%86%D8%AF_-_%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1_%D8%A7%D9%84%D9%8A%D9%88%D9%85_2014.png",
-          "license": "by",
-          "creator": "Akhbar El yom TV"
-        }
-      ]
+      "images": [],
+      "credits": []
     }
   ]
 }
