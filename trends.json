@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-13T13:16:53.743128+00:00",
+  "generated_at": "2026-12-13T19:08:01.311977+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "بي اس في ضد تلستار",
-      "traffic": "100+",
+      "title": "weather tomorrow",
+      "traffic": "10000+",
       "headlines": [
-        "توقعات مباراة آيندهوفن ضد تيلستار: يُعتبر الفريق المضيف هو المرشح للفوز.",
-        "آيندهوفن ضد تلستار: تاريخ المواجهات المباشرة والنتائج",
-        "بث مباشر آيندهوفن ضد تلستار – موعد المباراة والتشكيلة والنتيجة المباشرة (الدوري الهولندي) | All Football"
+        "Rain brings chill to Delhi-NCR, temperatures likely to drop by 3-4 degrees",
+        "Licensable picture: India: Delhi-NCR Witness Season First Winter Rainfall",
+        "IMD Weather Report Today, December 14, 2026: Check Rainfall, Cold Wave, Fog and Weather Forecast Across India"
       ],
-      "script": "بي اس في ضد تلستار.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، توقعات مباراة آيندهوفن ضد تيلستار: يُعتبر الفريق المضيف هو المرشح للفوز. واللي بعده، آيندهوفن ضد تلستار: تاريخ المواجهات المباشرة والنتائج وآخر حاجة، بث مباشر آيندهوفن ضد تلستار – موعد المباراة والتشكيلة والنتيجة المباشرة (الدوري الهولندي) واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "weather tomorrow.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Rain brings chill to Delhi-NCR, temperatures likely to drop by 3-4 degrees واللي بعده، Licensable picture: India: Delhi-NCR Witness Season First Winter Rainfall وآخر حاجة، IMD Weather Report Today, December 14, 2026: Check Rainfall, Cold Wave, Fog and Weather... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "بي اس في ضد تلستار.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "بي اس في ضد تلستار",
+          "text": "weather tomorrow.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "weather tomorrow",
+          "image": "trends/trend-0-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Rain brings chill to Delhi-NCR, temperatures likely to drop by 3-4 degrees",
+          "q": "Rain brings chill to Delhi-NCR, temperatures likely to drop ",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، توقعات مباراة آيندهوفن ضد تيلستار: يُعتبر الفريق المضيف هو المرشح للفوز.",
-          "q": "توقعات مباراة آيندهوفن ضد تيلستار: يُعتبر الفريق المضيف هو ا",
+          "text": "واللي بعده، Licensable picture: India: Delhi-NCR Witness Season First Winter Rainfall",
+          "q": "Licensable picture: India: Delhi-NCR Witness Season First Wi",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، آيندهوفن ضد تلستار: تاريخ المواجهات المباشرة والنتائج",
-          "q": "آيندهوفن ضد تلستار: تاريخ المواجهات المباشرة والنتائج",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، بث مباشر آيندهوفن ضد تلستار – موعد المباراة والتشكيلة والنتيجة المباشرة (الدوري الهولندي)",
-          "q": "بث مباشر آيندهوفن ضد تلستار – موعد المباراة والتشكيلة والنتي",
+          "text": "وآخر حاجة، IMD Weather Report Today, December 14, 2026: Check Rainfall, Cold Wave, Fog and Weather...",
+          "q": "IMD Weather Report Today, December 14, 2026: Check Rainfall,",
           "image": null
         },
         {
@@ -43,44 +43,52 @@
           "image": null
         }
       ],
-      "meta": "📌 بي اس في ضد تلستار 🔥 تريند مصر\n\n#تلستار #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 weather tomorrow 🔥 تريند مصر\n\n#weather #tomorrow #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
-      "images": [],
-      "credits": []
+      "images": [
+        "trends/trend-0-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/7912/32434001807_ffe6f68c3d_b.jpg",
+          "license": "cc0",
+          "creator": "Dennis S. Hurd"
+        }
+      ]
     },
     {
       "id": 1,
-      "title": "سعر الدولار اليوم مقابل الجنيه المصري",
-      "traffic": "1000+",
+      "title": "hoffenheim vs bayern munich standings",
+      "traffic": "500+",
       "headlines": [
-        "هبوط سعر الدولار مقابل الجنيه خلال تعاملات الأحد بعد موافقة الصندوق على صرف 2.3 مليار دولار لمصر",
-        "تحديث رسمي.. أسعار العملات اليوم السبت 12-12-2026 في البنك المركزي",
-        "تراجع سعر الدولار مقابل الجنيه فى مستهل التعاملات الصباحية"
+        "Hoffenheim 3-1 Bayern Munich: Bayern suffer first Bundesliga defeat",
+        "Hoffenheim 3-1 Bayern (Dec 13, 2026) Game Analysis",
+        "Bayern Munich player ratings vs Hoffenheim: Nathaniel Brown scores but defensive fragility costs Vincent Kompany in Sinsheim"
       ],
-      "script": "سعر الدولار اليوم مقابل الجنيه المصري.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، هبوط سعر الدولار مقابل الجنيه خلال تعاملات الأحد بعد موافقة الصندوق على صرف 2.3 مليار د... واللي بعده، تحديث رسمي.. أسعار العملات اليوم السبت 12-12-2026 في البنك المركزي وآخر حاجة، تراجع سعر الدولار مقابل الجنيه فى مستهل التعاملات الصباحية واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "hoffenheim vs bayern munich standings.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Hoffenheim 3-1 Bayern Munich: Bayern suffer first Bundesliga defeat واللي بعده، Hoffenheim 3-1 Bayern (Dec 13, 2026) Game Analysis وآخر حاجة، Bayern Munich player ratings vs Hoffenheim: Nathaniel Brown scores but defensive fragil... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "سعر الدولار اليوم مقابل الجنيه المصري.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "سعر الدولار اليوم مقابل الجنيه المصري",
+          "text": "hoffenheim vs bayern munich standings.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "hoffenheim vs bayern munich standings",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، هبوط سعر الدولار مقابل الجنيه خلال تعاملات الأحد بعد موافقة الصندوق على صرف 2.3 مليار د...",
-          "q": "هبوط سعر الدولار مقابل الجنيه خلال تعاملات الأحد بعد موافقة ",
+          "text": "بص يا صاحبي، Hoffenheim 3-1 Bayern Munich: Bayern suffer first Bundesliga defeat",
+          "q": "Hoffenheim 3-1 Bayern Munich: Bayern suffer first Bundesliga",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، تحديث رسمي.. أسعار العملات اليوم السبت 12-12-2026 في البنك المركزي",
-          "q": "تحديث رسمي.. أسعار العملات اليوم السبت 12-12-2026 في البنك ا",
+          "text": "واللي بعده، Hoffenheim 3-1 Bayern (Dec 13, 2026) Game Analysis",
+          "q": "Hoffenheim 3-1 Bayern (Dec 13, 2026) Game Analysis",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، تراجع سعر الدولار مقابل الجنيه فى مستهل التعاملات الصباحية",
-          "q": "تراجع سعر الدولار مقابل الجنيه فى مستهل التعاملات الصباحية",
+          "text": "وآخر حاجة، Bayern Munich player ratings vs Hoffenheim: Nathaniel Brown scores but defensive fragil...",
+          "q": "Bayern Munich player ratings vs Hoffenheim: Nathaniel Brown ",
           "image": null
         },
         {
@@ -90,44 +98,44 @@
           "image": null
         }
       ],
-      "meta": "📌 سعر الدولار اليوم مقابل الجنيه المصري 🔥 تريند مصر\n\n#الدولار #اليوم #مقابل #الجنيه #المصري #تريند #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 hoffenheim vs bayern munich standings 🔥 تريند مصر\n\n#hoffenheim #bayern #munich #standings #تريند #التاني #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-1.mp3",
       "images": [],
       "credits": []
     },
     {
       "id": 2,
-      "title": "جوزتيبي ضد كونياسبور",
-      "traffic": "200+",
+      "title": "real sociedad vs getafe",
+      "traffic": "100+",
       "headlines": [
-        "جدو يوضح حقيقة تفاوض بيراميدز لضم مصطفى محمد",
-        "مصطفى محمد على مقاعد بدلاء كونيا سبور ضد جوزتيبي بالدوري التركي",
-        "أهلي طرابلس يكشف ليلا كورة.. حقيقة الاهتمام بمصطفى محمد ونجم بيراميدز"
+        "🚨 Los ONCES del Real Sociedad-Getafe: ¡Ochieng titular; ofensivo el Geta!",
+        "Siete cambios respecto a Europa en la Real y Bordalás continua con el nuevo esquema",
+        "A reafirmar la reacción"
       ],
-      "script": "جوزتيبي ضد كونياسبور.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، جدو يوضح حقيقة تفاوض بيراميدز لضم مصطفى محمد واللي بعده، مصطفى محمد على مقاعد بدلاء كونيا سبور ضد جوزتيبي بالدوري التركي وآخر حاجة، أهلي طرابلس يكشف ليلا كورة.. حقيقة الاهتمام بمصطفى محمد ونجم بيراميدز واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "real sociedad vs getafe.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، 🚨 Los ONCES del Real Sociedad-Getafe: ¡Ochieng titular; ofensivo el Geta! واللي بعده، Siete cambios respecto a Europa en la Real y Bordalás continua con el nuevo esquema وآخر حاجة، A reafirmar la reacción واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "جوزتيبي ضد كونياسبور.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "جوزتيبي ضد كونياسبور",
+          "text": "real sociedad vs getafe.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "real sociedad vs getafe",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، جدو يوضح حقيقة تفاوض بيراميدز لضم مصطفى محمد",
-          "q": "جدو يوضح حقيقة تفاوض بيراميدز لضم مصطفى محمد",
+          "text": "بص يا صاحبي، 🚨 Los ONCES del Real Sociedad-Getafe: ¡Ochieng titular; ofensivo el Geta!",
+          "q": "🚨 Los ONCES del Real Sociedad-Getafe: ¡Ochieng titular; ofen",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، مصطفى محمد على مقاعد بدلاء كونيا سبور ضد جوزتيبي بالدوري التركي",
-          "q": "مصطفى محمد على مقاعد بدلاء كونيا سبور ضد جوزتيبي بالدوري الت",
+          "text": "واللي بعده، Siete cambios respecto a Europa en la Real y Bordalás continua con el nuevo esquema",
+          "q": "Siete cambios respecto a Europa en la Real y Bordalás contin",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، أهلي طرابلس يكشف ليلا كورة.. حقيقة الاهتمام بمصطفى محمد ونجم بيراميدز",
-          "q": "أهلي طرابلس يكشف ليلا كورة.. حقيقة الاهتمام بمصطفى محمد ونجم",
+          "text": "وآخر حاجة، A reafirmar la reacción",
+          "q": "A reafirmar la reacción",
           "image": null
         },
         {
@@ -137,44 +145,44 @@
           "image": null
         }
       ],
-      "meta": "📌 جوزتيبي ضد كونياسبور 🔥 تريند مصر\n\n#جوزتيبي #كونياسبور #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 real sociedad vs getafe 🔥 تريند مصر\n\n#real #sociedad #getafe #تريند #التالت #النهارده #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-2.mp3",
       "images": [],
       "credits": []
     },
     {
       "id": 3,
-      "title": "serie a",
-      "traffic": "100+",
+      "title": "كريستال بالاس ضد مان يونايتد",
+      "traffic": "2000+",
       "headlines": [
-        "LIVE Lazio-Roma 1-1 Serie A 2026/2027: Hermoso alto di testa",
-        "Rigore Tavares e gol annullato a Soulé: la moviola di Luca Marelli a DAZN sul primo tempo del derby",
-        "Noslin segna ed esulta come un pazzo sotto la Sud: Frattesi e Zaccagni gli rispondono così..."
+        "عودة راشفورد و3 تغييرات.. تشكيل مانشستر يونايتد أمام كريستال بالاس",
+        "بطولة إنكلترا: بوتشيتينو يعتبر أن يونايتد يخوض \"سباقا للإيمان\" بقدراته",
+        "تغطية مباشرة لمباراة كريستال بالاس ومانشستر يونايتد في الدوري الإنجليزي الممتاز"
       ],
-      "script": "serie a.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، LIVE Lazio-Roma 1-1 Serie A 2026/2027: Hermoso alto di testa واللي بعده، Rigore Tavares e gol annullato a Soulé: la moviola di Luca Marelli a DAZN sul primo tem... وآخر حاجة، Noslin segna ed esulta come un pazzo sotto la Sud: Frattesi e Zaccagni gli rispondono c... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "كريستال بالاس ضد مان يونايتد.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، عودة راشفورد و3 تغييرات.. تشكيل مانشستر يونايتد أمام كريستال بالاس واللي بعده، بطولة إنكلترا: بوتشيتينو يعتبر أن يونايتد يخوض \"سباقا للإيمان\" بقدراته وآخر حاجة، تغطية مباشرة لمباراة كريستال بالاس ومانشستر يونايتد في الدوري الإنجليزي الممتاز واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "serie a.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "serie a",
-          "image": "trends/trend-3-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، LIVE Lazio-Roma 1-1 Serie A 2026/2027: Hermoso alto di testa",
-          "q": "LIVE Lazio-Roma 1-1 Serie A 2026/2027: Hermoso alto di testa",
+          "text": "كريستال بالاس ضد مان يونايتد.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "كريستال بالاس ضد مان يونايتد",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Rigore Tavares e gol annullato a Soulé: la moviola di Luca Marelli a DAZN sul primo tem...",
-          "q": "Rigore Tavares e gol annullato a Soulé: la moviola di Luca M",
+          "text": "بص يا صاحبي، عودة راشفورد و3 تغييرات.. تشكيل مانشستر يونايتد أمام كريستال بالاس",
+          "q": "عودة راشفورد و3 تغييرات.. تشكيل مانشستر يونايتد أمام كريستال",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Noslin segna ed esulta come un pazzo sotto la Sud: Frattesi e Zaccagni gli rispondono c...",
-          "q": "Noslin segna ed esulta come un pazzo sotto la Sud: Frattesi ",
+          "text": "واللي بعده، بطولة إنكلترا: بوتشيتينو يعتبر أن يونايتد يخوض \"سباقا للإيمان\" بقدراته",
+          "q": "بطولة إنكلترا: بوتشيتينو يعتبر أن يونايتد يخوض \"سباقا للإيما",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، تغطية مباشرة لمباراة كريستال بالاس ومانشستر يونايتد في الدوري الإنجليزي الممتاز",
+          "q": "تغطية مباشرة لمباراة كريستال بالاس ومانشستر يونايتد في الدور",
           "image": null
         },
         {
@@ -184,53 +192,45 @@
           "image": null
         }
       ],
-      "meta": "📌 serie a 🔥 تريند مصر\n\n#serie #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 كريستال بالاس ضد مان يونايتد 🔥 تريند مصر\n\n#كريستال #بالاس #يونايتد #تريند #الرابع #النهارده #ترند #ريلز #اكسبلور #مصر",
       "voiceover": null,
-      "images": [
-        "trends/trend-3-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://live.staticflickr.com/5452/18666753020_2e84f651b4_b.jpg",
-          "license": "by",
-          "creator": "@Tuncay"
-        }
-      ]
+      "images": [],
+      "credits": []
     },
     {
       "id": 4,
-      "title": "الدوري الايطالي",
-      "traffic": "1000+",
+      "title": "palace vs man utd",
+      "traffic": "2000+",
       "headlines": [
-        "انتفاضة في 6 دقائق.. بصمة نيكو باز تقود كومو لمعاقبة بولونيا",
-        "كومو يقلب الطاولة على بولونيا في 6 دقائق بالدوري الإيطالي.. فيديو",
-        "زورتيا: أسلوب لعبنا يتطلب جهداً بدنياً كبيراً، لذا من الطبيعي أن نتراجع في الشوط الثاني"
+        "Man Utd team to face Crystal Palace",
+        "Preview: Premier League cellar dwellers Man Utd and Crystal Palace meet on Sunday - World - Sports",
+        "Licensable picture: Premier League - Crystal Palace v Manchester United"
       ],
-      "script": "الدوري الايطالي.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، انتفاضة في 6 دقائق.. بصمة نيكو باز تقود كومو لمعاقبة بولونيا واللي بعده، كومو يقلب الطاولة على بولونيا في 6 دقائق بالدوري الإيطالي.. فيديو وآخر حاجة، زورتيا: أسلوب لعبنا يتطلب جهداً بدنياً كبيراً، لذا من الطبيعي أن نتراجع في الشوط الثاني واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "palace vs man utd.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Man Utd team to face Crystal Palace واللي بعده، Preview: Premier League cellar dwellers Man Utd and Crystal Palace meet on Sunday وآخر حاجة، Licensable picture: Premier League واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "الدوري الايطالي.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "الدوري الايطالي",
-          "image": "trends/trend-4-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، انتفاضة في 6 دقائق.. بصمة نيكو باز تقود كومو لمعاقبة بولونيا",
-          "q": "انتفاضة في 6 دقائق.. بصمة نيكو باز تقود كومو لمعاقبة بولونيا",
+          "text": "palace vs man utd.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "palace vs man utd",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، كومو يقلب الطاولة على بولونيا في 6 دقائق بالدوري الإيطالي.. فيديو",
-          "q": "كومو يقلب الطاولة على بولونيا في 6 دقائق بالدوري الإيطالي.. ",
+          "text": "بص يا صاحبي، Man Utd team to face Crystal Palace",
+          "q": "Man Utd team to face Crystal Palace",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، زورتيا: أسلوب لعبنا يتطلب جهداً بدنياً كبيراً، لذا من الطبيعي أن نتراجع في الشوط الثاني",
-          "q": "زورتيا: أسلوب لعبنا يتطلب جهداً بدنياً كبيراً، لذا من الطبيع",
+          "text": "واللي بعده، Preview: Premier League cellar dwellers Man Utd and Crystal Palace meet on Sunday",
+          "q": "Preview: Premier League cellar dwellers Man Utd and Crystal ",
           "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Licensable picture: Premier League",
+          "q": "Licensable picture: Premier League",
+          "image": "trends/trend-4-seg3.jpg"
         },
         {
           "role": "outro",
@@ -239,14 +239,14 @@
           "image": null
         }
       ],
-      "meta": "📌 الدوري الايطالي 🔥 تريند مصر\n\n#الدوري #الايطالي #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 palace vs man utd 🔥 تريند مصر\n\n#palace #تريند #الخامس #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-4.mp3",
       "images": [
-        "trends/trend-4-seg0.jpg"
+        "trends/trend-4-seg3.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Serie_A_1995-1996.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/Hull_City_in_the_Premier_League_-_geograph.org.uk_-_817812.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
           "license": "commons",
           "creator": ""
         }
