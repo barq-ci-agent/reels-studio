@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-13T19:08:01.311977+00:00",
+  "generated_at": "2026-12-14T01:35:18.249925+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "weather tomorrow",
-      "traffic": "10000+",
+      "title": "تعطيل الدراسة غدا",
+      "traffic": "500+",
       "headlines": [
-        "Rain brings chill to Delhi-NCR, temperatures likely to drop by 3-4 degrees",
-        "Licensable picture: India: Delhi-NCR Witness Season First Winter Rainfall",
-        "IMD Weather Report Today, December 14, 2026: Check Rainfall, Cold Wave, Fog and Weather Forecast Across India"
+        "حقيقة تعطيل الدراسة 3 أيام بسبب المنخفض الجوي.. مصدر بالتعليم يحسم الجدل",
+        "تعطيل الدراسة غدًا الاثنين 14 ديسمبر 2026.. حقيقة الإجازة وموقف المدارس في المحافظات بسبب الطقس",
+        "بسبب الطقس السيء.. تعطيل الدراسة بالمعاهد الأزهرية في 4 محافظات (فيديو)"
       ],
-      "script": "weather tomorrow.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Rain brings chill to Delhi-NCR, temperatures likely to drop by 3-4 degrees واللي بعده، Licensable picture: India: Delhi-NCR Witness Season First Winter Rainfall وآخر حاجة، IMD Weather Report Today, December 14, 2026: Check Rainfall, Cold Wave, Fog and Weather... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "تعطيل الدراسة غدا.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، حقيقة تعطيل الدراسة 3 أيام بسبب المنخفض الجوي.. مصدر بالتعليم يحسم الجدل واللي بعده، تعطيل الدراسة غدًا الاثنين 14 ديسمبر 2026.. حقيقة الإجازة وموقف المدارس في المحافظات بس... وآخر حاجة، بسبب الطقس السيء.. تعطيل الدراسة بالمعاهد الأزهرية في 4 محافظات (فيديو) واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "weather tomorrow.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "weather tomorrow",
-          "image": "trends/trend-0-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Rain brings chill to Delhi-NCR, temperatures likely to drop by 3-4 degrees",
-          "q": "Rain brings chill to Delhi-NCR, temperatures likely to drop ",
+          "text": "تعطيل الدراسة غدا.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "تعطيل الدراسة غدا",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Licensable picture: India: Delhi-NCR Witness Season First Winter Rainfall",
-          "q": "Licensable picture: India: Delhi-NCR Witness Season First Wi",
+          "text": "بص يا صاحبي، حقيقة تعطيل الدراسة 3 أيام بسبب المنخفض الجوي.. مصدر بالتعليم يحسم الجدل",
+          "q": "حقيقة تعطيل الدراسة 3 أيام بسبب المنخفض الجوي.. مصدر بالتعلي",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، IMD Weather Report Today, December 14, 2026: Check Rainfall, Cold Wave, Fog and Weather...",
-          "q": "IMD Weather Report Today, December 14, 2026: Check Rainfall,",
+          "text": "واللي بعده، تعطيل الدراسة غدًا الاثنين 14 ديسمبر 2026.. حقيقة الإجازة وموقف المدارس في المحافظات بس...",
+          "q": "تعطيل الدراسة غدًا الاثنين 14 ديسمبر 2026.. حقيقة الإجازة وم",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، بسبب الطقس السيء.. تعطيل الدراسة بالمعاهد الأزهرية في 4 محافظات (فيديو)",
+          "q": "بسبب الطقس السيء.. تعطيل الدراسة بالمعاهد الأزهرية في 4 محاف",
           "image": null
         },
         {
@@ -43,52 +43,44 @@
           "image": null
         }
       ],
-      "meta": "📌 weather tomorrow 🔥 تريند مصر\n\n#weather #tomorrow #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 تعطيل الدراسة غدا 🔥 تريند مصر\n\n#تعطيل #الدراسة #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
-      "images": [
-        "trends/trend-0-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://live.staticflickr.com/7912/32434001807_ffe6f68c3d_b.jpg",
-          "license": "cc0",
-          "creator": "Dennis S. Hurd"
-        }
-      ]
+      "images": [],
+      "credits": []
     },
     {
       "id": 1,
-      "title": "hoffenheim vs bayern munich standings",
-      "traffic": "500+",
+      "title": "كارلوس إسبي",
+      "traffic": "200+",
       "headlines": [
-        "Hoffenheim 3-1 Bayern Munich: Bayern suffer first Bundesliga defeat",
-        "Hoffenheim 3-1 Bayern (Dec 13, 2026) Game Analysis",
-        "Bayern Munich player ratings vs Hoffenheim: Nathaniel Brown scores but defensive fragility costs Vincent Kompany in Sinsheim"
+        "كان مذهلًا.. نجم ريال مدريد يساند فينيسيوس بعد الخماسية",
+        "هدف كل 23 دقيقة.. كارلوس إسبي البديل الذهبي في ريال مدريد",
+        "إسباي: “أحاول أن أكون مستعدًا لاستغلال الفرص”"
       ],
-      "script": "hoffenheim vs bayern munich standings.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Hoffenheim 3-1 Bayern Munich: Bayern suffer first Bundesliga defeat واللي بعده، Hoffenheim 3-1 Bayern (Dec 13, 2026) Game Analysis وآخر حاجة، Bayern Munich player ratings vs Hoffenheim: Nathaniel Brown scores but defensive fragil... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "كارلوس إسبي.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، كان مذهلًا.. نجم ريال مدريد يساند فينيسيوس بعد الخماسية واللي بعده، هدف كل 23 دقيقة.. كارلوس إسبي البديل الذهبي في ريال مدريد وآخر حاجة، إسباي: “أحاول أن أكون مستعدًا لاستغلال الفرص” واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "hoffenheim vs bayern munich standings.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "hoffenheim vs bayern munich standings",
+          "text": "كارلوس إسبي.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "كارلوس إسبي",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Hoffenheim 3-1 Bayern Munich: Bayern suffer first Bundesliga defeat",
-          "q": "Hoffenheim 3-1 Bayern Munich: Bayern suffer first Bundesliga",
+          "text": "بص يا صاحبي، كان مذهلًا.. نجم ريال مدريد يساند فينيسيوس بعد الخماسية",
+          "q": "كان مذهلًا.. نجم ريال مدريد يساند فينيسيوس بعد الخماسية",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Hoffenheim 3-1 Bayern (Dec 13, 2026) Game Analysis",
-          "q": "Hoffenheim 3-1 Bayern (Dec 13, 2026) Game Analysis",
+          "text": "واللي بعده، هدف كل 23 دقيقة.. كارلوس إسبي البديل الذهبي في ريال مدريد",
+          "q": "هدف كل 23 دقيقة.. كارلوس إسبي البديل الذهبي في ريال مدريد",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Bayern Munich player ratings vs Hoffenheim: Nathaniel Brown scores but defensive fragil...",
-          "q": "Bayern Munich player ratings vs Hoffenheim: Nathaniel Brown ",
+          "text": "وآخر حاجة، إسباي: “أحاول أن أكون مستعدًا لاستغلال الفرص”",
+          "q": "إسباي: “أحاول أن أكون مستعدًا لاستغلال الفرص”",
           "image": null
         },
         {
@@ -98,44 +90,44 @@
           "image": null
         }
       ],
-      "meta": "📌 hoffenheim vs bayern munich standings 🔥 تريند مصر\n\n#hoffenheim #bayern #munich #standings #تريند #التاني #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 كارلوس إسبي 🔥 تريند مصر\n\n#كارلوس #إسبي #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-1.mp3",
       "images": [],
       "credits": []
     },
     {
       "id": 2,
-      "title": "real sociedad vs getafe",
-      "traffic": "100+",
+      "title": "real madrid vs osasuna standings",
+      "traffic": "5000+",
       "headlines": [
-        "🚨 Los ONCES del Real Sociedad-Getafe: ¡Ochieng titular; ofensivo el Geta!",
-        "Siete cambios respecto a Europa en la Real y Bordalás continua con el nuevo esquema",
-        "A reafirmar la reacción"
+        "Real Madrid 5-0 Osasuna: Bernardo Silva nets first La Liga goal in rout",
+        "Bernardo Silva gets on the scoresheet for Real Madrid",
+        "Real Madrid players rush to congratulate Bernardo Silva for his first La Liga goal"
       ],
-      "script": "real sociedad vs getafe.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، 🚨 Los ONCES del Real Sociedad-Getafe: ¡Ochieng titular; ofensivo el Geta! واللي بعده، Siete cambios respecto a Europa en la Real y Bordalás continua con el nuevo esquema وآخر حاجة، A reafirmar la reacción واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "real madrid vs osasuna standings.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Real Madrid 5-0 Osasuna: Bernardo Silva nets first La Liga goal in rout واللي بعده، Bernardo Silva gets on the scoresheet for Real Madrid وآخر حاجة، Real Madrid players rush to congratulate Bernardo Silva for his first La Liga goal واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "real sociedad vs getafe.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "real sociedad vs getafe",
+          "text": "real madrid vs osasuna standings.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "real madrid vs osasuna standings",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، 🚨 Los ONCES del Real Sociedad-Getafe: ¡Ochieng titular; ofensivo el Geta!",
-          "q": "🚨 Los ONCES del Real Sociedad-Getafe: ¡Ochieng titular; ofen",
+          "text": "بص يا صاحبي، Real Madrid 5-0 Osasuna: Bernardo Silva nets first La Liga goal in rout",
+          "q": "Real Madrid 5-0 Osasuna: Bernardo Silva nets first La Liga g",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Siete cambios respecto a Europa en la Real y Bordalás continua con el nuevo esquema",
-          "q": "Siete cambios respecto a Europa en la Real y Bordalás contin",
+          "text": "واللي بعده، Bernardo Silva gets on the scoresheet for Real Madrid",
+          "q": "Bernardo Silva gets on the scoresheet for Real Madrid",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، A reafirmar la reacción",
-          "q": "A reafirmar la reacción",
+          "text": "وآخر حاجة، Real Madrid players rush to congratulate Bernardo Silva for his first La Liga goal",
+          "q": "Real Madrid players rush to congratulate Bernardo Silva for ",
           "image": null
         },
         {
@@ -145,92 +137,45 @@
           "image": null
         }
       ],
-      "meta": "📌 real sociedad vs getafe 🔥 تريند مصر\n\n#real #sociedad #getafe #تريند #التالت #النهارده #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-2.mp3",
-      "images": [],
-      "credits": []
-    },
-    {
-      "id": 3,
-      "title": "كريستال بالاس ضد مان يونايتد",
-      "traffic": "2000+",
-      "headlines": [
-        "عودة راشفورد و3 تغييرات.. تشكيل مانشستر يونايتد أمام كريستال بالاس",
-        "بطولة إنكلترا: بوتشيتينو يعتبر أن يونايتد يخوض \"سباقا للإيمان\" بقدراته",
-        "تغطية مباشرة لمباراة كريستال بالاس ومانشستر يونايتد في الدوري الإنجليزي الممتاز"
-      ],
-      "script": "كريستال بالاس ضد مان يونايتد.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، عودة راشفورد و3 تغييرات.. تشكيل مانشستر يونايتد أمام كريستال بالاس واللي بعده، بطولة إنكلترا: بوتشيتينو يعتبر أن يونايتد يخوض \"سباقا للإيمان\" بقدراته وآخر حاجة، تغطية مباشرة لمباراة كريستال بالاس ومانشستر يونايتد في الدوري الإنجليزي الممتاز واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "كريستال بالاس ضد مان يونايتد.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "كريستال بالاس ضد مان يونايتد",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، عودة راشفورد و3 تغييرات.. تشكيل مانشستر يونايتد أمام كريستال بالاس",
-          "q": "عودة راشفورد و3 تغييرات.. تشكيل مانشستر يونايتد أمام كريستال",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، بطولة إنكلترا: بوتشيتينو يعتبر أن يونايتد يخوض \"سباقا للإيمان\" بقدراته",
-          "q": "بطولة إنكلترا: بوتشيتينو يعتبر أن يونايتد يخوض \"سباقا للإيما",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، تغطية مباشرة لمباراة كريستال بالاس ومانشستر يونايتد في الدوري الإنجليزي الممتاز",
-          "q": "تغطية مباشرة لمباراة كريستال بالاس ومانشستر يونايتد في الدور",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 كريستال بالاس ضد مان يونايتد 🔥 تريند مصر\n\n#كريستال #بالاس #يونايتد #تريند #الرابع #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 real madrid vs osasuna standings 🔥 تريند مصر\n\n#real #madrid #osasuna #standings #تريند #التالت #ترند #ريلز #اكسبلور #مصر",
       "voiceover": null,
       "images": [],
       "credits": []
     },
     {
-      "id": 4,
-      "title": "palace vs man utd",
-      "traffic": "2000+",
+      "id": 3,
+      "title": "نور الغندور",
+      "traffic": "100+",
       "headlines": [
-        "Man Utd team to face Crystal Palace",
-        "Preview: Premier League cellar dwellers Man Utd and Crystal Palace meet on Sunday - World - Sports",
-        "Licensable picture: Premier League - Crystal Palace v Manchester United"
+        "نور الغندور لـ صاحبة السعادة: رفضت دخول السوق المصري قبل دراسة وتقديم عمل يترك بصمة",
+        "الفنانة نور الغندور: أتمنى التمثيل مع أحمد حلمي وأحمد عز وأعشق منى زكي",
+        "نور الغندور تكشف لأول مرة إصابتها بالثعلبة: حلقت شعري ولبست باروكة وكملت حياتي"
       ],
-      "script": "palace vs man utd.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Man Utd team to face Crystal Palace واللي بعده، Preview: Premier League cellar dwellers Man Utd and Crystal Palace meet on Sunday وآخر حاجة، Licensable picture: Premier League واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "نور الغندور.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، نور الغندور لـ صاحبة السعادة: رفضت دخول السوق المصري قبل دراسة وتقديم عمل يترك بصمة واللي بعده، الفنانة نور الغندور: أتمنى التمثيل مع أحمد حلمي وأحمد عز وأعشق منى زكي وآخر حاجة، نور الغندور تكشف لأول مرة إصابتها بالثعلبة: حلقت شعري ولبست باروكة وكملت حياتي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "palace vs man utd.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "palace vs man utd",
+          "text": "نور الغندور.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "نور الغندور",
+          "image": "trends/trend-3-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، نور الغندور لـ صاحبة السعادة: رفضت دخول السوق المصري قبل دراسة وتقديم عمل يترك بصمة",
+          "q": "نور الغندور لـ صاحبة السعادة: رفضت دخول السوق المصري قبل درا",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Man Utd team to face Crystal Palace",
-          "q": "Man Utd team to face Crystal Palace",
+          "text": "واللي بعده، الفنانة نور الغندور: أتمنى التمثيل مع أحمد حلمي وأحمد عز وأعشق منى زكي",
+          "q": "الفنانة نور الغندور: أتمنى التمثيل مع أحمد حلمي وأحمد عز وأع",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Preview: Premier League cellar dwellers Man Utd and Crystal Palace meet on Sunday",
-          "q": "Preview: Premier League cellar dwellers Man Utd and Crystal ",
+          "text": "وآخر حاجة، نور الغندور تكشف لأول مرة إصابتها بالثعلبة: حلقت شعري ولبست باروكة وكملت حياتي",
+          "q": "نور الغندور تكشف لأول مرة إصابتها بالثعلبة: حلقت شعري ولبست ",
           "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Licensable picture: Premier League",
-          "q": "Licensable picture: Premier League",
-          "image": "trends/trend-4-seg3.jpg"
         },
         {
           "role": "outro",
@@ -239,18 +184,65 @@
           "image": null
         }
       ],
-      "meta": "📌 palace vs man utd 🔥 تريند مصر\n\n#palace #تريند #الخامس #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-4.mp3",
+      "meta": "📌 نور الغندور 🔥 تريند مصر\n\n#الغندور #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-3.mp3",
       "images": [
-        "trends/trend-4-seg3.jpg"
+        "trends/trend-3-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/Hull_City_in_the_Premier_League_-_geograph.org.uk_-_817812.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Nour_al-Ghandour%2C_Boutiqaat_-_Oct_16%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
           "license": "commons",
           "creator": ""
         }
       ]
+    },
+    {
+      "id": 4,
+      "title": "porto vs estrela amadora",
+      "traffic": "100+",
+      "headlines": [
+        "Alberto Costa: «Demos uma boa resposta e vai ser assim até ao fim»",
+        "Luan Patrick aponta à raça do Estrela: \"Viemos jogar de igual para igual\"",
+        "Pepa: \"Fico triste com algumas coisas, porque o futebol é a alegria de muita gente\""
+      ],
+      "script": "porto vs estrela amadora.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Alberto Costa: «Demos uma boa resposta e vai ser assim até ao fim» واللي بعده، Luan Patrick aponta à raça do Estrela: \"Viemos jogar de igual para igual\" وآخر حاجة، Pepa: \"Fico triste com algumas coisas, porque o futebol é a alegria de muita gente\" واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "porto vs estrela amadora.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "porto vs estrela amadora",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Alberto Costa: «Demos uma boa resposta e vai ser assim até ao fim»",
+          "q": "Alberto Costa: «Demos uma boa resposta e vai ser assim até a",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، Luan Patrick aponta à raça do Estrela: \"Viemos jogar de igual para igual\"",
+          "q": "Luan Patrick aponta à raça do Estrela: \"Viemos jogar de igua",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Pepa: \"Fico triste com algumas coisas, porque o futebol é a alegria de muita gente\"",
+          "q": "Pepa: \"Fico triste com algumas coisas, porque o futebol é a ",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 porto vs estrela amadora 🔥 تريند مصر\n\n#porto #estrela #amadora #تريند #الخامس #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-4.mp3",
+      "images": [],
+      "credits": []
     }
   ]
 }
