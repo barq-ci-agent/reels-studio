@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-15T13:36:21.872637+00:00",
+  "generated_at": "2026-12-15T19:21:29.564331+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "الإيجار",
-      "traffic": "200+",
+      "title": "ريال سرقسطة ضد برشلونة",
+      "traffic": "2000+",
       "headlines": [
-        "فسخ عقود الإيجار القديم وإخلاء الوحدات مارس المقبل.. من المتضرر؟",
-        "رسميًا في 2027.. انتهاء الإيجار القديم لهذه الفئات «العد التنازلي بدأ»",
-        "خلال أيام.. موعد انتهاء حجز السكن البديل لمستأجري الإيجار القديم وخطوات التقديم"
+        "جدول مباريات برشلونة في كأس ملك إسبانيا 2026-2027.. والقنوات الناقلة",
+        "جيسوس يقود برشلونة امام سرقسطة في كأس ملك اسبانيا",
+        "مباراة سرقسطة وبرشلونة في كأس ملك إسبانيا.. الموعد وكيفية المشاهدة"
       ],
-      "script": "الإيجار.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، فسخ عقود الإيجار القديم وإخلاء الوحدات مارس المقبل.. من المتضرر؟ واللي بعده، رسميًا في 2027.. انتهاء الإيجار القديم لهذه الفئات «العد التنازلي بدأ» وآخر حاجة، خلال أيام.. موعد انتهاء حجز السكن البديل لمستأجري الإيجار القديم وخطوات التقديم واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "ريال سرقسطة ضد برشلونة.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، جدول مباريات برشلونة في كأس ملك إسبانيا 2026-2027.. والقنوات الناقلة واللي بعده، جيسوس يقود برشلونة امام سرقسطة في كأس ملك اسبانيا وآخر حاجة، مباراة سرقسطة وبرشلونة في كأس ملك إسبانيا.. الموعد وكيفية المشاهدة واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "الإيجار.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "الإيجار",
-          "image": "trends/trend-0-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، فسخ عقود الإيجار القديم وإخلاء الوحدات مارس المقبل.. من المتضرر؟",
-          "q": "فسخ عقود الإيجار القديم وإخلاء الوحدات مارس المقبل.. من المت",
+          "text": "ريال سرقسطة ضد برشلونة.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "ريال سرقسطة ضد برشلونة",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، رسميًا في 2027.. انتهاء الإيجار القديم لهذه الفئات «العد التنازلي بدأ»",
-          "q": "رسميًا في 2027.. انتهاء الإيجار القديم لهذه الفئات «العد الت",
+          "text": "بص يا صاحبي، جدول مباريات برشلونة في كأس ملك إسبانيا 2026-2027.. والقنوات الناقلة",
+          "q": "جدول مباريات برشلونة في كأس ملك إسبانيا 2026-2027.. والقنوات",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، خلال أيام.. موعد انتهاء حجز السكن البديل لمستأجري الإيجار القديم وخطوات التقديم",
-          "q": "خلال أيام.. موعد انتهاء حجز السكن البديل لمستأجري الإيجار ال",
+          "text": "واللي بعده، جيسوس يقود برشلونة امام سرقسطة في كأس ملك اسبانيا",
+          "q": "جيسوس يقود برشلونة امام سرقسطة في كأس ملك اسبانيا",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، مباراة سرقسطة وبرشلونة في كأس ملك إسبانيا.. الموعد وكيفية المشاهدة",
+          "q": "مباراة سرقسطة وبرشلونة في كأس ملك إسبانيا.. الموعد وكيفية ال",
           "image": null
         },
         {
@@ -43,99 +43,44 @@
           "image": null
         }
       ],
-      "meta": "📌 الإيجار 🔥 تريند مصر\n\n#الإيجار #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 ريال سرقسطة ضد برشلونة 🔥 تريند مصر\n\n#ريال #سرقسطة #برشلونة #تريند #الأول #النهارده #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
-      "images": [
-        "trends/trend-0-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://live.staticflickr.com/5011/5481384777_a36bc5de54_b.jpg",
-          "license": "by-sa",
-          "creator": "Hossam el-Hamalawy حسام الحملاوي"
-        }
-      ]
-    },
-    {
-      "id": 1,
-      "title": "موعد اذان العصر",
-      "traffic": "5000+",
-      "headlines": [
-        "مواقيت الصلاة اليوم الثلاثاء 15 ديسمبر 2026 بمحافظات الجمهورية",
-        "«الفجر في الإسكندرية 05.18».. جدول مواقيت الصلاة في محافظات مصر غداً الأربعاء 16 ديسمبر",
-        "مواعيد الصلاة في مصر اليوم الإثنين 14 ديسمبر/ كانون الأول 2026"
-      ],
-      "script": "موعد اذان العصر.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، مواقيت الصلاة اليوم الثلاثاء 15 ديسمبر 2026 بمحافظات الجمهورية واللي بعده، «الفجر في الإسكندرية 05.18».. جدول مواقيت الصلاة في محافظات مصر غداً الأربعاء 16 ديسمبر وآخر حاجة، مواعيد الصلاة في مصر اليوم الإثنين 14 ديسمبر/ كانون الأول 2026 واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "موعد اذان العصر.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "موعد اذان العصر",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، مواقيت الصلاة اليوم الثلاثاء 15 ديسمبر 2026 بمحافظات الجمهورية",
-          "q": "مواقيت الصلاة اليوم الثلاثاء 15 ديسمبر 2026 بمحافظات الجمهور",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، «الفجر في الإسكندرية 05.18».. جدول مواقيت الصلاة في محافظات مصر غداً الأربعاء 16 ديسمبر",
-          "q": "«الفجر في الإسكندرية 05.18».. جدول مواقيت الصلاة في محافظات ",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، مواعيد الصلاة في مصر اليوم الإثنين 14 ديسمبر/ كانون الأول 2026",
-          "q": "مواعيد الصلاة في مصر اليوم الإثنين 14 ديسمبر/ كانون الأول 20",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 موعد اذان العصر 🔥 تريند مصر\n\n#موعد #اذان #العصر #تريند #التاني #النهارده #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
       "images": [],
       "credits": []
     },
     {
-      "id": 2,
-      "title": "skydive",
-      "traffic": "100+",
+      "id": 1,
+      "title": "man city vs bradford city",
+      "traffic": "1000+",
       "headlines": [
-        "My first day with Skydive — and the future of computing",
-        "OpenAI launches AI tool allowing users to control their computer by voice",
-        "Is OpenAI's New Blockbuster Really That Expensive at the Equivalent of 286 Yuan Per Hour?"
+        "Maresca: Bradford game is a chance for whole squad to shine",
+        "When is the draw for the Carabao Cup semi-finals?",
+        "Licensable picture: UK: Carabao Cup Quarter-finals Manchester City v Bradford City"
       ],
-      "script": "skydive.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، My first day with Skydive — and the future of computing واللي بعده، OpenAI launches AI tool allowing users to control their computer by voice وآخر حاجة، Is OpenAI's New Blockbuster Really That Expensive at the Equivalent of 286 Yuan Per Hour? واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "man city vs bradford city.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Maresca: Bradford game is a chance for whole squad to shine واللي بعده، When is the draw for the Carabao Cup semi-finals? وآخر حاجة، Licensable picture: UK: Carabao Cup Quarter-finals Manchester City v Bradford City واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "skydive.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "skydive",
-          "image": "trends/trend-2-seg0.jpg"
+          "text": "man city vs bradford city.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "man city vs bradford city",
+          "image": "trends/trend-1-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، My first day with Skydive — and the future of computing",
-          "q": "My first day with Skydive — and the future of computing",
+          "text": "بص يا صاحبي، Maresca: Bradford game is a chance for whole squad to shine",
+          "q": "Maresca: Bradford game is a chance for whole squad to shine",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، OpenAI launches AI tool allowing users to control their computer by voice",
-          "q": "OpenAI launches AI tool allowing users to control their comp",
+          "text": "واللي بعده، When is the draw for the Carabao Cup semi-finals?",
+          "q": "When is the draw for the Carabao Cup semi-finals?",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Is OpenAI's New Blockbuster Really That Expensive at the Equivalent of 286 Yuan Per Hour?",
-          "q": "Is OpenAI's New Blockbuster Really That Expensive at the Equ",
+          "text": "وآخر حاجة، Licensable picture: UK: Carabao Cup Quarter-finals Manchester City v Bradford City",
+          "q": "Licensable picture: UK: Carabao Cup Quarter-finals Mancheste",
           "image": null
         },
         {
@@ -145,52 +90,107 @@
           "image": null
         }
       ],
-      "meta": "📌 skydive 🔥 تريند مصر\n\n#skydive #تريند #التالت #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-2.mp3",
+      "meta": "📌 man city vs bradford city 🔥 تريند مصر\n\n#city #bradford #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
+      "images": [
+        "trends/trend-1-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/8892/18244813619_eeb432100a_b.jpg",
+          "license": "by",
+          "creator": "joshjdss"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "real zaragoza vs barcelona",
+      "traffic": "500+",
+      "headlines": [
+        "Sin Lamine Yamal Ni Pedri: Barcelona Anuncia Su Convocatoria Para La Copa Del Rey",
+        "La afición zaragocista, ilusionada y con esperanza ante el partido frente al FC Barcelona: \"Vamos a ganar\"",
+        "¡Rompen dos lunas del bus del Barça! Lanzamiento de objetos a su llegada al estadio zaragozista"
+      ],
+      "script": "real zaragoza vs barcelona.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Sin Lamine Yamal Ni Pedri: Barcelona Anuncia Su Convocatoria Para La Copa Del Rey واللي بعده، La afición zaragocista, ilusionada y con esperanza ante el partido frente al FC Barcelo... وآخر حاجة، ¡Rompen dos lunas del bus del Barça! Lanzamiento de objetos a su llegada al estadio zar... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "real zaragoza vs barcelona.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "real zaragoza vs barcelona",
+          "image": "trends/trend-2-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Sin Lamine Yamal Ni Pedri: Barcelona Anuncia Su Convocatoria Para La Copa Del Rey",
+          "q": "Sin Lamine Yamal Ni Pedri: Barcelona Anuncia Su Convocatoria",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، La afición zaragocista, ilusionada y con esperanza ante el partido frente al FC Barcelo...",
+          "q": "La afición zaragocista, ilusionada y con esperanza ante el p",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، ¡Rompen dos lunas del bus del Barça! Lanzamiento de objetos a su llegada al estadio zar...",
+          "q": "¡Rompen dos lunas del bus del Barça! Lanzamiento de objetos ",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 real zaragoza vs barcelona 🔥 تريند مصر\n\n#real #zaragoza #barcelona #تريند #التالت #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
       "images": [
         "trends/trend-2-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/4120/4944992529_5866d8e203_b.jpg",
-          "license": "by-nc-sa",
-          "creator": "John Pozadzides"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Real_Zaragoza_VS._Bar%C3%A7a_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
         }
       ]
     },
     {
       "id": 3,
-      "title": "15 ديسمبر",
+      "title": "منة شلبي",
       "traffic": "100+",
       "headlines": [
-        "أسعار الذهب اليوم الثلاثاء في مصر خلال التعاملات الصباحية.. تحديث فوري",
-        "أسعار الذهب اليوم في مصر ترتفع 10جنيهات.. عيار 21 يسجل 5860 جنيها",
-        "آي صاغة: ركود سوق الذهب في مصر رغم موسم مشتريات الكريسماس"
+        "بعد انتقادها لمنة شلبي.. هنادي عبد الخالق: لا أنتظر جزاء ولا شكوراً",
+        "هنادي عبد الخالق: منة شلبي تستحق جائزة عن دورها فى مسلسل عنبر الموت",
+        "NogoumFM هنادي عبد الخالق: تجارب وأعمال كريم الشناوي الفنية قوية جداً ومخرج واثق في نفسه جداً"
       ],
-      "script": "15 ديسمبر.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، أسعار الذهب اليوم الثلاثاء في مصر خلال التعاملات الصباحية.. تحديث فوري واللي بعده، أسعار الذهب اليوم في مصر ترتفع 10جنيهات.. عيار 21 يسجل 5860 جنيها وآخر حاجة، آي صاغة: ركود سوق الذهب في مصر رغم موسم مشتريات الكريسماس واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "منة شلبي.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، بعد انتقادها لمنة شلبي.. هنادي عبد الخالق: لا أنتظر جزاء ولا شكوراً واللي بعده، هنادي عبد الخالق: منة شلبي تستحق جائزة عن دورها فى مسلسل عنبر الموت وآخر حاجة، NogoumFM هنادي عبد الخالق: تجارب وأعمال كريم الشناوي الفنية قوية جداً ومخرج واثق في نفس... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "15 ديسمبر.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "15 ديسمبر",
+          "text": "منة شلبي.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "منة شلبي",
           "image": "trends/trend-3-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، أسعار الذهب اليوم الثلاثاء في مصر خلال التعاملات الصباحية.. تحديث فوري",
-          "q": "أسعار الذهب اليوم الثلاثاء في مصر خلال التعاملات الصباحية.. ",
+          "text": "بص يا صاحبي، بعد انتقادها لمنة شلبي.. هنادي عبد الخالق: لا أنتظر جزاء ولا شكوراً",
+          "q": "بعد انتقادها لمنة شلبي.. هنادي عبد الخالق: لا أنتظر جزاء ولا",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، أسعار الذهب اليوم في مصر ترتفع 10جنيهات.. عيار 21 يسجل 5860 جنيها",
-          "q": "أسعار الذهب اليوم في مصر ترتفع 10جنيهات.. عيار 21 يسجل 5860 ",
+          "text": "واللي بعده، هنادي عبد الخالق: منة شلبي تستحق جائزة عن دورها فى مسلسل عنبر الموت",
+          "q": "هنادي عبد الخالق: منة شلبي تستحق جائزة عن دورها فى مسلسل عنب",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، آي صاغة: ركود سوق الذهب في مصر رغم موسم مشتريات الكريسماس",
-          "q": "آي صاغة: ركود سوق الذهب في مصر رغم موسم مشتريات الكريسماس",
+          "text": "وآخر حاجة، NogoumFM هنادي عبد الخالق: تجارب وأعمال كريم الشناوي الفنية قوية جداً ومخرج واثق في نفس...",
+          "q": "NogoumFM هنادي عبد الخالق: تجارب وأعمال كريم الشناوي الفنية ",
           "image": null
         },
         {
@@ -200,52 +200,52 @@
           "image": null
         }
       ],
-      "meta": "📌 15 ديسمبر 🔥 تريند مصر\n\n#ديسمبر #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 منة شلبي 🔥 تريند مصر\n\n#شلبي #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-3.mp3",
       "images": [
         "trends/trend-3-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/5601/15553047459_3d3bc02a43.jpg",
-          "license": "by-sa",
-          "creator": "Bahrain Int Airport"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/%D9%85%D9%86%D8%A9_%D8%B4%D9%84%D8%A8%D9%8A.jpg",
+          "license": "by",
+          "creator": "Al Aan Arabic Television تلفزيون الآن"
         }
       ]
     },
     {
       "id": 4,
-      "title": "marvel avengers doomsday",
-      "traffic": "1000+",
+      "title": "الطقس غدًا",
+      "traffic": "50000+",
       "headlines": [
-        "‘Avengers: Doomsday’: First Reactions From the Premiere",
-        "Here’s When The ‘Avengers: Doomsday’ Rotten Tomatoes Review Score Is Live",
-        "Licensable picture: CA: Marvel Studios' AVENGERS: DOOMSDAY World Premiere - Arrivals"
+        "وزارة التعليم تحسم الجدل حول تعطيل الدراسة فى المحافظات بسبب الأمطار والطقس",
+        "حقيقة تعطيل الدراسة غدًا.. ماذا قالت الأرصاد للمحافظين بشأن طقس القاهرة والجيزة؟",
+        "تعطيل الدراسة الأربعاء والخميس بسبب الأمطار.. موقف المدارس بالمحافظات"
       ],
-      "script": "marvel avengers doomsday.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، ‘Avengers: Doomsday’: First Reactions From the Premiere واللي بعده، Here’s When The ‘Avengers: Doomsday’ Rotten Tomatoes Review Score Is Live وآخر حاجة، Licensable picture: CA: Marvel Studios' AVENGERS: DOOMSDAY World Premiere واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "الطقس غدًا.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، وزارة التعليم تحسم الجدل حول تعطيل الدراسة فى المحافظات بسبب الأمطار والطقس واللي بعده، حقيقة تعطيل الدراسة غدًا.. ماذا قالت الأرصاد للمحافظين بشأن طقس القاهرة والجيزة؟ وآخر حاجة، تعطيل الدراسة الأربعاء والخميس بسبب الأمطار.. موقف المدارس بالمحافظات واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "marvel avengers doomsday.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "marvel avengers doomsday",
-          "image": "trends/trend-4-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، ‘Avengers: Doomsday’: First Reactions From the Premiere",
-          "q": "‘Avengers: Doomsday’: First Reactions From the Premiere",
+          "text": "الطقس غدًا.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "الطقس غدًا",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Here’s When The ‘Avengers: Doomsday’ Rotten Tomatoes Review Score Is Live",
-          "q": "Here’s When The ‘Avengers: Doomsday’ Rotten Tomatoes Review ",
+          "text": "بص يا صاحبي، وزارة التعليم تحسم الجدل حول تعطيل الدراسة فى المحافظات بسبب الأمطار والطقس",
+          "q": "وزارة التعليم تحسم الجدل حول تعطيل الدراسة فى المحافظات بسبب",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Licensable picture: CA: Marvel Studios' AVENGERS: DOOMSDAY World Premiere",
-          "q": "Licensable picture: CA: Marvel Studios' AVENGERS: DOOMSDAY W",
+          "text": "واللي بعده، حقيقة تعطيل الدراسة غدًا.. ماذا قالت الأرصاد للمحافظين بشأن طقس القاهرة والجيزة؟",
+          "q": "حقيقة تعطيل الدراسة غدًا.. ماذا قالت الأرصاد للمحافظين بشأن ",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، تعطيل الدراسة الأربعاء والخميس بسبب الأمطار.. موقف المدارس بالمحافظات",
+          "q": "تعطيل الدراسة الأربعاء والخميس بسبب الأمطار.. موقف المدارس ب",
           "image": null
         },
         {
@@ -255,18 +255,10 @@
           "image": null
         }
       ],
-      "meta": "📌 marvel avengers doomsday 🔥 تريند مصر\n\n#marvel #avengers #doomsday #تريند #الخامس #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 الطقس غدًا 🔥 تريند مصر\n\n#الطقس #تريند #الخامس #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-4.mp3",
-      "images": [
-        "trends/trend-4-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://live.staticflickr.com/3733/13320828514_e2b4b3d9a4.jpg",
-          "license": "by-sa",
-          "creator": "AntMan3001"
-        }
-      ]
+      "images": [],
+      "credits": []
     }
   ]
 }
