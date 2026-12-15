@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-14T19:25:34.650184+00:00",
+  "generated_at": "2026-12-15T01:34:32.136808+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "hull vs spurs",
+      "title": "مسلسل فوبيا",
       "traffic": "200+",
       "headlines": [
-        "Live score: Hull City vs Tottenham (English Premier League) - Talents Abroad - Sports",
-        "Football Bet of the Day: Tigers to show their claws against Kudus",
-        "Ladbrokes' Festive Countdown Day 14 - Hull to score vs Spurs"
+        "15 ديسمبر.. عرض مسلسل «فوبيا» لـ رانيا يوسف",
+        "رانيا يوسف تروّج لأولى بطولات ابنتها نانسي حمزة في الدراما",
+        "أول تجربة درامية لإبنة رانيا يوسف الجميلة.. وهذه التفاصيل"
       ],
-      "script": "hull vs spurs.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Live score: Hull City vs Tottenham (English Premier League) واللي بعده، Football Bet of the Day: Tigers to show their claws against Kudus وآخر حاجة، Ladbrokes' Festive Countdown Day 14 واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "مسلسل فوبيا.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، 15 ديسمبر.. عرض مسلسل «فوبيا» لـ رانيا يوسف واللي بعده، رانيا يوسف تروّج لأولى بطولات ابنتها نانسي حمزة في الدراما وآخر حاجة، أول تجربة درامية لإبنة رانيا يوسف الجميلة.. وهذه التفاصيل واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "hull vs spurs.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "hull vs spurs",
+          "text": "مسلسل فوبيا.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "مسلسل فوبيا",
+          "image": "trends/trend-0-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، 15 ديسمبر.. عرض مسلسل «فوبيا» لـ رانيا يوسف",
+          "q": "15 ديسمبر.. عرض مسلسل «فوبيا» لـ رانيا يوسف",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Live score: Hull City vs Tottenham (English Premier League)",
-          "q": "Live score: Hull City vs Tottenham (English Premier League)",
+          "text": "واللي بعده، رانيا يوسف تروّج لأولى بطولات ابنتها نانسي حمزة في الدراما",
+          "q": "رانيا يوسف تروّج لأولى بطولات ابنتها نانسي حمزة في الدراما",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Football Bet of the Day: Tigers to show their claws against Kudus",
-          "q": "Football Bet of the Day: Tigers to show their claws against ",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Ladbrokes' Festive Countdown Day 14",
-          "q": "Ladbrokes' Festive Countdown Day 14",
+          "text": "وآخر حاجة، أول تجربة درامية لإبنة رانيا يوسف الجميلة.. وهذه التفاصيل",
+          "q": "أول تجربة درامية لإبنة رانيا يوسف الجميلة.. وهذه التفاصيل",
           "image": null
         },
         {
@@ -43,152 +43,52 @@
           "image": null
         }
       ],
-      "meta": "📌 hull vs spurs 🔥 تريند مصر\n\n#hull #spurs #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [],
-      "credits": []
-    },
-    {
-      "id": 1,
-      "title": "يوفنتوس ضد مونزا",
-      "traffic": "200+",
-      "headlines": [
-        "يوفنتوس يستضيف مونزا لمواصلة صحوته المحلية فى الدوري الإيطالي",
-        "يلدز يعود لقائمة يوفنتوس بعد غياب 4 أشهر",
-        "ما القنوات الناقلة لمباراة يوفنتوس ومونزا في الدوري الإيطالي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟"
-      ],
-      "script": "يوفنتوس ضد مونزا.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، يوفنتوس يستضيف مونزا لمواصلة صحوته المحلية فى الدوري الإيطالي واللي بعده، يلدز يعود لقائمة يوفنتوس بعد غياب 4 أشهر وآخر حاجة، ما القنوات الناقلة لمباراة يوفنتوس ومونزا في الدوري الإيطالي 2026-2027؟ وكيف تشاهدها عب... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "يوفنتوس ضد مونزا.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "يوفنتوس ضد مونزا",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، يوفنتوس يستضيف مونزا لمواصلة صحوته المحلية فى الدوري الإيطالي",
-          "q": "يوفنتوس يستضيف مونزا لمواصلة صحوته المحلية فى الدوري الإيطال",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، يلدز يعود لقائمة يوفنتوس بعد غياب 4 أشهر",
-          "q": "يلدز يعود لقائمة يوفنتوس بعد غياب 4 أشهر",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، ما القنوات الناقلة لمباراة يوفنتوس ومونزا في الدوري الإيطالي 2026-2027؟ وكيف تشاهدها عب...",
-          "q": "ما القنوات الناقلة لمباراة يوفنتوس ومونزا في الدوري الإيطالي",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 يوفنتوس ضد مونزا 🔥 تريند مصر\n\n#يوفنتوس #مونزا #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [],
-      "credits": []
-    },
-    {
-      "id": 2,
-      "title": "السويس",
-      "traffic": "200+",
-      "headlines": [
-        "زد يتعادل مع السويس بتروجت بهدف لمثله فى الشوط الأول",
-        "فيديوهات | أهداف فوز زد على السويس بتروجيت 5-2 (الدوري المصري)",
-        "زد يواجه منتخب السويس بتروجت لمواصلة الانتصارات في الدوري"
-      ],
-      "script": "السويس.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، زد يتعادل مع السويس بتروجت بهدف لمثله فى الشوط الأول واللي بعده، فيديوهات وآخر حاجة، زد يواجه منتخب السويس بتروجت لمواصلة الانتصارات في الدوري واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "السويس.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "السويس",
-          "image": "trends/trend-2-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، زد يتعادل مع السويس بتروجت بهدف لمثله فى الشوط الأول",
-          "q": "زد يتعادل مع السويس بتروجت بهدف لمثله فى الشوط الأول",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، فيديوهات",
-          "q": "فيديوهات",
-          "image": "trends/trend-2-seg2.jpg"
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، زد يواجه منتخب السويس بتروجت لمواصلة الانتصارات في الدوري",
-          "q": "زد يواجه منتخب السويس بتروجت لمواصلة الانتصارات في الدوري",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 السويس 🔥 تريند مصر\n\n#السويس #تريند #التالت #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-2.mp3",
+      "meta": "📌 مسلسل فوبيا 🔥 تريند مصر\n\n#مسلسل #فوبيا #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-0.mp3",
       "images": [
-        "trends/trend-2-seg0.jpg",
-        "trends/trend-2-seg2.jpg"
+        "trends/trend-0-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/3626/3406995992_711f55cdf4_b.jpg",
-          "license": "by",
-          "creator": "sinabeet"
-        },
-        {
-          "src": "https://live.staticflickr.com/3404/3303873136_c84e77dccf.jpg",
-          "license": "by-nc-sa",
-          "creator": "Mashahed's Photos"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Osama_Rezg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
         }
       ]
     },
     {
-      "id": 3,
-      "title": "الاهلي",
-      "traffic": "50000+",
+      "id": 1,
+      "title": "الجوهري",
+      "traffic": "200+",
       "headlines": [
-        "وهنا بث مباشر لمباراة الأهلي ضد بترول أسيوط في الدوري المصري",
-        "الدوري الممتاز| الأهلي يتقدم بهدف نظيف على بترول أسيوط في الشوط الأول",
-        "الحظ رفض معاندته.. أشرف بنشرقي يضع الأهلي في المقدمة أمام بترول أسيوط (فيديو)"
+        "نائب رئيس الوزراء: قطاع الطاقة ركيزة استراتيجية للتنمية وأحد أهم محددات تنافسية الاقتصاد",
+        "نائب رئيس الوزراء: توطين تكنولوجيا الطاقة المتجددة وتخزين الكهرباء أولوية لدعم الاستثمار",
+        "محمد أبو العينين يطرح خريطة لاستثمارات الطاقة في مصر.. 6 مليارات دولار لشركات البترول و4 آلاف ساعة سطوع شمسي سنويا"
       ],
-      "script": "الاهلي.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، وهنا بث مباشر لمباراة الأهلي ضد بترول أسيوط في الدوري المصري واللي بعده، الدوري الممتاز| الأهلي يتقدم بهدف نظيف على بترول أسيوط في الشوط الأول وآخر حاجة، الحظ رفض معاندته.. أشرف بنشرقي يضع الأهلي في المقدمة أمام بترول أسيوط (فيديو) واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "الجوهري.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، نائب رئيس الوزراء: قطاع الطاقة ركيزة استراتيجية للتنمية وأحد أهم محددات تنافسية الاقتصاد واللي بعده، نائب رئيس الوزراء: توطين تكنولوجيا الطاقة المتجددة وتخزين الكهرباء أولوية لدعم الاستثمار وآخر حاجة، محمد أبو العينين يطرح خريطة لاستثمارات الطاقة في مصر.. 6 مليارات دولار لشركات البترول و... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "الاهلي.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "الاهلي",
-          "image": "trends/trend-3-seg0.jpg"
+          "text": "الجوهري.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "الجوهري",
+          "image": "trends/trend-1-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، وهنا بث مباشر لمباراة الأهلي ضد بترول أسيوط في الدوري المصري",
-          "q": "وهنا بث مباشر لمباراة الأهلي ضد بترول أسيوط في الدوري المصري",
+          "text": "بص يا صاحبي، نائب رئيس الوزراء: قطاع الطاقة ركيزة استراتيجية للتنمية وأحد أهم محددات تنافسية الاقتصاد",
+          "q": "نائب رئيس الوزراء: قطاع الطاقة ركيزة استراتيجية للتنمية وأحد",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، الدوري الممتاز| الأهلي يتقدم بهدف نظيف على بترول أسيوط في الشوط الأول",
-          "q": "الدوري الممتاز| الأهلي يتقدم بهدف نظيف على بترول أسيوط في ال",
+          "text": "واللي بعده، نائب رئيس الوزراء: توطين تكنولوجيا الطاقة المتجددة وتخزين الكهرباء أولوية لدعم الاستثمار",
+          "q": "نائب رئيس الوزراء: توطين تكنولوجيا الطاقة المتجددة وتخزين ال",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، الحظ رفض معاندته.. أشرف بنشرقي يضع الأهلي في المقدمة أمام بترول أسيوط (فيديو)",
-          "q": "الحظ رفض معاندته.. أشرف بنشرقي يضع الأهلي في المقدمة أمام بت",
+          "text": "وآخر حاجة، محمد أبو العينين يطرح خريطة لاستثمارات الطاقة في مصر.. 6 مليارات دولار لشركات البترول و...",
+          "q": "محمد أبو العينين يطرح خريطة لاستثمارات الطاقة في مصر.. 6 ملي",
           "image": null
         },
         {
@@ -198,52 +98,154 @@
           "image": null
         }
       ],
-      "meta": "📌 الاهلي 🔥 تريند مصر\n\n#الاهلي #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 الجوهري 🔥 تريند مصر\n\n#الجوهري #تريند #التاني #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-1.mp3",
+      "images": [
+        "trends/trend-1-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/2452/3612468194_20dd78c587_b.jpg",
+          "license": "by-sa",
+          "creator": "Hossam el-Hamalawy حسام الحملاوي"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "pyramids fc vs national bank of egypt sc standings",
+      "traffic": "1000+",
+      "headlines": [
+        "Pyramids FC vs National Bank: Preview and Betting Tips",
+        "Egyptian Premier League: Pyramids make it 11 wins from 11",
+        "Egypt – Pyramids maintain their perfect record with eleven wins in eleven matches"
+      ],
+      "script": "pyramids fc vs national bank of egypt sc standings.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Pyramids FC vs National Bank: Preview and Betting Tips واللي بعده، Egyptian Premier League: Pyramids make it 11 wins from 11 وآخر حاجة، Egypt – Pyramids maintain their perfect record with eleven wins in eleven matches واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "pyramids fc vs national bank of egypt sc standings.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "pyramids fc vs national bank of egypt sc standings",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Pyramids FC vs National Bank: Preview and Betting Tips",
+          "q": "Pyramids FC vs National Bank: Preview and Betting Tips",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، Egyptian Premier League: Pyramids make it 11 wins from 11",
+          "q": "Egyptian Premier League: Pyramids make it 11 wins from 11",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Egypt – Pyramids maintain their perfect record with eleven wins in eleven matches",
+          "q": "Egypt – Pyramids maintain their perfect record with eleven w",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 pyramids fc vs national bank of egypt sc standings 🔥 تريند مصر\n\n#pyramids #national #bank #egypt #standings #تريند #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-2.mp3",
+      "images": [],
+      "credits": []
+    },
+    {
+      "id": 3,
+      "title": "بنفيكا",
+      "traffic": "200+",
+      "headlines": [
+        "توقعات مباراة بنفيكا ضد سبورتينغ براغا: مواجهة بين فريقين يتمتعان بمستوى جيد.",
+        "رياضي / بنفيكا يفوز على سبورتنج براجا في الدوري البرتغالي",
+        "سيناريو مجنون في آخر ثوان، بنفيكا يخطف فوزا مثيرا من سبورتنج 3-2 في الدوري البرتغالي"
+      ],
+      "script": "بنفيكا.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، توقعات مباراة بنفيكا ضد سبورتينغ براغا: مواجهة بين فريقين يتمتعان بمستوى جيد. واللي بعده، رياضي / بنفيكا يفوز على سبورتنج براجا في الدوري البرتغالي وآخر حاجة، سيناريو مجنون في آخر ثوان، بنفيكا يخطف فوزا مثيرا من سبورتنج 3-2 في الدوري البرتغالي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "بنفيكا.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "بنفيكا",
+          "image": "trends/trend-3-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، توقعات مباراة بنفيكا ضد سبورتينغ براغا: مواجهة بين فريقين يتمتعان بمستوى جيد.",
+          "q": "توقعات مباراة بنفيكا ضد سبورتينغ براغا: مواجهة بين فريقين يت",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، رياضي / بنفيكا يفوز على سبورتنج براجا في الدوري البرتغالي",
+          "q": "رياضي / بنفيكا يفوز على سبورتنج براجا في الدوري البرتغالي",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، سيناريو مجنون في آخر ثوان، بنفيكا يخطف فوزا مثيرا من سبورتنج 3-2 في الدوري البرتغالي",
+          "q": "سيناريو مجنون في آخر ثوان، بنفيكا يخطف فوزا مثيرا من سبورتنج",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 بنفيكا 🔥 تريند مصر\n\n#بنفيكا #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-3.mp3",
       "images": [
         "trends/trend-3-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/6085/6132464701_4cd3dd640c_b.jpg",
-          "license": "by-nc-sa",
-          "creator": "أحمد عبد الفتاح Ahmed Abd El-fatah"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/The_Da_Luz_Stadium_before_a_game_between_SL_Benfica_and_FC_Porto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
         }
       ]
     },
     {
       "id": 4,
-      "title": "ahly",
-      "traffic": "500+",
+      "title": "بنفيكا ضد براغا",
+      "traffic": "200+",
       "headlines": [
-        "Egyptian Premier League results & fixtures (Matchday 11) - Egyptian Football - Sports",
-        "In the Nile League tonight: Al Ahly, Zamalek, and Pyramids chase victories",
-        "Egyptian Premier League fixtures (Matchday 11) - Egyptian Football - Sports"
+        "مباراة بنفيكا ضد إس سي براغا مباشرة: التشكيلات الأساسية",
+        "توقعات مباراة بنفيكا ضد سبورتينغ براغا: مواجهة بين فريقين يتمتعان بمستوى جيد.",
+        "رياضي / بنفيكا يفوز على سبورتنج براجا في الدوري البرتغالي"
       ],
-      "script": "ahly.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Egyptian Premier League results & fixtures (Matchday 11) واللي بعده، In the Nile League tonight: Al Ahly, Zamalek, and Pyramids chase victories وآخر حاجة، Egyptian Premier League fixtures (Matchday 11) واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "بنفيكا ضد براغا.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، مباراة بنفيكا ضد إس سي براغا مباشرة: التشكيلات الأساسية واللي بعده، توقعات مباراة بنفيكا ضد سبورتينغ براغا: مواجهة بين فريقين يتمتعان بمستوى جيد. وآخر حاجة، رياضي / بنفيكا يفوز على سبورتنج براجا في الدوري البرتغالي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "ahly.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "ahly",
-          "image": "trends/trend-4-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Egyptian Premier League results & fixtures (Matchday 11)",
-          "q": "Egyptian Premier League results & fixtures (Matchday 11)",
+          "text": "بنفيكا ضد براغا.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "بنفيكا ضد براغا",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، In the Nile League tonight: Al Ahly, Zamalek, and Pyramids chase victories",
-          "q": "In the Nile League tonight: Al Ahly, Zamalek, and Pyramids c",
+          "text": "بص يا صاحبي، مباراة بنفيكا ضد إس سي براغا مباشرة: التشكيلات الأساسية",
+          "q": "مباراة بنفيكا ضد إس سي براغا مباشرة: التشكيلات الأساسية",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Egyptian Premier League fixtures (Matchday 11)",
-          "q": "Egyptian Premier League fixtures (Matchday 11)",
+          "text": "واللي بعده، توقعات مباراة بنفيكا ضد سبورتينغ براغا: مواجهة بين فريقين يتمتعان بمستوى جيد.",
+          "q": "توقعات مباراة بنفيكا ضد سبورتينغ براغا: مواجهة بين فريقين يت",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، رياضي / بنفيكا يفوز على سبورتنج براجا في الدوري البرتغالي",
+          "q": "رياضي / بنفيكا يفوز على سبورتنج براجا في الدوري البرتغالي",
           "image": null
         },
         {
@@ -253,18 +255,10 @@
           "image": null
         }
       ],
-      "meta": "📌 ahly 🔥 تريند مصر\n\n#ahly #تريند #الخامس #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [
-        "trends/trend-4-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Al_Ahly_Stadium.jpg",
-          "license": "by-sa",
-          "creator": "Crosskimo"
-        }
-      ]
+      "meta": "📌 بنفيكا ضد براغا 🔥 تريند مصر\n\n#بنفيكا #براغا #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-4.mp3",
+      "images": [],
+      "credits": []
     }
   ]
 }
