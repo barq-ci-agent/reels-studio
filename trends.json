@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-16T18:42:30.926155+00:00",
+  "generated_at": "2026-12-17T00:55:07.684798+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "al-fayha vs al-nassr standings",
-      "traffic": "2000+",
+      "title": "هل غدا إجازة رسمية في المدارس بسبب الأمطار؟",
+      "traffic": "20000+",
       "headlines": [
-        "Ronaldo edges closer to 1k; Bernardo, Vitinha on-target: Portuguese Abroad goals round-up",
-        "Licensable picture: Al-Nassr v Al-Shabab - Saudi Pro League",
-        "Video: Cristiano Ronaldo scores career goal No. 991 for Al Nassr vs Al Feiha"
+        "وزارة التعليم تحسم الجدل حول تعطيل الدراسة فى المحافظات بسبب الأمطار والطقس",
+        "بسبب تقلبات الطقس.. أولياء الأمور يطالبون بإعلان موقف الدراسة غدًا الأربعاء",
+        "هل تعطّلت الدراسة غدا في الإسكندرية؟"
       ],
-      "script": "al-fayha vs al-nassr standings.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Ronaldo edges closer to 1k; Bernardo, Vitinha on-target: Portuguese Abroad goals round-up واللي بعده، Licensable picture: Al-Nassr v Al-Shabab وآخر حاجة، Video: Cristiano Ronaldo scores career goal No. 991 for Al Nassr vs Al Feiha واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "هل غدا إجازة رسمية في المدارس بسبب الأمطار؟.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، وزارة التعليم تحسم الجدل حول تعطيل الدراسة فى المحافظات بسبب الأمطار والطقس واللي بعده، بسبب تقلبات الطقس.. أولياء الأمور يطالبون بإعلان موقف الدراسة غدًا الأربعاء وآخر حاجة، هل تعطّلت الدراسة غدا في الإسكندرية؟ واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "al-fayha vs al-nassr standings.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "al-fayha vs al-nassr standings",
+          "text": "هل غدا إجازة رسمية في المدارس بسبب الأمطار؟.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "هل غدا إجازة رسمية في المدارس بسبب الأمطار؟",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Ronaldo edges closer to 1k; Bernardo, Vitinha on-target: Portuguese Abroad goals round-up",
-          "q": "Ronaldo edges closer to 1k; Bernardo, Vitinha on-target: Por",
+          "text": "بص يا صاحبي، وزارة التعليم تحسم الجدل حول تعطيل الدراسة فى المحافظات بسبب الأمطار والطقس",
+          "q": "وزارة التعليم تحسم الجدل حول تعطيل الدراسة فى المحافظات بسبب",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Licensable picture: Al-Nassr v Al-Shabab",
-          "q": "Licensable picture: Al-Nassr v Al-Shabab",
+          "text": "واللي بعده، بسبب تقلبات الطقس.. أولياء الأمور يطالبون بإعلان موقف الدراسة غدًا الأربعاء",
+          "q": "بسبب تقلبات الطقس.. أولياء الأمور يطالبون بإعلان موقف الدراس",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Video: Cristiano Ronaldo scores career goal No. 991 for Al Nassr vs Al Feiha",
-          "q": "Video: Cristiano Ronaldo scores career goal No. 991 for Al N",
+          "text": "وآخر حاجة، هل تعطّلت الدراسة غدا في الإسكندرية؟",
+          "q": "هل تعطّلت الدراسة غدا في الإسكندرية؟",
           "image": null
         },
         {
@@ -43,44 +43,44 @@
           "image": null
         }
       ],
-      "meta": "📌 al-fayha vs al-nassr standings 🔥 تريند مصر\n\n#alfayha #alnassr #standings #تريند #الأول #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 هل غدا إجازة رسمية في المدارس بسبب الأمطار؟ 🔥 تريند مصر\n\n#إجازة #رسمية #المدارس #بسبب #الأمطار #تريند #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
       "images": [],
       "credits": []
     },
     {
       "id": 1,
-      "title": "الشرقية إنبي ضد طلائع الجيش",
-      "traffic": "1000+",
+      "title": "google photo",
+      "traffic": "200+",
       "headlines": [
-        "تشكيل الشرقية إنبي وطلائع الجيش في مواجهة الجولة الـ11 بالدورى",
-        "حامد عبد الله يقود تشكيل الشرقية إنبي أمام طلائع الجيش في الدوري",
-        "إنبي ضد طلائع الجيش: تحليل وتقديم المباراة والمواجهات المباشرة والإحصائيات"
+        "I moved my photo library from Google Photos to Ente; here's what improved",
+        "Google Readies 24-Hour Warning For Pixel 11 Photos",
+        "Google prepares 24-hour warning for users of a Pixel 11 photo feature"
       ],
-      "script": "الشرقية إنبي ضد طلائع الجيش.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، تشكيل الشرقية إنبي وطلائع الجيش في مواجهة الجولة الـ11 بالدورى واللي بعده، حامد عبد الله يقود تشكيل الشرقية إنبي أمام طلائع الجيش في الدوري وآخر حاجة، إنبي ضد طلائع الجيش: تحليل وتقديم المباراة والمواجهات المباشرة والإحصائيات واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "google photo.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، I moved my photo library from Google Photos to Ente; here's what improved واللي بعده، Google Readies 24-Hour Warning For Pixel 11 Photos وآخر حاجة، Google prepares 24-hour warning for users of a Pixel 11 photo feature واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "الشرقية إنبي ضد طلائع الجيش.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "الشرقية إنبي ضد طلائع الجيش",
+          "text": "google photo.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "google photo",
+          "image": "trends/trend-1-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، I moved my photo library from Google Photos to Ente; here's what improved",
+          "q": "I moved my photo library from Google Photos to Ente; here's ",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، تشكيل الشرقية إنبي وطلائع الجيش في مواجهة الجولة الـ11 بالدورى",
-          "q": "تشكيل الشرقية إنبي وطلائع الجيش في مواجهة الجولة الـ11 بالدو",
+          "text": "واللي بعده، Google Readies 24-Hour Warning For Pixel 11 Photos",
+          "q": "Google Readies 24-Hour Warning For Pixel 11 Photos",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، حامد عبد الله يقود تشكيل الشرقية إنبي أمام طلائع الجيش في الدوري",
-          "q": "حامد عبد الله يقود تشكيل الشرقية إنبي أمام طلائع الجيش في ال",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، إنبي ضد طلائع الجيش: تحليل وتقديم المباراة والمواجهات المباشرة والإحصائيات",
-          "q": "إنبي ضد طلائع الجيش: تحليل وتقديم المباراة والمواجهات المباش",
+          "text": "وآخر حاجة، Google prepares 24-hour warning for users of a Pixel 11 photo feature",
+          "q": "Google prepares 24-hour warning for users of a Pixel 11 phot",
           "image": null
         },
         {
@@ -90,44 +90,52 @@
           "image": null
         }
       ],
-      "meta": "📌 الشرقية إنبي ضد طلائع الجيش 🔥 تريند مصر\n\n#الشرقية #إنبي #طلائع #الجيش #تريند #التاني #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [],
-      "credits": []
+      "meta": "📌 google photo 🔥 تريند مصر\n\n#google #photo #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-1.mp3",
+      "images": [
+        "trends/trend-1-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/2834/11477668905_50fc14909e_b.jpg",
+          "license": "by-nc-nd",
+          "creator": "adewale_oshineye"
+        }
+      ]
     },
     {
       "id": 2,
-      "title": "reus fcr ضد ريال سوسيداد",
-      "traffic": "500+",
+      "title": "سينما",
+      "traffic": "100+",
       "headlines": [
-        "🚨 Reus v Real Sociedad: the line-ups for the Copa del Rey last 32",
-        "Real Sociedad's opponents combine football with their day jobs",
-        "Reus FC Reddis Real Sociedad 16 December 2026 Live Score and Match Summary"
+        "الأوسكار 2027 يعلن القوائم القصيرة للترشيحات في 12 فئة",
+        "«الأوديسة» في الصدارة و«مايكل» ينافس على جائزتين.. أبرز مفاجآت القوائم القصيرة للأوسكار 2027",
+        "أوسكار 2027: نولان يتصدّر المنافسة وفيلم هند رجب يتأهل إلى القائمة القصيرة"
       ],
-      "script": "reus fcr ضد ريال سوسيداد.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، 🚨 Reus v Real Sociedad: the line-ups for the Copa del Rey last 32 واللي بعده، Real Sociedad's opponents combine football with their day jobs وآخر حاجة، Reus FC Reddis Real Sociedad 16 December 2026 Live Score and Match Summary واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "سينما.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، الأوسكار 2027 يعلن القوائم القصيرة للترشيحات في 12 فئة واللي بعده، «الأوديسة» في الصدارة و«مايكل» ينافس على جائزتين.. أبرز مفاجآت القوائم القصيرة للأوسكار... وآخر حاجة، أوسكار 2027: نولان يتصدّر المنافسة وفيلم هند رجب يتأهل إلى القائمة القصيرة واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "reus fcr ضد ريال سوسيداد.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "reus fcr ضد ريال سوسيداد",
+          "text": "سينما.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "سينما",
+          "image": "trends/trend-2-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، الأوسكار 2027 يعلن القوائم القصيرة للترشيحات في 12 فئة",
+          "q": "الأوسكار 2027 يعلن القوائم القصيرة للترشيحات في 12 فئة",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، 🚨 Reus v Real Sociedad: the line-ups for the Copa del Rey last 32",
-          "q": "🚨 Reus v Real Sociedad: the line-ups for the Copa del Rey la",
+          "text": "واللي بعده، «الأوديسة» في الصدارة و«مايكل» ينافس على جائزتين.. أبرز مفاجآت القوائم القصيرة للأوسكار...",
+          "q": "«الأوديسة» في الصدارة و«مايكل» ينافس على جائزتين.. أبرز مفاج",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Real Sociedad's opponents combine football with their day jobs",
-          "q": "Real Sociedad's opponents combine football with their day jo",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Reus FC Reddis Real Sociedad 16 December 2026 Live Score and Match Summary",
-          "q": "Reus FC Reddis Real Sociedad 16 December 2026 Live Score and",
+          "text": "وآخر حاجة، أوسكار 2027: نولان يتصدّر المنافسة وفيلم هند رجب يتأهل إلى القائمة القصيرة",
+          "q": "أوسكار 2027: نولان يتصدّر المنافسة وفيلم هند رجب يتأهل إلى ا",
           "image": null
         },
         {
@@ -137,44 +145,52 @@
           "image": null
         }
       ],
-      "meta": "📌 reus fcr ضد ريال سوسيداد 🔥 تريند مصر\n\n#reus #ريال #سوسيداد #تريند #التالت #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 سينما 🔥 تريند مصر\n\n#سينما #تريند #التالت #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-2.mp3",
-      "images": [],
-      "credits": []
+      "images": [
+        "trends/trend-2-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/5119/5908333177_ffc022153e.jpg",
+          "license": "by",
+          "creator": "Magharebia"
+        }
+      ]
     },
     {
       "id": 3,
-      "title": "المصري ضد غزل المحلة",
-      "traffic": "5000+",
+      "title": "سبورتينغ ضد أتليتيكو كلوب دي برتغال",
+      "traffic": "200+",
       "headlines": [
-        "المصري يواجه غزل المحلة في ختام مباريات الجولة 11 بالدوري.. الليلة",
-        "المصري يواجه غزل المحلة في الدوري.. التشكيلات",
-        "تشكيل المصري - خالد صبحي بدلا من العش.. ودغموم وزياني يقودان الهجوم أمام المحلة"
+        "Licensable picture: Soccer 2026: Portuguese Cup: Sporting CP 7:1 Atletico CP",
+        "Sporting Lisbon vs Atlético CP | Highlights | Taça de Portugal",
+        "Live: Sporting Lisbon vs Atlético CP | Taça de Portugal"
       ],
-      "script": "المصري ضد غزل المحلة.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، المصري يواجه غزل المحلة في ختام مباريات الجولة 11 بالدوري.. الليلة واللي بعده، المصري يواجه غزل المحلة في الدوري.. التشكيلات وآخر حاجة، تشكيل المصري واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "سبورتينغ ضد أتليتيكو كلوب دي برتغال.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Licensable picture: Soccer 2026: Portuguese Cup: Sporting CP 7:1 Atletico CP واللي بعده، Sporting Lisbon vs Atlético CP وآخر حاجة، Live: Sporting Lisbon vs Atlético CP واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "المصري ضد غزل المحلة.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "المصري ضد غزل المحلة",
+          "text": "سبورتينغ ضد أتليتيكو كلوب دي برتغال.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "سبورتينغ ضد أتليتيكو كلوب دي برتغال",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، المصري يواجه غزل المحلة في ختام مباريات الجولة 11 بالدوري.. الليلة",
-          "q": "المصري يواجه غزل المحلة في ختام مباريات الجولة 11 بالدوري.. ",
+          "text": "بص يا صاحبي، Licensable picture: Soccer 2026: Portuguese Cup: Sporting CP 7:1 Atletico CP",
+          "q": "Licensable picture: Soccer 2026: Portuguese Cup: Sporting CP",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، المصري يواجه غزل المحلة في الدوري.. التشكيلات",
-          "q": "المصري يواجه غزل المحلة في الدوري.. التشكيلات",
+          "text": "واللي بعده، Sporting Lisbon vs Atlético CP",
+          "q": "Sporting Lisbon vs Atlético CP",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، تشكيل المصري",
-          "q": "تشكيل المصري",
+          "text": "وآخر حاجة، Live: Sporting Lisbon vs Atlético CP",
+          "q": "Live: Sporting Lisbon vs Atlético CP",
           "image": null
         },
         {
@@ -184,44 +200,44 @@
           "image": null
         }
       ],
-      "meta": "📌 المصري ضد غزل المحلة 🔥 تريند مصر\n\n#المصري #المحلة #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 سبورتينغ ضد أتليتيكو كلوب دي برتغال 🔥 تريند مصر\n\n#سبورتينغ #أتليتيكو #كلوب #برتغال #تريند #الرابع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-3.mp3",
       "images": [],
       "credits": []
     },
     {
       "id": 4,
-      "title": "تعطيل الدراسة غدًا",
-      "traffic": "200+",
+      "title": "ترتيبات نادى انبى – طلائع الجيش",
+      "traffic": "2000+",
       "headlines": [
-        "انطلاق اختبار «TOFAS» لطلاب الصف الأول الثانوى بمعاهد الإسماعيلية الأزهرية غدا",
-        "تأجيل امتحان البرمجة غداً في 9 محافظات بينها القاهرة.. هل تُعلق الدراسة؟",
-        "التعليم: تأجيل عقد اختبار مادة البرمجة لطلاب الصف الأول الثانوي المقرر غدا"
+        "محمد النحاس رجل مباراة الشرقية إنبي وطلائع الجيش في الدوري",
+        "تعادل سلبي بين الشرقية إنبي وطلائع الجيش في الشوط الأول",
+        "إنبي وطلائع الجيش يبحثان عن تصحيح المسار في الدوري الممتاز"
       ],
-      "script": "تعطيل الدراسة غدًا.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، انطلاق اختبار «TOFAS» لطلاب الصف الأول الثانوى بمعاهد الإسماعيلية الأزهرية غدا واللي بعده، تأجيل امتحان البرمجة غداً في 9 محافظات بينها القاهرة.. هل تُعلق الدراسة؟ وآخر حاجة، التعليم: تأجيل عقد اختبار مادة البرمجة لطلاب الصف الأول الثانوي المقرر غدا واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "ترتيبات نادى انبى – طلائع الجيش.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، محمد النحاس رجل مباراة الشرقية إنبي وطلائع الجيش في الدوري واللي بعده، تعادل سلبي بين الشرقية إنبي وطلائع الجيش في الشوط الأول وآخر حاجة، إنبي وطلائع الجيش يبحثان عن تصحيح المسار في الدوري الممتاز واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "تعطيل الدراسة غدًا.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "تعطيل الدراسة غدًا",
+          "text": "ترتيبات نادى انبى – طلائع الجيش.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "ترتيبات نادى انبى – طلائع الجيش",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، انطلاق اختبار «TOFAS» لطلاب الصف الأول الثانوى بمعاهد الإسماعيلية الأزهرية غدا",
-          "q": "انطلاق اختبار «TOFAS» لطلاب الصف الأول الثانوى بمعاهد الإسما",
+          "text": "بص يا صاحبي، محمد النحاس رجل مباراة الشرقية إنبي وطلائع الجيش في الدوري",
+          "q": "محمد النحاس رجل مباراة الشرقية إنبي وطلائع الجيش في الدوري",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، تأجيل امتحان البرمجة غداً في 9 محافظات بينها القاهرة.. هل تُعلق الدراسة؟",
-          "q": "تأجيل امتحان البرمجة غداً في 9 محافظات بينها القاهرة.. هل تُ",
+          "text": "واللي بعده، تعادل سلبي بين الشرقية إنبي وطلائع الجيش في الشوط الأول",
+          "q": "تعادل سلبي بين الشرقية إنبي وطلائع الجيش في الشوط الأول",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، التعليم: تأجيل عقد اختبار مادة البرمجة لطلاب الصف الأول الثانوي المقرر غدا",
-          "q": "التعليم: تأجيل عقد اختبار مادة البرمجة لطلاب الصف الأول الثا",
+          "text": "وآخر حاجة، إنبي وطلائع الجيش يبحثان عن تصحيح المسار في الدوري الممتاز",
+          "q": "إنبي وطلائع الجيش يبحثان عن تصحيح المسار في الدوري الممتاز",
           "image": null
         },
         {
@@ -231,8 +247,8 @@
           "image": null
         }
       ],
-      "meta": "📌 تعطيل الدراسة غدًا 🔥 تريند مصر\n\n#تعطيل #الدراسة #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-4.mp3",
+      "meta": "📌 ترتيبات نادى انبى – طلائع الجيش 🔥 تريند مصر\n\n#ترتيبات #نادى #انبى #طلائع #الجيش #تريند #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
       "images": [],
       "credits": []
     }
