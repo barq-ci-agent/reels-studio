@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-19T12:42:23.726762+00:00",
+  "generated_at": "2026-12-19T18:36:15.406469+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "برمنغهام سيتي ضد وست هام",
-      "traffic": "200+",
+      "title": "liverpool",
+      "traffic": "1000+",
       "headlines": [
-        "Crystal Palace 1-0 Sunderland: Hosts into first EFL Cup semi-final since 2012",
-        "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals",
-        "Crystal Palace will have a fixture pile-up, but you can’t sniff at a winning feeling - The Athletic"
+        "Liverpool v Tottenham LIVE: Match stats, score updates & live text commentary from the Premier League",
+        "Pre-Leeds Press Conference",
+        "Premier League: Is pressure starting to grow on Fulham boss Alvaro Arbeloa"
       ],
-      "script": "برمنغهام سيتي ضد وست هام.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Crystal Palace 1-0 Sunderland: Hosts into first EFL Cup semi-final since 2012 واللي بعده، Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals وآخر حاجة، Crystal Palace will have a fixture pile-up, but you can’t sniff at a winning feeling واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "liverpool.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Liverpool v Tottenham LIVE: Match stats, score updates & live text commentary from the ... واللي بعده، Pre-Leeds Press Conference وآخر حاجة، Premier League: Is pressure starting to grow on Fulham boss Alvaro Arbeloa واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "برمنغهام سيتي ضد وست هام.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "برمنغهام سيتي ضد وست هام",
+          "text": "liverpool.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "liverpool",
+          "image": "trends/trend-0-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Liverpool v Tottenham LIVE: Match stats, score updates & live text commentary from the ...",
+          "q": "Liverpool v Tottenham LIVE: Match stats, score updates & liv",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Crystal Palace 1-0 Sunderland: Hosts into first EFL Cup semi-final since 2012",
-          "q": "Crystal Palace 1-0 Sunderland: Hosts into first EFL Cup semi",
+          "text": "واللي بعده، Pre-Leeds Press Conference",
+          "q": "Pre-Leeds Press Conference",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals",
-          "q": "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-f",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Crystal Palace will have a fixture pile-up, but you can’t sniff at a winning feeling",
-          "q": "Crystal Palace will have a fixture pile-up, but you can’t sn",
+          "text": "وآخر حاجة، Premier League: Is pressure starting to grow on Fulham boss Alvaro Arbeloa",
+          "q": "Premier League: Is pressure starting to grow on Fulham boss ",
           "image": null
         },
         {
@@ -43,99 +43,99 @@
           "image": null
         }
       ],
-      "meta": "📌 برمنغهام سيتي ضد وست هام 🔥 تريند مصر\n\n#برمنغهام #سيتي #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 liverpool 🔥 تريند مصر\n\n#liverpool #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-0.mp3",
+      "images": [
+        "trends/trend-0-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/4290/34818905253_29b1b3f8e4_b.jpg",
+          "license": "by-nc-nd",
+          "creator": "barnyz"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "afc bournemouth vs coventry city fc standings",
+      "traffic": "1000+",
+      "headlines": [
+        "Bournemouth 1-1 Coventry City: Sakamoto's late equaliser earns draw for Sky Blues",
+        "Marco Rose provides injury update and Coventry preview",
+        "Antonio Silva puts Bournemouth ahead of Coventry City"
+      ],
+      "script": "afc bournemouth vs coventry city fc standings.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Bournemouth 1-1 Coventry City: Sakamoto's late equaliser earns draw for Sky Blues واللي بعده، Marco Rose provides injury update and Coventry preview وآخر حاجة، Antonio Silva puts Bournemouth ahead of Coventry City واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "afc bournemouth vs coventry city fc standings.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "afc bournemouth vs coventry city fc standings",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Bournemouth 1-1 Coventry City: Sakamoto's late equaliser earns draw for Sky Blues",
+          "q": "Bournemouth 1-1 Coventry City: Sakamoto's late equaliser ear",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، Marco Rose provides injury update and Coventry preview",
+          "q": "Marco Rose provides injury update and Coventry preview",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Antonio Silva puts Bournemouth ahead of Coventry City",
+          "q": "Antonio Silva puts Bournemouth ahead of Coventry City",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 afc bournemouth vs coventry city fc standings 🔥 تريند مصر\n\n#bournemouth #coventry #city #standings #تريند #التاني #ترند #ريلز #اكسبلور #مصر",
       "voiceover": null,
       "images": [],
       "credits": []
     },
     {
-      "id": 1,
-      "title": "غوغل",
-      "traffic": "100+",
-      "headlines": [
-        "مهندس في \"غوغل\" يستقيل موجهاً تحذيراً.. ومنشوره يحقق ملايين المشاهدات",
-        "مهندس آخر في \"غوغل\" يستقيل: لا أفهم نماذج الذكاء الاصطناعي",
-        "مسؤول هندسى فى مايكروسوفت يعلن رحيله ويحذر من فوضى استخدام الذكاء الاصطناعي"
-      ],
-      "script": "غوغل.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، مهندس في \"غوغل\" يستقيل موجهاً تحذيراً.. ومنشوره يحقق ملايين المشاهدات واللي بعده، مهندس آخر في \"غوغل\" يستقيل: لا أفهم نماذج الذكاء الاصطناعي وآخر حاجة، مسؤول هندسى فى مايكروسوفت يعلن رحيله ويحذر من فوضى استخدام الذكاء الاصطناعي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "غوغل.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "غوغل",
-          "image": "trends/trend-1-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، مهندس في \"غوغل\" يستقيل موجهاً تحذيراً.. ومنشوره يحقق ملايين المشاهدات",
-          "q": "مهندس في \"غوغل\" يستقيل موجهاً تحذيراً.. ومنشوره يحقق ملايين ",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، مهندس آخر في \"غوغل\" يستقيل: لا أفهم نماذج الذكاء الاصطناعي",
-          "q": "مهندس آخر في \"غوغل\" يستقيل: لا أفهم نماذج الذكاء الاصطناعي",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، مسؤول هندسى فى مايكروسوفت يعلن رحيله ويحذر من فوضى استخدام الذكاء الاصطناعي",
-          "q": "مسؤول هندسى فى مايكروسوفت يعلن رحيله ويحذر من فوضى استخدام ا",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 غوغل 🔥 تريند مصر\n\n#غوغل #تريند #التاني #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [
-        "trends/trend-1-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://live.staticflickr.com/2873/9384896314_2e56585543.jpg",
-          "license": "by-nc-nd",
-          "creator": "uaeyah"
-        }
-      ]
-    },
-    {
       "id": 2,
-      "title": "البنك المركزي المصري",
-      "traffic": "100+",
+      "title": "osasuna vs villarreal",
+      "traffic": "200+",
       "headlines": [
-        "البنك المركزي يطرح أذون خزانة بقيمة 150 مليار جنيه غدًا",
-        "البنك المركزي يطرح سندات خزانة بـ20 مليار جنيه الاثنين",
-        "«المركزي» يقبل 50.6 مليار جنيه في عطاء أذون الخزانة اليوم بمتوسط عائد يصل إلى 26.5% | أموال الغد"
+        "Preview: Osasuna vs Villarreal - prediction, team news, lineups",
+        "Osasuna-Villarreal, Saturday: Villarreal arrive with four absences",
+        "Osasuna Hosts Villarreal After Copa del Rey Exits in Spain"
       ],
-      "script": "البنك المركزي المصري.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، البنك المركزي يطرح أذون خزانة بقيمة 150 مليار جنيه غدًا واللي بعده، البنك المركزي يطرح سندات خزانة بـ20 مليار جنيه الاثنين وآخر حاجة، «المركزي» يقبل 50.6 مليار جنيه في عطاء أذون الخزانة اليوم بمتوسط عائد يصل إلى 26.5% واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "osasuna vs villarreal.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Preview: Osasuna vs Villarreal واللي بعده، Osasuna-Villarreal, Saturday: Villarreal arrive with four absences وآخر حاجة، Osasuna Hosts Villarreal After Copa del Rey Exits in Spain واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "البنك المركزي المصري.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "البنك المركزي المصري",
+          "text": "osasuna vs villarreal.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "osasuna vs villarreal",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، البنك المركزي يطرح أذون خزانة بقيمة 150 مليار جنيه غدًا",
-          "q": "البنك المركزي يطرح أذون خزانة بقيمة 150 مليار جنيه غدًا",
+          "text": "بص يا صاحبي، Preview: Osasuna vs Villarreal",
+          "q": "Preview: Osasuna vs Villarreal",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، البنك المركزي يطرح سندات خزانة بـ20 مليار جنيه الاثنين",
-          "q": "البنك المركزي يطرح سندات خزانة بـ20 مليار جنيه الاثنين",
+          "text": "واللي بعده، Osasuna-Villarreal, Saturday: Villarreal arrive with four absences",
+          "q": "Osasuna-Villarreal, Saturday: Villarreal arrive with four ab",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، «المركزي» يقبل 50.6 مليار جنيه في عطاء أذون الخزانة اليوم بمتوسط عائد يصل إلى 26.5%",
-          "q": "«المركزي» يقبل 50.6 مليار جنيه في عطاء أذون الخزانة اليوم بم",
+          "text": "وآخر حاجة، Osasuna Hosts Villarreal After Copa del Rey Exits in Spain",
+          "q": "Osasuna Hosts Villarreal After Copa del Rey Exits in Spain",
           "image": null
         },
         {
@@ -145,44 +145,44 @@
           "image": null
         }
       ],
-      "meta": "📌 البنك المركزي المصري 🔥 تريند مصر\n\n#البنك #المركزي #المصري #تريند #التالت #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 osasuna vs villarreal 🔥 تريند مصر\n\n#osasuna #villarreal #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-2.mp3",
       "images": [],
       "credits": []
     },
     {
       "id": 3,
-      "title": "برينتفورد ضد نيوكاسل يونايتد",
-      "traffic": "2000+",
+      "title": "rb leipzig vs dortmund",
+      "traffic": "200+",
       "headlines": [
-        "برينتفورد يستضيف نيوكاسل يونايتد بعد 5 مباريات بلا خسارة",
-        "موعد مباراة نيوكاسل وبرينتفورد في الدوري الإنجليزي والقنوات الناقلة",
-        "Brentford يستضيف Newcastle United في الدوري الإنجليزي الممتاز"
+        "Live im Ticker: RBL empfängt zum Jahresabschluss den BVB",
+        "1:0! BVB-Rot nach Tätlichkeit! RB Leipzig – Borussia Dortmund im LIVE-Ticker",
+        "Bundesliga live: Dortmund unter Druck, Leipzig mit der ersten Chance"
       ],
-      "script": "برينتفورد ضد نيوكاسل يونايتد.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، برينتفورد يستضيف نيوكاسل يونايتد بعد 5 مباريات بلا خسارة واللي بعده، موعد مباراة نيوكاسل وبرينتفورد في الدوري الإنجليزي والقنوات الناقلة وآخر حاجة، Brentford يستضيف Newcastle United في الدوري الإنجليزي الممتاز واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "rb leipzig vs dortmund.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Live im Ticker: RBL empfängt zum Jahresabschluss den BVB واللي بعده، 1:0! BVB-Rot nach Tätlichkeit! RB Leipzig – Borussia Dortmund im LIVE-Ticker وآخر حاجة، Bundesliga live: Dortmund unter Druck, Leipzig mit der ersten Chance واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "برينتفورد ضد نيوكاسل يونايتد.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "برينتفورد ضد نيوكاسل يونايتد",
+          "text": "rb leipzig vs dortmund.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "rb leipzig vs dortmund",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، برينتفورد يستضيف نيوكاسل يونايتد بعد 5 مباريات بلا خسارة",
-          "q": "برينتفورد يستضيف نيوكاسل يونايتد بعد 5 مباريات بلا خسارة",
+          "text": "بص يا صاحبي، Live im Ticker: RBL empfängt zum Jahresabschluss den BVB",
+          "q": "Live im Ticker: RBL empfängt zum Jahresabschluss den BVB",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، موعد مباراة نيوكاسل وبرينتفورد في الدوري الإنجليزي والقنوات الناقلة",
-          "q": "موعد مباراة نيوكاسل وبرينتفورد في الدوري الإنجليزي والقنوات ",
+          "text": "واللي بعده، 1:0! BVB-Rot nach Tätlichkeit! RB Leipzig – Borussia Dortmund im LIVE-Ticker",
+          "q": "1:0! BVB-Rot nach Tätlichkeit! RB Leipzig – Borussia Dortmun",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Brentford يستضيف Newcastle United في الدوري الإنجليزي الممتاز",
-          "q": "Brentford يستضيف Newcastle United في الدوري الإنجليزي الممتا",
+          "text": "وآخر حاجة، Bundesliga live: Dortmund unter Druck, Leipzig mit der ersten Chance",
+          "q": "Bundesliga live: Dortmund unter Druck, Leipzig mit der erste",
           "image": null
         },
         {
@@ -192,44 +192,44 @@
           "image": null
         }
       ],
-      "meta": "📌 برينتفورد ضد نيوكاسل يونايتد 🔥 تريند مصر\n\n#برينتفورد #نيوكاسل #يونايتد #تريند #الرابع #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 rb leipzig vs dortmund 🔥 تريند مصر\n\n#leipzig #dortmund #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-3.mp3",
       "images": [],
       "credits": []
     },
     {
       "id": 4,
-      "title": "brentford vs newcastle",
-      "traffic": "1000+",
+      "title": "اسعار الدواجن",
+      "traffic": "500+",
       "headlines": [
-        "Brentford v Newcastle team news: Schuster, Ajer, Yarmoliuk and Wilson latest",
-        "Latest. Matthias Jaissle's team news update: Elanga and Willock latest ahead of Brentford trip",
-        "Brentford vs Newcastle: Bet £10+ on football and get up to £30 in free bets | talkSPORT BET"
+        "أسعار الدواجن فى الأقصر اليوم السبت 19 ديسمبر 2026.. الفراخ البيضاء بـ 82",
+        "سعر كيلو الفراخ البيضاء الآن بعد الارتفاع الكبير.. أسعار الدواجن والبيض اليوم السبت 19-12-2026",
+        "أسعار الدواجن والكتاكيت والطيور في الأسواق اليوم السبت 19 ديسمبر 2026"
       ],
-      "script": "brentford vs newcastle.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Brentford v Newcastle team news: Schuster, Ajer, Yarmoliuk and Wilson latest واللي بعده، Latest. Matthias Jaissle's team news update: Elanga and Willock latest ahead of Brentfo... وآخر حاجة، Brentford vs Newcastle: Bet £10+ on football and get up to £30 in free bets واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "اسعار الدواجن.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، أسعار الدواجن فى الأقصر اليوم السبت 19 ديسمبر 2026.. الفراخ البيضاء بـ 82 واللي بعده، سعر كيلو الفراخ البيضاء الآن بعد الارتفاع الكبير.. أسعار الدواجن والبيض اليوم السبت 19-... وآخر حاجة، أسعار الدواجن والكتاكيت والطيور في الأسواق اليوم السبت 19 ديسمبر 2026 واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "brentford vs newcastle.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "brentford vs newcastle",
-          "image": "trends/trend-4-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Brentford v Newcastle team news: Schuster, Ajer, Yarmoliuk and Wilson latest",
-          "q": "Brentford v Newcastle team news: Schuster, Ajer, Yarmoliuk a",
+          "text": "اسعار الدواجن.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "اسعار الدواجن",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Latest. Matthias Jaissle's team news update: Elanga and Willock latest ahead of Brentfo...",
-          "q": "Latest. Matthias Jaissle's team news update: Elanga and Will",
+          "text": "بص يا صاحبي، أسعار الدواجن فى الأقصر اليوم السبت 19 ديسمبر 2026.. الفراخ البيضاء بـ 82",
+          "q": "أسعار الدواجن فى الأقصر اليوم السبت 19 ديسمبر 2026.. الفراخ ",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Brentford vs Newcastle: Bet £10+ on football and get up to £30 in free bets",
-          "q": "Brentford vs Newcastle: Bet £10+ on football and get up to £",
+          "text": "واللي بعده، سعر كيلو الفراخ البيضاء الآن بعد الارتفاع الكبير.. أسعار الدواجن والبيض اليوم السبت 19-...",
+          "q": "سعر كيلو الفراخ البيضاء الآن بعد الارتفاع الكبير.. أسعار الد",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، أسعار الدواجن والكتاكيت والطيور في الأسواق اليوم السبت 19 ديسمبر 2026",
+          "q": "أسعار الدواجن والكتاكيت والطيور في الأسواق اليوم السبت 19 دي",
           "image": null
         },
         {
@@ -239,18 +239,10 @@
           "image": null
         }
       ],
-      "meta": "📌 brentford vs newcastle 🔥 تريند مصر\n\n#brentford #newcastle #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 اسعار الدواجن 🔥 تريند مصر\n\n#اسعار #الدواجن #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-4.mp3",
-      "images": [
-        "trends/trend-4-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Chelsea_Street_-_Feb_2013_-_Mounted_Police_-_Don%27t_Panic%2C_I_Didn%27t_Punch_It_%288694354828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
-        }
-      ]
+      "images": [],
+      "credits": []
     }
   ]
 }
