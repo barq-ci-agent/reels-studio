@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-20T00:49:41.136695+00:00",
+  "generated_at": "2026-12-20T06:49:41.969249+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "fc barcelona vs real sociedad standings",
-      "traffic": "5000+",
+      "title": "خضار",
+      "traffic": "200+",
       "headlines": [
-        "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
-        "Barça, close to winter champions of LaLiga after 12 straight wins",
-        "Hansi Flick: 'Culers can be very proud of their team'"
+        "أسعار الخضراوات والفاكهة اليوم السبت 19-12-2026 في المنوفية",
+        "تعرف على أسعار أسواق التجزئة اليوم الأحد فى الغربية",
+        "سعر البطاطس والطماطم والخضروات في الأسواق اليوم الأحد 20 ديسمبر 2026"
       ],
-      "script": "fc barcelona vs real sociedad standings.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Barcelona vs Real Sociedad: Spanish La Liga live text and stats واللي بعده، Barça, close to winter champions of LaLiga after 12 straight wins وآخر حاجة، Hansi Flick: 'Culers can be very proud of their team' واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "خضار.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، أسعار الخضراوات والفاكهة اليوم السبت 19-12-2026 في المنوفية واللي بعده، تعرف على أسعار أسواق التجزئة اليوم الأحد فى الغربية وآخر حاجة، سعر البطاطس والطماطم والخضروات في الأسواق اليوم الأحد 20 ديسمبر 2026 واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "fc barcelona vs real sociedad standings.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "fc barcelona vs real sociedad standings",
+          "text": "خضار.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "خضار",
+          "image": "trends/trend-0-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، أسعار الخضراوات والفاكهة اليوم السبت 19-12-2026 في المنوفية",
+          "q": "أسعار الخضراوات والفاكهة اليوم السبت 19-12-2026 في المنوفية",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
-          "q": "Barcelona vs Real Sociedad: Spanish La Liga live text and st",
+          "text": "واللي بعده، تعرف على أسعار أسواق التجزئة اليوم الأحد فى الغربية",
+          "q": "تعرف على أسعار أسواق التجزئة اليوم الأحد فى الغربية",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Barça, close to winter champions of LaLiga after 12 straight wins",
-          "q": "Barça, close to winter champions of LaLiga after 12 straight",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Hansi Flick: 'Culers can be very proud of their team'",
-          "q": "Hansi Flick: 'Culers can be very proud of their team'",
+          "text": "وآخر حاجة، سعر البطاطس والطماطم والخضروات في الأسواق اليوم الأحد 20 ديسمبر 2026",
+          "q": "سعر البطاطس والطماطم والخضروات في الأسواق اليوم الأحد 20 ديس",
           "image": null
         },
         {
@@ -43,44 +43,52 @@
           "image": null
         }
       ],
-      "meta": "📌 fc barcelona vs real sociedad standings 🔥 تريند مصر\n\n#barcelona #real #sociedad #standings #تريند #الأول #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 خضار 🔥 تريند مصر\n\n#خضار #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
-      "images": [],
-      "credits": []
+      "images": [
+        "trends/trend-0-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/3705/11836931553_edd768a101_b.jpg",
+          "license": "by",
+          "creator": "Abdulla Al Muhairi"
+        }
+      ]
     },
     {
       "id": 1,
-      "title": "as roma vs juventus fc standings",
-      "traffic": "200+",
+      "title": "اختبار دراسي",
+      "traffic": "500+",
       "headlines": [
-        "Roma vs Juventus LIVE: Italian Serie A - watch live coverage and follow stats",
-        "Rome Suffer FIRST Home DEFEAT this Season after 3-0 Loss to Juventus | Still Scudetto Contenders? - Golazo Matchday",
-        "Probable Formation: Roma vs. Juventus"
+        "تعرف على جدول امتحانات الفصل الدراسى لصفوف النقل بالبحيرة",
+        "وكيل وزارة التعليم بأسيوط يترأس اجتماعًا لمناقشة الاستعدادات النهائية لامتحانات الفصل الدراسي الأول | صور",
+        "مواعيد امتحانات المواد غير المضافة للمجموع 2027 في القاهرة وبورسعيد"
       ],
-      "script": "as roma vs juventus fc standings.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Roma vs Juventus LIVE: Italian Serie A واللي بعده، Rome Suffer FIRST Home DEFEAT this Season after 3-0 Loss to Juventus وآخر حاجة، Probable Formation: Roma vs. Juventus واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "اختبار دراسي.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، تعرف على جدول امتحانات الفصل الدراسى لصفوف النقل بالبحيرة واللي بعده، وكيل وزارة التعليم بأسيوط يترأس اجتماعًا لمناقشة الاستعدادات النهائية لامتحانات الفصل ا... وآخر حاجة، مواعيد امتحانات المواد غير المضافة للمجموع 2027 في القاهرة وبورسعيد واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "as roma vs juventus fc standings.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "as roma vs juventus fc standings",
+          "text": "اختبار دراسي.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "اختبار دراسي",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Roma vs Juventus LIVE: Italian Serie A",
-          "q": "Roma vs Juventus LIVE: Italian Serie A",
+          "text": "بص يا صاحبي، تعرف على جدول امتحانات الفصل الدراسى لصفوف النقل بالبحيرة",
+          "q": "تعرف على جدول امتحانات الفصل الدراسى لصفوف النقل بالبحيرة",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Rome Suffer FIRST Home DEFEAT this Season after 3-0 Loss to Juventus",
-          "q": "Rome Suffer FIRST Home DEFEAT this Season after 3-0 Loss to ",
+          "text": "واللي بعده، وكيل وزارة التعليم بأسيوط يترأس اجتماعًا لمناقشة الاستعدادات النهائية لامتحانات الفصل ا...",
+          "q": "وكيل وزارة التعليم بأسيوط يترأس اجتماعًا لمناقشة الاستعدادات",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Probable Formation: Roma vs. Juventus",
-          "q": "Probable Formation: Roma vs. Juventus",
+          "text": "وآخر حاجة، مواعيد امتحانات المواد غير المضافة للمجموع 2027 في القاهرة وبورسعيد",
+          "q": "مواعيد امتحانات المواد غير المضافة للمجموع 2027 في القاهرة و",
           "image": null
         },
         {
@@ -90,44 +98,44 @@
           "image": null
         }
       ],
-      "meta": "📌 as roma vs juventus fc standings 🔥 تريند مصر\n\n#roma #juventus #standings #تريند #التاني #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 اختبار دراسي 🔥 تريند مصر\n\n#اختبار #دراسي #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-1.mp3",
       "images": [],
       "credits": []
     },
     {
       "id": 2,
-      "title": "وديعة فليكس بلس بنك مصر",
+      "title": "بنيامين نتنياهو",
       "traffic": "200+",
       "headlines": [
-        "بنك مصر يطرح وديعة «فليكس بلس» لمدة عام بأعلى عائد سنوى ثابت يصل إلى 17.50%",
-        "عائد شهري يصل إلى 17.5%.. تفاصيل أحدث شهادة ادخار في بنك مصر لعام 2026",
-        "ربح شهري 1395 جنيهًا.. تفاصيل وديعة فليكس من بنك مصر بعائد سنوي 17.50% سنويًا"
+        "نتنياهو يتوعد.. والحكومة تتهمه بجر إسرائيل لحرب أهلية",
+        "تل أبيب تشتعل.. احتجاجات عنيفة وفيديوهات توثق",
+        "اعتقالات وإصابات خلال احتجاجات حاشدة ضد حكومة آيزنكوت ونتنياهو يتعهد بإسقاطها"
       ],
-      "script": "وديعة فليكس بلس بنك مصر.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، بنك مصر يطرح وديعة «فليكس بلس» لمدة عام بأعلى عائد سنوى ثابت يصل إلى 17.50% واللي بعده، عائد شهري يصل إلى 17.5%.. تفاصيل أحدث شهادة ادخار في بنك مصر لعام 2026 وآخر حاجة، ربح شهري 1395 جنيهًا.. تفاصيل وديعة فليكس من بنك مصر بعائد سنوي 17.50% سنويًا واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "بنيامين نتنياهو.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، نتنياهو يتوعد.. والحكومة تتهمه بجر إسرائيل لحرب أهلية واللي بعده، تل أبيب تشتعل.. احتجاجات عنيفة وفيديوهات توثق وآخر حاجة، اعتقالات وإصابات خلال احتجاجات حاشدة ضد حكومة آيزنكوت ونتنياهو يتعهد بإسقاطها واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "وديعة فليكس بلس بنك مصر.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "وديعة فليكس بلس بنك مصر",
+          "text": "بنيامين نتنياهو.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "بنيامين نتنياهو",
+          "image": "trends/trend-2-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، نتنياهو يتوعد.. والحكومة تتهمه بجر إسرائيل لحرب أهلية",
+          "q": "نتنياهو يتوعد.. والحكومة تتهمه بجر إسرائيل لحرب أهلية",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، بنك مصر يطرح وديعة «فليكس بلس» لمدة عام بأعلى عائد سنوى ثابت يصل إلى 17.50%",
-          "q": "بنك مصر يطرح وديعة «فليكس بلس» لمدة عام بأعلى عائد سنوى ثابت",
+          "text": "واللي بعده، تل أبيب تشتعل.. احتجاجات عنيفة وفيديوهات توثق",
+          "q": "تل أبيب تشتعل.. احتجاجات عنيفة وفيديوهات توثق",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، عائد شهري يصل إلى 17.5%.. تفاصيل أحدث شهادة ادخار في بنك مصر لعام 2026",
-          "q": "عائد شهري يصل إلى 17.5%.. تفاصيل أحدث شهادة ادخار في بنك مصر",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، ربح شهري 1395 جنيهًا.. تفاصيل وديعة فليكس من بنك مصر بعائد سنوي 17.50% سنويًا",
-          "q": "ربح شهري 1395 جنيهًا.. تفاصيل وديعة فليكس من بنك مصر بعائد س",
+          "text": "وآخر حاجة، اعتقالات وإصابات خلال احتجاجات حاشدة ضد حكومة آيزنكوت ونتنياهو يتعهد بإسقاطها",
+          "q": "اعتقالات وإصابات خلال احتجاجات حاشدة ضد حكومة آيزنكوت ونتنيا",
           "image": null
         },
         {
@@ -137,44 +145,52 @@
           "image": null
         }
       ],
-      "meta": "📌 وديعة فليكس بلس بنك مصر 🔥 تريند مصر\n\n#وديعة #فليكس #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-2.mp3",
-      "images": [],
-      "credits": []
+      "meta": "📌 بنيامين نتنياهو 🔥 تريند مصر\n\n#بنيامين #نتنياهو #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
+      "images": [
+        "trends/trend-2-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/3941/15670454971_e84f91b7ba_b.jpg",
+          "license": "by-nc",
+          "creator": "KeizerStreetArt"
+        }
+      ]
     },
     {
       "id": 3,
-      "title": "serie a",
-      "traffic": "100+",
+      "title": "جراحة",
+      "traffic": "200+",
       "headlines": [
-        "La Roma sprofonda, la Juve rinasce: tris all'Olimpico, Spalletti respira, Gasp saluta lo scudetto?",
-        "Spalletti: \"Reagiamo quando siamo presi per la gola, poi…\"",
-        "Le pagelle: tris Conceiçao, Bremer domina, super Cambiaso. Disastro Dybala, Malen scompare"
+        "تعرض السائق الذكر للسحق تحت صخرة، وأصيبت ذراعه بجروح بالغة.",
+        "بعد الجراحة.. زوجة أحمد عبدالعزيز تكشف تطورات حالته الصحية",
+        "زوجة أحمد عبد العزيز تكشف تطورات حالته الصحية بعد جراحة الأحبال الصوتية: تحسن بنسبة 70%"
       ],
-      "script": "serie a.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، La Roma sprofonda, la Juve rinasce: tris all'Olimpico, Spalletti respira, Gasp saluta l... واللي بعده، Spalletti: \"Reagiamo quando siamo presi per la gola, poi…\" وآخر حاجة، Le pagelle: tris Conceiçao, Bremer domina, super Cambiaso. Disastro Dybala, Malen scompare واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "جراحة.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، تعرض السائق الذكر للسحق تحت صخرة، وأصيبت ذراعه بجروح بالغة. واللي بعده، بعد الجراحة.. زوجة أحمد عبدالعزيز تكشف تطورات حالته الصحية وآخر حاجة، زوجة أحمد عبد العزيز تكشف تطورات حالته الصحية بعد جراحة الأحبال الصوتية: تحسن بنسبة 70% واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "serie a.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "serie a",
+          "text": "جراحة.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "جراحة",
           "image": "trends/trend-3-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، La Roma sprofonda, la Juve rinasce: tris all'Olimpico, Spalletti respira, Gasp saluta l...",
-          "q": "La Roma sprofonda, la Juve rinasce: tris all'Olimpico, Spall",
+          "text": "بص يا صاحبي، تعرض السائق الذكر للسحق تحت صخرة، وأصيبت ذراعه بجروح بالغة.",
+          "q": "تعرض السائق الذكر للسحق تحت صخرة، وأصيبت ذراعه بجروح بالغة.",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Spalletti: \"Reagiamo quando siamo presi per la gola, poi…\"",
-          "q": "Spalletti: \"Reagiamo quando siamo presi per la gola, poi…\"",
+          "text": "واللي بعده، بعد الجراحة.. زوجة أحمد عبدالعزيز تكشف تطورات حالته الصحية",
+          "q": "بعد الجراحة.. زوجة أحمد عبدالعزيز تكشف تطورات حالته الصحية",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Le pagelle: tris Conceiçao, Bremer domina, super Cambiaso. Disastro Dybala, Malen scompare",
-          "q": "Le pagelle: tris Conceiçao, Bremer domina, super Cambiaso. D",
+          "text": "وآخر حاجة، زوجة أحمد عبد العزيز تكشف تطورات حالته الصحية بعد جراحة الأحبال الصوتية: تحسن بنسبة 70%",
+          "q": "زوجة أحمد عبد العزيز تكشف تطورات حالته الصحية بعد جراحة الأح",
           "image": null
         },
         {
@@ -184,14 +200,14 @@
           "image": null
         }
       ],
-      "meta": "📌 serie a 🔥 تريند مصر\n\n#serie #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 جراحة 🔥 تريند مصر\n\n#جراحة #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-3.mp3",
       "images": [
         "trends/trend-3-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Media_spettatori_Serie_A.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Needle_through_hair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
           "license": "commons",
           "creator": ""
         }
@@ -199,37 +215,37 @@
     },
     {
       "id": 4,
-      "title": "اهلي طرابلس",
+      "title": "polly weitzman",
       "traffic": "100+",
       "headlines": [
-        "العلامة الكاملة.. أهلي طرابلس يكتسح دوربان سيتي بخماسية في الكونفدرالية",
-        "تغطية حية مباشر لمباراة فريقي بريميرو دي أجوستو و أسكو دو كارا في بطولة كأس الكونفدرالية - دور المجموعات",
-        "حسام البدري يطارد الفوز الثالث مع أهلي طرابلس في الكونفدرالية"
+        "'I'll show you': Viral 70s schoolgirl who challenged sexist views has Kiwi link",
+        "1971: The girls who wanted to smash the glass ceiling",
+        "As a kid, she said she'd show them. As an adult she did"
       ],
-      "script": "اهلي طرابلس.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، العلامة الكاملة.. أهلي طرابلس يكتسح دوربان سيتي بخماسية في الكونفدرالية واللي بعده، تغطية حية مباشر لمباراة فريقي بريميرو دي أجوستو و أسكو دو كارا في بطولة كأس الكونفدرالية وآخر حاجة، حسام البدري يطارد الفوز الثالث مع أهلي طرابلس في الكونفدرالية واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "polly weitzman.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، 'I'll show you': Viral 70s schoolgirl who challenged sexist views has Kiwi link واللي بعده، 1971: The girls who wanted to smash the glass ceiling وآخر حاجة، As a kid, she said she'd show them. As an adult she did واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "اهلي طرابلس.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "اهلي طرابلس",
+          "text": "polly weitzman.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "polly weitzman",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، العلامة الكاملة.. أهلي طرابلس يكتسح دوربان سيتي بخماسية في الكونفدرالية",
-          "q": "العلامة الكاملة.. أهلي طرابلس يكتسح دوربان سيتي بخماسية في ا",
+          "text": "بص يا صاحبي، 'I'll show you': Viral 70s schoolgirl who challenged sexist views has Kiwi link",
+          "q": "'I'll show you': Viral 70s schoolgirl who challenged sexist ",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، تغطية حية مباشر لمباراة فريقي بريميرو دي أجوستو و أسكو دو كارا في بطولة كأس الكونفدرالية",
-          "q": "تغطية حية مباشر لمباراة فريقي بريميرو دي أجوستو و أسكو دو كا",
+          "text": "واللي بعده، 1971: The girls who wanted to smash the glass ceiling",
+          "q": "1971: The girls who wanted to smash the glass ceiling",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، حسام البدري يطارد الفوز الثالث مع أهلي طرابلس في الكونفدرالية",
-          "q": "حسام البدري يطارد الفوز الثالث مع أهلي طرابلس في الكونفدرالي",
+          "text": "وآخر حاجة، As a kid, she said she'd show them. As an adult she did",
+          "q": "As a kid, she said she'd show them. As an adult she did",
           "image": null
         },
         {
@@ -239,7 +255,7 @@
           "image": null
         }
       ],
-      "meta": "📌 اهلي طرابلس 🔥 تريند مصر\n\n#اهلي #طرابلس #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 polly weitzman 🔥 تريند مصر\n\n#polly #weitzman #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-4.mp3",
       "images": [],
       "credits": []
