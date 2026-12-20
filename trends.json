@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-19T18:36:15.406469+00:00",
+  "generated_at": "2026-12-20T00:49:41.136695+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "liverpool",
-      "traffic": "1000+",
+      "title": "fc barcelona vs real sociedad standings",
+      "traffic": "5000+",
       "headlines": [
-        "Liverpool v Tottenham LIVE: Match stats, score updates & live text commentary from the Premier League",
-        "Pre-Leeds Press Conference",
-        "Premier League: Is pressure starting to grow on Fulham boss Alvaro Arbeloa"
+        "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
+        "Barça, close to winter champions of LaLiga after 12 straight wins",
+        "Hansi Flick: 'Culers can be very proud of their team'"
       ],
-      "script": "liverpool.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Liverpool v Tottenham LIVE: Match stats, score updates & live text commentary from the ... واللي بعده، Pre-Leeds Press Conference وآخر حاجة، Premier League: Is pressure starting to grow on Fulham boss Alvaro Arbeloa واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "fc barcelona vs real sociedad standings.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Barcelona vs Real Sociedad: Spanish La Liga live text and stats واللي بعده، Barça, close to winter champions of LaLiga after 12 straight wins وآخر حاجة، Hansi Flick: 'Culers can be very proud of their team' واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "liverpool.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "liverpool",
-          "image": "trends/trend-0-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Liverpool v Tottenham LIVE: Match stats, score updates & live text commentary from the ...",
-          "q": "Liverpool v Tottenham LIVE: Match stats, score updates & liv",
+          "text": "fc barcelona vs real sociedad standings.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "fc barcelona vs real sociedad standings",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Pre-Leeds Press Conference",
-          "q": "Pre-Leeds Press Conference",
+          "text": "بص يا صاحبي، Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
+          "q": "Barcelona vs Real Sociedad: Spanish La Liga live text and st",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Premier League: Is pressure starting to grow on Fulham boss Alvaro Arbeloa",
-          "q": "Premier League: Is pressure starting to grow on Fulham boss ",
+          "text": "واللي بعده، Barça, close to winter champions of LaLiga after 12 straight wins",
+          "q": "Barça, close to winter champions of LaLiga after 12 straight",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Hansi Flick: 'Culers can be very proud of their team'",
+          "q": "Hansi Flick: 'Culers can be very proud of their team'",
           "image": null
         },
         {
@@ -43,52 +43,44 @@
           "image": null
         }
       ],
-      "meta": "📌 liverpool 🔥 تريند مصر\n\n#liverpool #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 fc barcelona vs real sociedad standings 🔥 تريند مصر\n\n#barcelona #real #sociedad #standings #تريند #الأول #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
-      "images": [
-        "trends/trend-0-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://live.staticflickr.com/4290/34818905253_29b1b3f8e4_b.jpg",
-          "license": "by-nc-nd",
-          "creator": "barnyz"
-        }
-      ]
+      "images": [],
+      "credits": []
     },
     {
       "id": 1,
-      "title": "afc bournemouth vs coventry city fc standings",
-      "traffic": "1000+",
+      "title": "as roma vs juventus fc standings",
+      "traffic": "200+",
       "headlines": [
-        "Bournemouth 1-1 Coventry City: Sakamoto's late equaliser earns draw for Sky Blues",
-        "Marco Rose provides injury update and Coventry preview",
-        "Antonio Silva puts Bournemouth ahead of Coventry City"
+        "Roma vs Juventus LIVE: Italian Serie A - watch live coverage and follow stats",
+        "Rome Suffer FIRST Home DEFEAT this Season after 3-0 Loss to Juventus | Still Scudetto Contenders? - Golazo Matchday",
+        "Probable Formation: Roma vs. Juventus"
       ],
-      "script": "afc bournemouth vs coventry city fc standings.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Bournemouth 1-1 Coventry City: Sakamoto's late equaliser earns draw for Sky Blues واللي بعده، Marco Rose provides injury update and Coventry preview وآخر حاجة، Antonio Silva puts Bournemouth ahead of Coventry City واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "as roma vs juventus fc standings.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Roma vs Juventus LIVE: Italian Serie A واللي بعده، Rome Suffer FIRST Home DEFEAT this Season after 3-0 Loss to Juventus وآخر حاجة، Probable Formation: Roma vs. Juventus واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "afc bournemouth vs coventry city fc standings.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "afc bournemouth vs coventry city fc standings",
+          "text": "as roma vs juventus fc standings.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "as roma vs juventus fc standings",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Bournemouth 1-1 Coventry City: Sakamoto's late equaliser earns draw for Sky Blues",
-          "q": "Bournemouth 1-1 Coventry City: Sakamoto's late equaliser ear",
+          "text": "بص يا صاحبي، Roma vs Juventus LIVE: Italian Serie A",
+          "q": "Roma vs Juventus LIVE: Italian Serie A",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Marco Rose provides injury update and Coventry preview",
-          "q": "Marco Rose provides injury update and Coventry preview",
+          "text": "واللي بعده، Rome Suffer FIRST Home DEFEAT this Season after 3-0 Loss to Juventus",
+          "q": "Rome Suffer FIRST Home DEFEAT this Season after 3-0 Loss to ",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Antonio Silva puts Bournemouth ahead of Coventry City",
-          "q": "Antonio Silva puts Bournemouth ahead of Coventry City",
+          "text": "وآخر حاجة، Probable Formation: Roma vs. Juventus",
+          "q": "Probable Formation: Roma vs. Juventus",
           "image": null
         },
         {
@@ -98,44 +90,44 @@
           "image": null
         }
       ],
-      "meta": "📌 afc bournemouth vs coventry city fc standings 🔥 تريند مصر\n\n#bournemouth #coventry #city #standings #تريند #التاني #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 as roma vs juventus fc standings 🔥 تريند مصر\n\n#roma #juventus #standings #تريند #التاني #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-1.mp3",
       "images": [],
       "credits": []
     },
     {
       "id": 2,
-      "title": "osasuna vs villarreal",
+      "title": "وديعة فليكس بلس بنك مصر",
       "traffic": "200+",
       "headlines": [
-        "Preview: Osasuna vs Villarreal - prediction, team news, lineups",
-        "Osasuna-Villarreal, Saturday: Villarreal arrive with four absences",
-        "Osasuna Hosts Villarreal After Copa del Rey Exits in Spain"
+        "بنك مصر يطرح وديعة «فليكس بلس» لمدة عام بأعلى عائد سنوى ثابت يصل إلى 17.50%",
+        "عائد شهري يصل إلى 17.5%.. تفاصيل أحدث شهادة ادخار في بنك مصر لعام 2026",
+        "ربح شهري 1395 جنيهًا.. تفاصيل وديعة فليكس من بنك مصر بعائد سنوي 17.50% سنويًا"
       ],
-      "script": "osasuna vs villarreal.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Preview: Osasuna vs Villarreal واللي بعده، Osasuna-Villarreal, Saturday: Villarreal arrive with four absences وآخر حاجة، Osasuna Hosts Villarreal After Copa del Rey Exits in Spain واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "وديعة فليكس بلس بنك مصر.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، بنك مصر يطرح وديعة «فليكس بلس» لمدة عام بأعلى عائد سنوى ثابت يصل إلى 17.50% واللي بعده، عائد شهري يصل إلى 17.5%.. تفاصيل أحدث شهادة ادخار في بنك مصر لعام 2026 وآخر حاجة، ربح شهري 1395 جنيهًا.. تفاصيل وديعة فليكس من بنك مصر بعائد سنوي 17.50% سنويًا واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "osasuna vs villarreal.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "osasuna vs villarreal",
+          "text": "وديعة فليكس بلس بنك مصر.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "وديعة فليكس بلس بنك مصر",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Preview: Osasuna vs Villarreal",
-          "q": "Preview: Osasuna vs Villarreal",
+          "text": "بص يا صاحبي، بنك مصر يطرح وديعة «فليكس بلس» لمدة عام بأعلى عائد سنوى ثابت يصل إلى 17.50%",
+          "q": "بنك مصر يطرح وديعة «فليكس بلس» لمدة عام بأعلى عائد سنوى ثابت",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Osasuna-Villarreal, Saturday: Villarreal arrive with four absences",
-          "q": "Osasuna-Villarreal, Saturday: Villarreal arrive with four ab",
+          "text": "واللي بعده، عائد شهري يصل إلى 17.5%.. تفاصيل أحدث شهادة ادخار في بنك مصر لعام 2026",
+          "q": "عائد شهري يصل إلى 17.5%.. تفاصيل أحدث شهادة ادخار في بنك مصر",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Osasuna Hosts Villarreal After Copa del Rey Exits in Spain",
-          "q": "Osasuna Hosts Villarreal After Copa del Rey Exits in Spain",
+          "text": "وآخر حاجة، ربح شهري 1395 جنيهًا.. تفاصيل وديعة فليكس من بنك مصر بعائد سنوي 17.50% سنويًا",
+          "q": "ربح شهري 1395 جنيهًا.. تفاصيل وديعة فليكس من بنك مصر بعائد س",
           "image": null
         },
         {
@@ -145,44 +137,44 @@
           "image": null
         }
       ],
-      "meta": "📌 osasuna vs villarreal 🔥 تريند مصر\n\n#osasuna #villarreal #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 وديعة فليكس بلس بنك مصر 🔥 تريند مصر\n\n#وديعة #فليكس #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-2.mp3",
       "images": [],
       "credits": []
     },
     {
       "id": 3,
-      "title": "rb leipzig vs dortmund",
-      "traffic": "200+",
+      "title": "serie a",
+      "traffic": "100+",
       "headlines": [
-        "Live im Ticker: RBL empfängt zum Jahresabschluss den BVB",
-        "1:0! BVB-Rot nach Tätlichkeit! RB Leipzig – Borussia Dortmund im LIVE-Ticker",
-        "Bundesliga live: Dortmund unter Druck, Leipzig mit der ersten Chance"
+        "La Roma sprofonda, la Juve rinasce: tris all'Olimpico, Spalletti respira, Gasp saluta lo scudetto?",
+        "Spalletti: \"Reagiamo quando siamo presi per la gola, poi…\"",
+        "Le pagelle: tris Conceiçao, Bremer domina, super Cambiaso. Disastro Dybala, Malen scompare"
       ],
-      "script": "rb leipzig vs dortmund.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Live im Ticker: RBL empfängt zum Jahresabschluss den BVB واللي بعده، 1:0! BVB-Rot nach Tätlichkeit! RB Leipzig – Borussia Dortmund im LIVE-Ticker وآخر حاجة، Bundesliga live: Dortmund unter Druck, Leipzig mit der ersten Chance واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "serie a.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، La Roma sprofonda, la Juve rinasce: tris all'Olimpico, Spalletti respira, Gasp saluta l... واللي بعده، Spalletti: \"Reagiamo quando siamo presi per la gola, poi…\" وآخر حاجة، Le pagelle: tris Conceiçao, Bremer domina, super Cambiaso. Disastro Dybala, Malen scompare واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "rb leipzig vs dortmund.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "rb leipzig vs dortmund",
+          "text": "serie a.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "serie a",
+          "image": "trends/trend-3-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، La Roma sprofonda, la Juve rinasce: tris all'Olimpico, Spalletti respira, Gasp saluta l...",
+          "q": "La Roma sprofonda, la Juve rinasce: tris all'Olimpico, Spall",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Live im Ticker: RBL empfängt zum Jahresabschluss den BVB",
-          "q": "Live im Ticker: RBL empfängt zum Jahresabschluss den BVB",
+          "text": "واللي بعده، Spalletti: \"Reagiamo quando siamo presi per la gola, poi…\"",
+          "q": "Spalletti: \"Reagiamo quando siamo presi per la gola, poi…\"",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، 1:0! BVB-Rot nach Tätlichkeit! RB Leipzig – Borussia Dortmund im LIVE-Ticker",
-          "q": "1:0! BVB-Rot nach Tätlichkeit! RB Leipzig – Borussia Dortmun",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Bundesliga live: Dortmund unter Druck, Leipzig mit der ersten Chance",
-          "q": "Bundesliga live: Dortmund unter Druck, Leipzig mit der erste",
+          "text": "وآخر حاجة، Le pagelle: tris Conceiçao, Bremer domina, super Cambiaso. Disastro Dybala, Malen scompare",
+          "q": "Le pagelle: tris Conceiçao, Bremer domina, super Cambiaso. D",
           "image": null
         },
         {
@@ -192,44 +184,52 @@
           "image": null
         }
       ],
-      "meta": "📌 rb leipzig vs dortmund 🔥 تريند مصر\n\n#leipzig #dortmund #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 serie a 🔥 تريند مصر\n\n#serie #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-3.mp3",
-      "images": [],
-      "credits": []
+      "images": [
+        "trends/trend-3-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Media_spettatori_Serie_A.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
+        }
+      ]
     },
     {
       "id": 4,
-      "title": "اسعار الدواجن",
-      "traffic": "500+",
+      "title": "اهلي طرابلس",
+      "traffic": "100+",
       "headlines": [
-        "أسعار الدواجن فى الأقصر اليوم السبت 19 ديسمبر 2026.. الفراخ البيضاء بـ 82",
-        "سعر كيلو الفراخ البيضاء الآن بعد الارتفاع الكبير.. أسعار الدواجن والبيض اليوم السبت 19-12-2026",
-        "أسعار الدواجن والكتاكيت والطيور في الأسواق اليوم السبت 19 ديسمبر 2026"
+        "العلامة الكاملة.. أهلي طرابلس يكتسح دوربان سيتي بخماسية في الكونفدرالية",
+        "تغطية حية مباشر لمباراة فريقي بريميرو دي أجوستو و أسكو دو كارا في بطولة كأس الكونفدرالية - دور المجموعات",
+        "حسام البدري يطارد الفوز الثالث مع أهلي طرابلس في الكونفدرالية"
       ],
-      "script": "اسعار الدواجن.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، أسعار الدواجن فى الأقصر اليوم السبت 19 ديسمبر 2026.. الفراخ البيضاء بـ 82 واللي بعده، سعر كيلو الفراخ البيضاء الآن بعد الارتفاع الكبير.. أسعار الدواجن والبيض اليوم السبت 19-... وآخر حاجة، أسعار الدواجن والكتاكيت والطيور في الأسواق اليوم السبت 19 ديسمبر 2026 واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "اهلي طرابلس.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، العلامة الكاملة.. أهلي طرابلس يكتسح دوربان سيتي بخماسية في الكونفدرالية واللي بعده، تغطية حية مباشر لمباراة فريقي بريميرو دي أجوستو و أسكو دو كارا في بطولة كأس الكونفدرالية وآخر حاجة، حسام البدري يطارد الفوز الثالث مع أهلي طرابلس في الكونفدرالية واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "اسعار الدواجن.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "اسعار الدواجن",
+          "text": "اهلي طرابلس.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "اهلي طرابلس",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، أسعار الدواجن فى الأقصر اليوم السبت 19 ديسمبر 2026.. الفراخ البيضاء بـ 82",
-          "q": "أسعار الدواجن فى الأقصر اليوم السبت 19 ديسمبر 2026.. الفراخ ",
+          "text": "بص يا صاحبي، العلامة الكاملة.. أهلي طرابلس يكتسح دوربان سيتي بخماسية في الكونفدرالية",
+          "q": "العلامة الكاملة.. أهلي طرابلس يكتسح دوربان سيتي بخماسية في ا",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، سعر كيلو الفراخ البيضاء الآن بعد الارتفاع الكبير.. أسعار الدواجن والبيض اليوم السبت 19-...",
-          "q": "سعر كيلو الفراخ البيضاء الآن بعد الارتفاع الكبير.. أسعار الد",
+          "text": "واللي بعده، تغطية حية مباشر لمباراة فريقي بريميرو دي أجوستو و أسكو دو كارا في بطولة كأس الكونفدرالية",
+          "q": "تغطية حية مباشر لمباراة فريقي بريميرو دي أجوستو و أسكو دو كا",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، أسعار الدواجن والكتاكيت والطيور في الأسواق اليوم السبت 19 ديسمبر 2026",
-          "q": "أسعار الدواجن والكتاكيت والطيور في الأسواق اليوم السبت 19 دي",
+          "text": "وآخر حاجة، حسام البدري يطارد الفوز الثالث مع أهلي طرابلس في الكونفدرالية",
+          "q": "حسام البدري يطارد الفوز الثالث مع أهلي طرابلس في الكونفدرالي",
           "image": null
         },
         {
@@ -239,7 +239,7 @@
           "image": null
         }
       ],
-      "meta": "📌 اسعار الدواجن 🔥 تريند مصر\n\n#اسعار #الدواجن #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 اهلي طرابلس 🔥 تريند مصر\n\n#اهلي #طرابلس #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-4.mp3",
       "images": [],
       "credits": []
