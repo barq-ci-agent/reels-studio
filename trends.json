@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-21T18:45:46.384975+00:00",
+  "generated_at": "2026-12-22T00:56:47.059243+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "خبر",
-      "traffic": "200+",
+      "title": "الايام البيض",
+      "traffic": "100+",
       "headlines": [
-        "هل يدير الملياردير باشاييف أسطولا لنقل السلاح بين إيران وروسيا؟",
-        "انفجار مرفأ بيروت: اتهام ميشال عون ونواب وقيادات بـ«المسؤولية الجنائية»",
-        "بعد قرار البيطار.. هل يتم توقيف ميشال عون؟"
+        "موعد صيام الأيام البيض في رجب 1448.. دار الإفتاء توضح فضلها والأيام المستحبة",
+        "ثواب صيام الأيام البيض.. هل يعادل صيام الدهر كله؟.. دار الإفتاء تجيب",
+        "متى تبدأ الأيام البيض في رجب؟.. موعدها وفضل صيامها وسبب تسميتها"
       ],
-      "script": "خبر.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، هل يدير الملياردير باشاييف أسطولا لنقل السلاح بين إيران وروسيا؟ واللي بعده، انفجار مرفأ بيروت: اتهام ميشال عون ونواب وقيادات بـ«المسؤولية الجنائية» وآخر حاجة، بعد قرار البيطار.. هل يتم توقيف ميشال عون؟ واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "الايام البيض.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، موعد صيام الأيام البيض في رجب 1448.. دار الإفتاء توضح فضلها والأيام المستحبة واللي بعده، ثواب صيام الأيام البيض.. هل يعادل صيام الدهر كله؟.. دار الإفتاء تجيب وآخر حاجة، متى تبدأ الأيام البيض في رجب؟.. موعدها وفضل صيامها وسبب تسميتها واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "خبر.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "خبر",
-          "image": "trends/trend-0-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، هل يدير الملياردير باشاييف أسطولا لنقل السلاح بين إيران وروسيا؟",
-          "q": "هل يدير الملياردير باشاييف أسطولا لنقل السلاح بين إيران وروس",
+          "text": "الايام البيض.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "الايام البيض",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، انفجار مرفأ بيروت: اتهام ميشال عون ونواب وقيادات بـ«المسؤولية الجنائية»",
-          "q": "انفجار مرفأ بيروت: اتهام ميشال عون ونواب وقيادات بـ«المسؤولي",
+          "text": "بص يا صاحبي، موعد صيام الأيام البيض في رجب 1448.. دار الإفتاء توضح فضلها والأيام المستحبة",
+          "q": "موعد صيام الأيام البيض في رجب 1448.. دار الإفتاء توضح فضلها ",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، بعد قرار البيطار.. هل يتم توقيف ميشال عون؟",
-          "q": "بعد قرار البيطار.. هل يتم توقيف ميشال عون؟",
+          "text": "واللي بعده، ثواب صيام الأيام البيض.. هل يعادل صيام الدهر كله؟.. دار الإفتاء تجيب",
+          "q": "ثواب صيام الأيام البيض.. هل يعادل صيام الدهر كله؟.. دار الإف",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، متى تبدأ الأيام البيض في رجب؟.. موعدها وفضل صيامها وسبب تسميتها",
+          "q": "متى تبدأ الأيام البيض في رجب؟.. موعدها وفضل صيامها وسبب تسمي",
           "image": null
         },
         {
@@ -43,52 +43,44 @@
           "image": null
         }
       ],
-      "meta": "📌 خبر 🔥 تريند مصر\n\n#تريند #الأول #النهارده #واسمع #الحكاية #صاحبي #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [
-        "trends/trend-0-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/%DA%A9%D9%88%D9%87_%D8%AE%D8%A8%D8%B1.jpg",
-          "license": "by-sa",
-          "creator": "Sina.najmadini"
-        }
-      ]
+      "meta": "📌 الايام البيض 🔥 تريند مصر\n\n#الايام #البيض #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-0.mp3",
+      "images": [],
+      "credits": []
     },
     {
       "id": 1,
-      "title": "النادي الاهلي",
-      "traffic": "200+",
+      "title": "famalicão vs porto",
+      "traffic": "100+",
       "headlines": [
-        "بند المشاركة وحملة إعلانية.. الأهلي يتفق مع محمد هاني على تجديد عقده",
-        "محمد هانى لأون سبورت: مستمر مع الأهلى والإعلان خلال ساعات",
-        "خبر في الجول - محمد هاني يمدد تعاقده مع الأهلي.. والكشف عن تفاصيل العقد"
+        "Pablo Rosario marca no 4-3 do Porto sobre o Famalicão",
+        "Farioli: «Este jogo parecia o Squid Game»",
+        "Óscar de melhor ator foi para Aranda: as notas do Famalicão"
       ],
-      "script": "النادي الاهلي.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، بند المشاركة وحملة إعلانية.. الأهلي يتفق مع محمد هاني على تجديد عقده واللي بعده، محمد هانى لأون سبورت: مستمر مع الأهلى والإعلان خلال ساعات وآخر حاجة، خبر في الجول واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "famalicão vs porto.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Pablo Rosario marca no 4-3 do Porto sobre o Famalicão واللي بعده، Farioli: «Este jogo parecia o Squid Game» وآخر حاجة، Óscar de melhor ator foi para Aranda: as notas do Famalicão واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "النادي الاهلي.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "النادي الاهلي",
-          "image": "trends/trend-1-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، بند المشاركة وحملة إعلانية.. الأهلي يتفق مع محمد هاني على تجديد عقده",
-          "q": "بند المشاركة وحملة إعلانية.. الأهلي يتفق مع محمد هاني على تج",
+          "text": "famalicão vs porto.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "famalicão vs porto",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، محمد هانى لأون سبورت: مستمر مع الأهلى والإعلان خلال ساعات",
-          "q": "محمد هانى لأون سبورت: مستمر مع الأهلى والإعلان خلال ساعات",
+          "text": "بص يا صاحبي، Pablo Rosario marca no 4-3 do Porto sobre o Famalicão",
+          "q": "Pablo Rosario marca no 4-3 do Porto sobre o Famalicão",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، خبر في الجول",
-          "q": "خبر في الجول",
+          "text": "واللي بعده، Farioli: «Este jogo parecia o Squid Game»",
+          "q": "Farioli: «Este jogo parecia o Squid Game»",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Óscar de melhor ator foi para Aranda: as notas do Famalicão",
+          "q": "Óscar de melhor ator foi para Aranda: as notas do Famalicão",
           "image": null
         },
         {
@@ -98,52 +90,44 @@
           "image": null
         }
       ],
-      "meta": "📌 النادي الاهلي 🔥 تريند مصر\n\n#النادي #الاهلي #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 famalicão vs porto 🔥 تريند مصر\n\n#famalico #porto #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": null,
-      "images": [
-        "trends/trend-1-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A.jpg",
-          "license": "by-sa",
-          "creator": "Darwish777"
-        }
-      ]
+      "images": [],
+      "credits": []
     },
     {
       "id": 2,
-      "title": "كأس مصر",
-      "traffic": "500+",
+      "title": "بورتو",
+      "traffic": "200+",
       "headlines": [
-        "تقديم موعد مباراة الزمالك وإنبى فى كأس مصر إلى الثالثة عصرًا",
-        "محمد الجبالي يكشف أزمة تخص مباراة الزمالك في كأس مصر .. ويهاجم اتحاد الكرة",
-        "تقديم موعد مباراة الزمالك أمام الشرقية إنبي في كأس مصر"
+        "توقعات مباراة فاماليكاو ضد بورتو: سيتم اختبار أداء الفريق خارج أرضه",
+        "موعد مباراة فاماليكاو ضد بورتو اليوم والقنوات الناقلة في الدوري البرتغالي",
+        "تشكيلة مباراة فاماليكاو وبورتو في الدوري البرتغالي الممتاز يوم الاثنين"
       ],
-      "script": "كأس مصر.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، تقديم موعد مباراة الزمالك وإنبى فى كأس مصر إلى الثالثة عصرًا واللي بعده، محمد الجبالي يكشف أزمة تخص مباراة الزمالك في كأس مصر .. ويهاجم اتحاد الكرة وآخر حاجة، تقديم موعد مباراة الزمالك أمام الشرقية إنبي في كأس مصر واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "بورتو.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، توقعات مباراة فاماليكاو ضد بورتو: سيتم اختبار أداء الفريق خارج أرضه واللي بعده، موعد مباراة فاماليكاو ضد بورتو اليوم والقنوات الناقلة في الدوري البرتغالي وآخر حاجة، تشكيلة مباراة فاماليكاو وبورتو في الدوري البرتغالي الممتاز يوم الاثنين واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "كأس مصر.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "كأس مصر",
+          "text": "بورتو.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "بورتو",
           "image": "trends/trend-2-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، تقديم موعد مباراة الزمالك وإنبى فى كأس مصر إلى الثالثة عصرًا",
-          "q": "تقديم موعد مباراة الزمالك وإنبى فى كأس مصر إلى الثالثة عصرًا",
+          "text": "بص يا صاحبي، توقعات مباراة فاماليكاو ضد بورتو: سيتم اختبار أداء الفريق خارج أرضه",
+          "q": "توقعات مباراة فاماليكاو ضد بورتو: سيتم اختبار أداء الفريق خا",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، محمد الجبالي يكشف أزمة تخص مباراة الزمالك في كأس مصر .. ويهاجم اتحاد الكرة",
-          "q": "محمد الجبالي يكشف أزمة تخص مباراة الزمالك في كأس مصر .. ويها",
+          "text": "واللي بعده، موعد مباراة فاماليكاو ضد بورتو اليوم والقنوات الناقلة في الدوري البرتغالي",
+          "q": "موعد مباراة فاماليكاو ضد بورتو اليوم والقنوات الناقلة في الد",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، تقديم موعد مباراة الزمالك أمام الشرقية إنبي في كأس مصر",
-          "q": "تقديم موعد مباراة الزمالك أمام الشرقية إنبي في كأس مصر",
+          "text": "وآخر حاجة، تشكيلة مباراة فاماليكاو وبورتو في الدوري البرتغالي الممتاز يوم الاثنين",
+          "q": "تشكيلة مباراة فاماليكاو وبورتو في الدوري البرتغالي الممتاز ي",
           "image": null
         },
         {
@@ -153,52 +137,52 @@
           "image": null
         }
       ],
-      "meta": "📌 كأس مصر 🔥 تريند مصر\n\n#تريند #التالت #النهارده #واسمع #الحكاية #صاحبي #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 بورتو 🔥 تريند مصر\n\n#بورتو #تريند #التالت #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-2.mp3",
       "images": [
         "trends/trend-2-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/%D8%B9%D9%85%D8%B1_%D9%85%D8%B1%D9%85%D9%88%D8%B4.jpg",
+          "src": "https://live.staticflickr.com/4082/4878305239_bb7fd3fed6_b.jpg",
           "license": "by-sa",
-          "creator": "crop: HazemGMoriginal: Fabrice.NGON"
+          "creator": "Hossam el-Hamalawy حسام الحملاوي"
         }
       ]
     },
     {
       "id": 3,
-      "title": "al-riyadh vs al hilal sfc standings",
+      "title": "صدام خليفة حفتر",
       "traffic": "1000+",
       "headlines": [
-        "Unmoved by criticism: Inzaghi takes aim at his doubters in his own way",
-        "Cristiano Ronaldo, Al Nassr to finish 2026 behind Al Hilal but can catch them on New Year’s Day",
-        "Fourth injury in two months: has Salem Al-Dawsari become Al-Hilal's new man of glass?"
+        "خليفة حفتر يتنحى من قيادة الجيش الليبي والبرلمان يكلّف ابنه صدام",
+        "ليبيا.. تسمية صدام حفتر قائدًا عامًا لـ\"الجيش الوطني\" خلفًا لوالده",
+        "البرلمان الليبي يصوت بالإجماع على تكليف الفريق صدام حفتر قائدا عاما للجيش"
       ],
-      "script": "al-riyadh vs al hilal sfc standings.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Unmoved by criticism: Inzaghi takes aim at his doubters in his own way واللي بعده، Cristiano Ronaldo, Al Nassr to finish 2026 behind Al Hilal but can catch them on New Ye... وآخر حاجة، Fourth injury in two months: has Salem Al-Dawsari become Al-Hilal's new man of glass? واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "صدام خليفة حفتر.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، خليفة حفتر يتنحى من قيادة الجيش الليبي والبرلمان يكلّف ابنه صدام واللي بعده، ليبيا.. تسمية صدام حفتر قائدًا عامًا لـ\"الجيش الوطني\" خلفًا لوالده وآخر حاجة، البرلمان الليبي يصوت بالإجماع على تكليف الفريق صدام حفتر قائدا عاما للجيش واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "al-riyadh vs al hilal sfc standings.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "al-riyadh vs al hilal sfc standings",
+          "text": "صدام خليفة حفتر.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "صدام خليفة حفتر",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Unmoved by criticism: Inzaghi takes aim at his doubters in his own way",
-          "q": "Unmoved by criticism: Inzaghi takes aim at his doubters in h",
+          "text": "بص يا صاحبي، خليفة حفتر يتنحى من قيادة الجيش الليبي والبرلمان يكلّف ابنه صدام",
+          "q": "خليفة حفتر يتنحى من قيادة الجيش الليبي والبرلمان يكلّف ابنه ",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Cristiano Ronaldo, Al Nassr to finish 2026 behind Al Hilal but can catch them on New Ye...",
-          "q": "Cristiano Ronaldo, Al Nassr to finish 2026 behind Al Hilal b",
+          "text": "واللي بعده، ليبيا.. تسمية صدام حفتر قائدًا عامًا لـ\"الجيش الوطني\" خلفًا لوالده",
+          "q": "ليبيا.. تسمية صدام حفتر قائدًا عامًا لـ\"الجيش الوطني\" خلفًا ",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Fourth injury in two months: has Salem Al-Dawsari become Al-Hilal's new man of glass?",
-          "q": "Fourth injury in two months: has Salem Al-Dawsari become Al-",
+          "text": "وآخر حاجة، البرلمان الليبي يصوت بالإجماع على تكليف الفريق صدام حفتر قائدا عاما للجيش",
+          "q": "البرلمان الليبي يصوت بالإجماع على تكليف الفريق صدام حفتر قائ",
           "image": null
         },
         {
@@ -208,44 +192,44 @@
           "image": null
         }
       ],
-      "meta": "📌 al-riyadh vs al hilal sfc standings 🔥 تريند مصر\n\n#alriyadh #hilal #standings #تريند #الرابع #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 صدام خليفة حفتر 🔥 تريند مصر\n\n#صدام #خليفة #حفتر #تريند #الرابع #النهارده #ترند #ريلز #اكسبلور #مصر",
       "voiceover": null,
       "images": [],
       "credits": []
     },
     {
       "id": 4,
-      "title": "al-ittihad vs al-shabab",
-      "traffic": "500+",
+      "title": "pl",
+      "traffic": "100+",
       "headlines": [
-        "Preview: Al Ittihad vs Al Shabab - prediction, team news, lineups",
-        "Fissing opens up on his Al-Ittihad future and reveals the biggest problem",
-        "Fissing Addresses Future and Attack Concerns Before Al-Shabab Clash"
+        "Wymagający QUIZ o jeziorach Polski. 10 pytań z geografii",
+        "QUIZ. Czwartkowy test z geografii. Odgadnij państwo po trzech skojarzeniach",
+        "93 proc. dorosłych Polaków nie robi 100 proc. Geografia. Europa i świat"
       ],
-      "script": "al-ittihad vs al-shabab.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Preview: Al Ittihad vs Al Shabab واللي بعده، Fissing opens up on his Al-Ittihad future and reveals the biggest problem وآخر حاجة، Fissing Addresses Future and Attack Concerns Before Al-Shabab Clash واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "pl.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Wymagający QUIZ o jeziorach Polski. 10 pytań z geografii واللي بعده، QUIZ. Czwartkowy test z geografii. Odgadnij państwo po trzech skojarzeniach وآخر حاجة، 93 proc. dorosłych Polaków nie robi 100 proc. Geografia. Europa i świat واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "al-ittihad vs al-shabab.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "al-ittihad vs al-shabab",
+          "text": "pl.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "pl",
+          "image": "trends/trend-4-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Wymagający QUIZ o jeziorach Polski. 10 pytań z geografii",
+          "q": "Wymagający QUIZ o jeziorach Polski. 10 pytań z geografii",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Preview: Al Ittihad vs Al Shabab",
-          "q": "Preview: Al Ittihad vs Al Shabab",
+          "text": "واللي بعده، QUIZ. Czwartkowy test z geografii. Odgadnij państwo po trzech skojarzeniach",
+          "q": "QUIZ. Czwartkowy test z geografii. Odgadnij państwo po trzec",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Fissing opens up on his Al-Ittihad future and reveals the biggest problem",
-          "q": "Fissing opens up on his Al-Ittihad future and reveals the bi",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Fissing Addresses Future and Attack Concerns Before Al-Shabab Clash",
-          "q": "Fissing Addresses Future and Attack Concerns Before Al-Shaba",
+          "text": "وآخر حاجة، 93 proc. dorosłych Polaków nie robi 100 proc. Geografia. Europa i świat",
+          "q": "93 proc. dorosłych Polaków nie robi 100 proc. Geografia. Eur",
           "image": null
         },
         {
@@ -255,10 +239,18 @@
           "image": null
         }
       ],
-      "meta": "📌 al-ittihad vs al-shabab 🔥 تريند مصر\n\n#alittihad #alshabab #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 pl 🔥 تريند مصر\n\n#تريند #الخامس #النهارده #واسمع #الحكاية #صاحبي #ترند #ريلز #اكسبلور #مصر",
       "voiceover": null,
-      "images": [],
-      "credits": []
+      "images": [
+        "trends/trend-4-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/2010-10-10-oderpruch-pl-by-RalfR-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
+        }
+      ]
     }
   ]
 }
