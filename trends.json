@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-22T18:47:54.618927+00:00",
+  "generated_at": "2026-12-23T00:57:21.378072+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "كندا",
+      "title": "harry potter",
       "traffic": "100+",
       "headlines": [
-        "كندا تدعو مواطنيها لتخزين النقود والخرائط الورقية تحسباً لهجمات سيبرانية",
-        "كندا: هجوم إلكترونى استهدف أنظمة ألبرتا الحكومية طال بيانات نحو 350 ألف شخص",
-        "لماذا تطلب الحكومات من مواطنيها تخزين الطعام والمياه والنقود؟"
+        "Inside the Sets of HBO’s Harry Potter and the Philosopher’s Stone",
+        "'Harry Potter' set secrets: How HBO spent millions to make Hogwarts, Diagon Alley and even Hedwig the owl feel more 'real' than ever",
+        "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’"
       ],
-      "script": "كندا.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، كندا تدعو مواطنيها لتخزين النقود والخرائط الورقية تحسباً لهجمات سيبرانية واللي بعده، كندا: هجوم إلكترونى استهدف أنظمة ألبرتا الحكومية طال بيانات نحو 350 ألف شخص وآخر حاجة، لماذا تطلب الحكومات من مواطنيها تخزين الطعام والمياه والنقود؟ واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "harry potter.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Inside the Sets of HBO’s Harry Potter and the Philosopher’s Stone واللي بعده، 'Harry Potter' set secrets: How HBO spent millions to make Hogwarts, Diagon Alley and e... وآخر حاجة، Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’ واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "كندا.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "كندا",
+          "text": "harry potter.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "harry potter",
           "image": "trends/trend-0-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، كندا تدعو مواطنيها لتخزين النقود والخرائط الورقية تحسباً لهجمات سيبرانية",
-          "q": "كندا تدعو مواطنيها لتخزين النقود والخرائط الورقية تحسباً لهج",
+          "text": "بص يا صاحبي، Inside the Sets of HBO’s Harry Potter and the Philosopher’s Stone",
+          "q": "Inside the Sets of HBO’s Harry Potter and the Philosopher’s ",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، كندا: هجوم إلكترونى استهدف أنظمة ألبرتا الحكومية طال بيانات نحو 350 ألف شخص",
-          "q": "كندا: هجوم إلكترونى استهدف أنظمة ألبرتا الحكومية طال بيانات ",
+          "text": "واللي بعده، 'Harry Potter' set secrets: How HBO spent millions to make Hogwarts, Diagon Alley and e...",
+          "q": "'Harry Potter' set secrets: How HBO spent millions to make H",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، لماذا تطلب الحكومات من مواطنيها تخزين الطعام والمياه والنقود؟",
-          "q": "لماذا تطلب الحكومات من مواطنيها تخزين الطعام والمياه والنقود",
+          "text": "وآخر حاجة، Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’",
+          "q": "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of",
           "image": null
         },
         {
@@ -43,52 +43,52 @@
           "image": null
         }
       ],
-      "meta": "📌 كندا 🔥 تريند مصر\n\n#كندا #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 harry potter 🔥 تريند مصر\n\n#harry #potter #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
       "images": [
         "trends/trend-0-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/4339/35493035454_ca2ca7abda_b.jpg",
-          "license": "by-nc-sa",
-          "creator": "Omar.Hafez"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Wizarding_World_of_Harry_Potter_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
         }
       ]
     },
     {
       "id": 1,
-      "title": "غزل المحلة ضد المقاولون",
-      "traffic": "2000+",
+      "title": "supercoppa italiana",
+      "traffic": "500+",
       "headlines": [
-        "تعرف على تشكيل غزل المحلة والمقاولون في الدوري الممتاز",
-        "المقاولون العرب يراهن على \"الخبرات\" وفرمان طلعت محرم",
-        "شادي حسين يقود هجوم المقاولون العرب أمام غزل المحلة في الدوري"
+        "La Supercoppa è della Lazio! Super Isaksen abbatte l'Inter, notte fonda per Chivu",
+        "Chivu: \"Voltiamo pagina e alziamo il livello\"",
+        "Zaccagni fa festa con i tifosi, Gattuso bacia tutti, Lotito show in campo: la gioia della Lazio è senza freni"
       ],
-      "script": "غزل المحلة ضد المقاولون.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، تعرف على تشكيل غزل المحلة والمقاولون في الدوري الممتاز واللي بعده، المقاولون العرب يراهن على \"الخبرات\" وفرمان طلعت محرم وآخر حاجة، شادي حسين يقود هجوم المقاولون العرب أمام غزل المحلة في الدوري واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "supercoppa italiana.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، La Supercoppa è della Lazio! Super Isaksen abbatte l'Inter, notte fonda per Chivu واللي بعده، Chivu: \"Voltiamo pagina e alziamo il livello\" وآخر حاجة، Zaccagni fa festa con i tifosi, Gattuso bacia tutti, Lotito show in campo: la gioia del... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "غزل المحلة ضد المقاولون.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "غزل المحلة ضد المقاولون",
+          "text": "supercoppa italiana.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "supercoppa italiana",
+          "image": "trends/trend-1-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، La Supercoppa è della Lazio! Super Isaksen abbatte l'Inter, notte fonda per Chivu",
+          "q": "La Supercoppa è della Lazio! Super Isaksen abbatte l'Inter, ",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، تعرف على تشكيل غزل المحلة والمقاولون في الدوري الممتاز",
-          "q": "تعرف على تشكيل غزل المحلة والمقاولون في الدوري الممتاز",
+          "text": "واللي بعده، Chivu: \"Voltiamo pagina e alziamo il livello\"",
+          "q": "Chivu: \"Voltiamo pagina e alziamo il livello\"",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، المقاولون العرب يراهن على \"الخبرات\" وفرمان طلعت محرم",
-          "q": "المقاولون العرب يراهن على \"الخبرات\" وفرمان طلعت محرم",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، شادي حسين يقود هجوم المقاولون العرب أمام غزل المحلة في الدوري",
-          "q": "شادي حسين يقود هجوم المقاولون العرب أمام غزل المحلة في الدور",
+          "text": "وآخر حاجة، Zaccagni fa festa con i tifosi, Gattuso bacia tutti, Lotito show in campo: la gioia del...",
+          "q": "Zaccagni fa festa con i tifosi, Gattuso bacia tutti, Lotito ",
           "image": null
         },
         {
@@ -98,99 +98,52 @@
           "image": null
         }
       ],
-      "meta": "📌 غزل المحلة ضد المقاولون 🔥 تريند مصر\n\n#المحلة #المقاولون #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [],
-      "credits": []
-    },
-    {
-      "id": 2,
-      "title": "كأس تركيا",
-      "traffic": "1000+",
-      "headlines": [
-        "بمشاركة مصطفى محمد.. كونيا سبور يحسم تأهله فى كأس تركيا",
-        "قونيا سبور يعبر إلى الدور الثالث بكأس تركيا بمشاركة مصطفى محمد",
-        "بمشاركة مصطفى محمد.. كونيا سبور يتأهل لثمن نهائي كأس تركيا"
-      ],
-      "script": "كأس تركيا.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، بمشاركة مصطفى محمد.. كونيا سبور يحسم تأهله فى كأس تركيا واللي بعده، قونيا سبور يعبر إلى الدور الثالث بكأس تركيا بمشاركة مصطفى محمد وآخر حاجة، بمشاركة مصطفى محمد.. كونيا سبور يتأهل لثمن نهائي كأس تركيا واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "كأس تركيا.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "كأس تركيا",
-          "image": "trends/trend-2-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، بمشاركة مصطفى محمد.. كونيا سبور يحسم تأهله فى كأس تركيا",
-          "q": "بمشاركة مصطفى محمد.. كونيا سبور يحسم تأهله فى كأس تركيا",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، قونيا سبور يعبر إلى الدور الثالث بكأس تركيا بمشاركة مصطفى محمد",
-          "q": "قونيا سبور يعبر إلى الدور الثالث بكأس تركيا بمشاركة مصطفى مح",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، بمشاركة مصطفى محمد.. كونيا سبور يتأهل لثمن نهائي كأس تركيا",
-          "q": "بمشاركة مصطفى محمد.. كونيا سبور يتأهل لثمن نهائي كأس تركيا",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 كأس تركيا 🔥 تريند مصر\n\n#تركيا #تريند #التالت #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 supercoppa italiana 🔥 تريند مصر\n\n#supercoppa #italiana #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": null,
       "images": [
-        "trends/trend-2-seg0.jpg"
+        "trends/trend-1-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/5529/10290315805_551905f4f1.jpg",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Supercoppa_italiana_di_calcio_a_5.png",
           "license": "by",
-          "creator": "D@LY3D"
+          "creator": "Ste81"
         }
       ]
     },
     {
-      "id": 3,
-      "title": "إل نينيو",
-      "traffic": "200+",
+      "id": 2,
+      "title": "عمرو قلاوة",
+      "traffic": "100+",
       "headlines": [
-        "«النينيو» تقترب من ذروتها.. يناير القادم موعد الحسم",
-        "الأمم المتحدة تتوقع بلوغ \"إل نينيو\" ذروتها في كانون الثاني/يناير",
-        "مدن تحت التهديد.. ظواهر مناخية تضع العالم أمام تحديات 2027"
+        "يلا كورة يكشف.. مطالب سيراميكا كليوباترا لرحيل عمرو قلاوة إلى الأهلي",
+        "خبر في الجول – الأهلي يقترب من ضم عمرو قلاوة",
+        "سيراميكا يكشف حقيقة مفاوضات الأهلى مع عمرو قلاوة في يناير"
       ],
-      "script": "إل نينيو.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، «النينيو» تقترب من ذروتها.. يناير القادم موعد الحسم واللي بعده، الأمم المتحدة تتوقع بلوغ \"إل نينيو\" ذروتها في كانون الثاني/يناير وآخر حاجة، مدن تحت التهديد.. ظواهر مناخية تضع العالم أمام تحديات 2027 واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "عمرو قلاوة.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، يلا كورة يكشف.. مطالب سيراميكا كليوباترا لرحيل عمرو قلاوة إلى الأهلي واللي بعده، خبر في الجول – الأهلي يقترب من ضم عمرو قلاوة وآخر حاجة، سيراميكا يكشف حقيقة مفاوضات الأهلى مع عمرو قلاوة في يناير واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "إل نينيو.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "إل نينيو",
+          "text": "عمرو قلاوة.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "عمرو قلاوة",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، «النينيو» تقترب من ذروتها.. يناير القادم موعد الحسم",
-          "q": "«النينيو» تقترب من ذروتها.. يناير القادم موعد الحسم",
+          "text": "بص يا صاحبي، يلا كورة يكشف.. مطالب سيراميكا كليوباترا لرحيل عمرو قلاوة إلى الأهلي",
+          "q": "يلا كورة يكشف.. مطالب سيراميكا كليوباترا لرحيل عمرو قلاوة إل",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، الأمم المتحدة تتوقع بلوغ \"إل نينيو\" ذروتها في كانون الثاني/يناير",
-          "q": "الأمم المتحدة تتوقع بلوغ \"إل نينيو\" ذروتها في كانون الثاني/ي",
+          "text": "واللي بعده، خبر في الجول – الأهلي يقترب من ضم عمرو قلاوة",
+          "q": "خبر في الجول – الأهلي يقترب من ضم عمرو قلاوة",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، مدن تحت التهديد.. ظواهر مناخية تضع العالم أمام تحديات 2027",
-          "q": "مدن تحت التهديد.. ظواهر مناخية تضع العالم أمام تحديات 2027",
+          "text": "وآخر حاجة، سيراميكا يكشف حقيقة مفاوضات الأهلى مع عمرو قلاوة في يناير",
+          "q": "سيراميكا يكشف حقيقة مفاوضات الأهلى مع عمرو قلاوة في يناير",
           "image": null
         },
         {
@@ -200,44 +153,91 @@
           "image": null
         }
       ],
-      "meta": "📌 إل نينيو 🔥 تريند مصر\n\n#نينيو #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-3.mp3",
+      "meta": "📌 عمرو قلاوة 🔥 تريند مصر\n\n#عمرو #قلاوة #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-2.mp3",
+      "images": [],
+      "credits": []
+    },
+    {
+      "id": 3,
+      "title": "بلوزداد ضد شبيبة القبائل",
+      "traffic": "100+",
+      "headlines": [
+        "التعادل يحسم القمة بين الشباب والشبيبة",
+        "\"السياربي\" و\"الجياسكا\" في قمة نارية",
+        "شباب بلوزداد-شبيبة القبائل: قمة واعدة برهانات كبيرة"
+      ],
+      "script": "بلوزداد ضد شبيبة القبائل.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، التعادل يحسم القمة بين الشباب والشبيبة واللي بعده، \"السياربي\" و\"الجياسكا\" في قمة نارية وآخر حاجة، شباب بلوزداد-شبيبة القبائل: قمة واعدة برهانات كبيرة واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "بلوزداد ضد شبيبة القبائل.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "بلوزداد ضد شبيبة القبائل",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، التعادل يحسم القمة بين الشباب والشبيبة",
+          "q": "التعادل يحسم القمة بين الشباب والشبيبة",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، \"السياربي\" و\"الجياسكا\" في قمة نارية",
+          "q": "\"السياربي\" و\"الجياسكا\" في قمة نارية",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، شباب بلوزداد-شبيبة القبائل: قمة واعدة برهانات كبيرة",
+          "q": "شباب بلوزداد-شبيبة القبائل: قمة واعدة برهانات كبيرة",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 بلوزداد ضد شبيبة القبائل 🔥 تريند مصر\n\n#بلوزداد #شبيبة #القبائل #تريند #الرابع #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
       "images": [],
       "credits": []
     },
     {
       "id": 4,
-      "title": "ramses ii",
+      "title": "kuwait",
       "traffic": "200+",
       "headlines": [
-        "Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saqqara - Tourism - Egypt",
-        "Archaeologists uncover tomb linked to family of Egyptian pharaoh Ramses II",
-        "Egypt discovers burial complex linked to family of King Ramses II"
+        "Kuwait intercepts missile attack as Iran's Guards say targeted US Patriot system - Region - World",
+        "GCC Secretary-General Condemns Repeated Iranian Attacks on Kuwait",
+        "Kuwait Intercepts Incoming Missiles and Drones as Local Media Report Launches From Iran Toward US Bases"
       ],
-      "script": "ramses ii.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saqqara واللي بعده، Archaeologists uncover tomb linked to family of Egyptian pharaoh Ramses II وآخر حاجة، Egypt discovers burial complex linked to family of King Ramses II واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "kuwait.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Kuwait intercepts missile attack as Iran's Guards say targeted US Patriot system واللي بعده، GCC Secretary-General Condemns Repeated Iranian Attacks on Kuwait وآخر حاجة، Kuwait Intercepts Incoming Missiles and Drones as Local Media Report Launches From Iran... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "ramses ii.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "ramses ii",
+          "text": "kuwait.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "kuwait",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saqqara",
-          "q": "Egypt unearths three sarcophagi linked to Ramses II’s son, w",
+          "text": "بص يا صاحبي، Kuwait intercepts missile attack as Iran's Guards say targeted US Patriot system",
+          "q": "Kuwait intercepts missile attack as Iran's Guards say target",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Archaeologists uncover tomb linked to family of Egyptian pharaoh Ramses II",
-          "q": "Archaeologists uncover tomb linked to family of Egyptian pha",
+          "text": "واللي بعده، GCC Secretary-General Condemns Repeated Iranian Attacks on Kuwait",
+          "q": "GCC Secretary-General Condemns Repeated Iranian Attacks on K",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Egypt discovers burial complex linked to family of King Ramses II",
-          "q": "Egypt discovers burial complex linked to family of King Rams",
+          "text": "وآخر حاجة، Kuwait Intercepts Incoming Missiles and Drones as Local Media Report Launches From Iran...",
+          "q": "Kuwait Intercepts Incoming Missiles and Drones as Local Medi",
           "image": null
         },
         {
@@ -247,8 +247,8 @@
           "image": null
         }
       ],
-      "meta": "📌 ramses ii 🔥 تريند مصر\n\n#ramses #تريند #الخامس #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
+      "meta": "📌 kuwait 🔥 تريند مصر\n\n#kuwait #تريند #الخامس #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-4.mp3",
       "images": [],
       "credits": []
     }
