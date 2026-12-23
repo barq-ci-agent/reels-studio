@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-23T00:57:21.378072+00:00",
+  "generated_at": "2026-12-23T13:33:44.507937+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "harry potter",
-      "traffic": "100+",
+      "title": "رسوم مغادرة مطار القاهرة",
+      "traffic": "10000+",
       "headlines": [
-        "Inside the Sets of HBO’s Harry Potter and the Philosopher’s Stone",
-        "'Harry Potter' set secrets: How HBO spent millions to make Hogwarts, Diagon Alley and even Hedwig the owl feel more 'real' than ever",
-        "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’"
+        "30 دولاراً لمغادري مطار القاهرة.. ما حقيقة الزيادة الجديدة في مصر؟",
+        "حقيقة رفع رسوم مغادرة مطار القاهرة إلى 30 دولاراً في 2027",
+        "بيان لوزارة الطيران حول زيادة خدمة الراكب المغادر مطار القاهرة لـ 30 دولارا"
       ],
-      "script": "harry potter.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Inside the Sets of HBO’s Harry Potter and the Philosopher’s Stone واللي بعده، 'Harry Potter' set secrets: How HBO spent millions to make Hogwarts, Diagon Alley and e... وآخر حاجة، Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’ واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "رسوم مغادرة مطار القاهرة.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، 30 دولاراً لمغادري مطار القاهرة.. ما حقيقة الزيادة الجديدة في مصر؟ واللي بعده، حقيقة رفع رسوم مغادرة مطار القاهرة إلى 30 دولاراً في 2027 وآخر حاجة، بيان لوزارة الطيران حول زيادة خدمة الراكب المغادر مطار القاهرة لـ 30 دولارا واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "harry potter.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "harry potter",
-          "image": "trends/trend-0-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Inside the Sets of HBO’s Harry Potter and the Philosopher’s Stone",
-          "q": "Inside the Sets of HBO’s Harry Potter and the Philosopher’s ",
+          "text": "رسوم مغادرة مطار القاهرة.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "رسوم مغادرة مطار القاهرة",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، 'Harry Potter' set secrets: How HBO spent millions to make Hogwarts, Diagon Alley and e...",
-          "q": "'Harry Potter' set secrets: How HBO spent millions to make H",
+          "text": "بص يا صاحبي، 30 دولاراً لمغادري مطار القاهرة.. ما حقيقة الزيادة الجديدة في مصر؟",
+          "q": "30 دولاراً لمغادري مطار القاهرة.. ما حقيقة الزيادة الجديدة ف",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’",
-          "q": "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of",
+          "text": "واللي بعده، حقيقة رفع رسوم مغادرة مطار القاهرة إلى 30 دولاراً في 2027",
+          "q": "حقيقة رفع رسوم مغادرة مطار القاهرة إلى 30 دولاراً في 2027",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، بيان لوزارة الطيران حول زيادة خدمة الراكب المغادر مطار القاهرة لـ 30 دولارا",
+          "q": "بيان لوزارة الطيران حول زيادة خدمة الراكب المغادر مطار القاه",
           "image": null
         },
         {
@@ -43,52 +43,44 @@
           "image": null
         }
       ],
-      "meta": "📌 harry potter 🔥 تريند مصر\n\n#harry #potter #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 رسوم مغادرة مطار القاهرة 🔥 تريند مصر\n\n#رسوم #مغادرة #مطار #القاهرة #تريند #الأول #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
-      "images": [
-        "trends/trend-0-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Wizarding_World_of_Harry_Potter_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
-        }
-      ]
+      "images": [],
+      "credits": []
     },
     {
       "id": 1,
-      "title": "supercoppa italiana",
+      "title": "الطريق الدائري",
       "traffic": "500+",
       "headlines": [
-        "La Supercoppa è della Lazio! Super Isaksen abbatte l'Inter, notte fonda per Chivu",
-        "Chivu: \"Voltiamo pagina e alziamo il livello\"",
-        "Zaccagni fa festa con i tifosi, Gattuso bacia tutti, Lotito show in campo: la gioia della Lazio è senza freni"
+        "التنمية المحلية: الإنترلوك يخفض تكلفة رصف الشوارع الداخلية بالقرى والمدن 35%",
+        "«نقل النواب» تعقد اجتماعًا لمتابعة إجراءات صرف التعويضات والتبرعات لأسر الضحايا والمصابين في «حادث الوراق»",
+        "الطرق تحت مجهر البرلمان مجددًا"
       ],
-      "script": "supercoppa italiana.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، La Supercoppa è della Lazio! Super Isaksen abbatte l'Inter, notte fonda per Chivu واللي بعده، Chivu: \"Voltiamo pagina e alziamo il livello\" وآخر حاجة، Zaccagni fa festa con i tifosi, Gattuso bacia tutti, Lotito show in campo: la gioia del... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "الطريق الدائري.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، التنمية المحلية: الإنترلوك يخفض تكلفة رصف الشوارع الداخلية بالقرى والمدن 35% واللي بعده، «نقل النواب» تعقد اجتماعًا لمتابعة إجراءات صرف التعويضات والتبرعات لأسر الضحايا والمصاب... وآخر حاجة، الطرق تحت مجهر البرلمان مجددًا واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "supercoppa italiana.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "supercoppa italiana",
+          "text": "الطريق الدائري.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "الطريق الدائري",
           "image": "trends/trend-1-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، La Supercoppa è della Lazio! Super Isaksen abbatte l'Inter, notte fonda per Chivu",
-          "q": "La Supercoppa è della Lazio! Super Isaksen abbatte l'Inter, ",
+          "text": "بص يا صاحبي، التنمية المحلية: الإنترلوك يخفض تكلفة رصف الشوارع الداخلية بالقرى والمدن 35%",
+          "q": "التنمية المحلية: الإنترلوك يخفض تكلفة رصف الشوارع الداخلية ب",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Chivu: \"Voltiamo pagina e alziamo il livello\"",
-          "q": "Chivu: \"Voltiamo pagina e alziamo il livello\"",
+          "text": "واللي بعده، «نقل النواب» تعقد اجتماعًا لمتابعة إجراءات صرف التعويضات والتبرعات لأسر الضحايا والمصاب...",
+          "q": "«نقل النواب» تعقد اجتماعًا لمتابعة إجراءات صرف التعويضات وال",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Zaccagni fa festa con i tifosi, Gattuso bacia tutti, Lotito show in campo: la gioia del...",
-          "q": "Zaccagni fa festa con i tifosi, Gattuso bacia tutti, Lotito ",
+          "text": "وآخر حاجة، الطرق تحت مجهر البرلمان مجددًا",
+          "q": "الطرق تحت مجهر البرلمان مجددًا",
           "image": null
         },
         {
@@ -98,52 +90,52 @@
           "image": null
         }
       ],
-      "meta": "📌 supercoppa italiana 🔥 تريند مصر\n\n#supercoppa #italiana #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 الطريق الدائري 🔥 تريند مصر\n\n#الطريق #الدائري #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": null,
       "images": [
         "trends/trend-1-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Supercoppa_italiana_di_calcio_a_5.png",
+          "src": "https://live.staticflickr.com/5506/9431845146_c0de32d502.jpg",
           "license": "by",
-          "creator": "Ste81"
+          "creator": "Tark Siala"
         }
       ]
     },
     {
       "id": 2,
-      "title": "عمرو قلاوة",
-      "traffic": "100+",
+      "title": "بوابة الوظائف الحكومية",
+      "traffic": "1000+",
       "headlines": [
-        "يلا كورة يكشف.. مطالب سيراميكا كليوباترا لرحيل عمرو قلاوة إلى الأهلي",
-        "خبر في الجول – الأهلي يقترب من ضم عمرو قلاوة",
-        "سيراميكا يكشف حقيقة مفاوضات الأهلى مع عمرو قلاوة في يناير"
+        "خطوات التقديم والاستعلام عبر المنصة الوطنية للتأهيل والتوظيف الحكومي",
+        "التنظيم والإدارة يتيح الاستعلام عن مواعيد الاختبارات لشغل وظائف بوزارة النقل",
+        "منصة جديدة للتوظيف الحكومى"
       ],
-      "script": "عمرو قلاوة.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، يلا كورة يكشف.. مطالب سيراميكا كليوباترا لرحيل عمرو قلاوة إلى الأهلي واللي بعده، خبر في الجول – الأهلي يقترب من ضم عمرو قلاوة وآخر حاجة، سيراميكا يكشف حقيقة مفاوضات الأهلى مع عمرو قلاوة في يناير واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "بوابة الوظائف الحكومية.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، خطوات التقديم والاستعلام عبر المنصة الوطنية للتأهيل والتوظيف الحكومي واللي بعده، التنظيم والإدارة يتيح الاستعلام عن مواعيد الاختبارات لشغل وظائف بوزارة النقل وآخر حاجة، منصة جديدة للتوظيف الحكومى واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "عمرو قلاوة.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "عمرو قلاوة",
+          "text": "بوابة الوظائف الحكومية.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "بوابة الوظائف الحكومية",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، يلا كورة يكشف.. مطالب سيراميكا كليوباترا لرحيل عمرو قلاوة إلى الأهلي",
-          "q": "يلا كورة يكشف.. مطالب سيراميكا كليوباترا لرحيل عمرو قلاوة إل",
+          "text": "بص يا صاحبي، خطوات التقديم والاستعلام عبر المنصة الوطنية للتأهيل والتوظيف الحكومي",
+          "q": "خطوات التقديم والاستعلام عبر المنصة الوطنية للتأهيل والتوظيف",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، خبر في الجول – الأهلي يقترب من ضم عمرو قلاوة",
-          "q": "خبر في الجول – الأهلي يقترب من ضم عمرو قلاوة",
+          "text": "واللي بعده، التنظيم والإدارة يتيح الاستعلام عن مواعيد الاختبارات لشغل وظائف بوزارة النقل",
+          "q": "التنظيم والإدارة يتيح الاستعلام عن مواعيد الاختبارات لشغل وظ",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، سيراميكا يكشف حقيقة مفاوضات الأهلى مع عمرو قلاوة في يناير",
-          "q": "سيراميكا يكشف حقيقة مفاوضات الأهلى مع عمرو قلاوة في يناير",
+          "text": "وآخر حاجة، منصة جديدة للتوظيف الحكومى",
+          "q": "منصة جديدة للتوظيف الحكومى",
           "image": null
         },
         {
@@ -153,91 +145,44 @@
           "image": null
         }
       ],
-      "meta": "📌 عمرو قلاوة 🔥 تريند مصر\n\n#عمرو #قلاوة #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-2.mp3",
-      "images": [],
-      "credits": []
-    },
-    {
-      "id": 3,
-      "title": "بلوزداد ضد شبيبة القبائل",
-      "traffic": "100+",
-      "headlines": [
-        "التعادل يحسم القمة بين الشباب والشبيبة",
-        "\"السياربي\" و\"الجياسكا\" في قمة نارية",
-        "شباب بلوزداد-شبيبة القبائل: قمة واعدة برهانات كبيرة"
-      ],
-      "script": "بلوزداد ضد شبيبة القبائل.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، التعادل يحسم القمة بين الشباب والشبيبة واللي بعده، \"السياربي\" و\"الجياسكا\" في قمة نارية وآخر حاجة، شباب بلوزداد-شبيبة القبائل: قمة واعدة برهانات كبيرة واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "بلوزداد ضد شبيبة القبائل.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "بلوزداد ضد شبيبة القبائل",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، التعادل يحسم القمة بين الشباب والشبيبة",
-          "q": "التعادل يحسم القمة بين الشباب والشبيبة",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، \"السياربي\" و\"الجياسكا\" في قمة نارية",
-          "q": "\"السياربي\" و\"الجياسكا\" في قمة نارية",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، شباب بلوزداد-شبيبة القبائل: قمة واعدة برهانات كبيرة",
-          "q": "شباب بلوزداد-شبيبة القبائل: قمة واعدة برهانات كبيرة",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 بلوزداد ضد شبيبة القبائل 🔥 تريند مصر\n\n#بلوزداد #شبيبة #القبائل #تريند #الرابع #النهارده #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 بوابة الوظائف الحكومية 🔥 تريند مصر\n\n#بوابة #الوظائف #الحكومية #تريند #التالت #النهارده #ترند #ريلز #اكسبلور #مصر",
       "voiceover": null,
       "images": [],
       "credits": []
     },
     {
-      "id": 4,
-      "title": "kuwait",
+      "id": 3,
+      "title": "وزير المالية",
       "traffic": "200+",
       "headlines": [
-        "Kuwait intercepts missile attack as Iran's Guards say targeted US Patriot system - Region - World",
-        "GCC Secretary-General Condemns Repeated Iranian Attacks on Kuwait",
-        "Kuwait Intercepts Incoming Missiles and Drones as Local Media Report Launches From Iran Toward US Bases"
+        "التسهيلات الضريبية.. «بتطلع قماش»",
+        "وزير المالية: 250 ألف مواطن انضموا للنظام الضريبى المبسط",
+        "مصر.. 2.8 تريليون جنيه حصيلة ضريبية في 2025-2026 دون فرض أعباء جديدة"
       ],
-      "script": "kuwait.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Kuwait intercepts missile attack as Iran's Guards say targeted US Patriot system واللي بعده، GCC Secretary-General Condemns Repeated Iranian Attacks on Kuwait وآخر حاجة، Kuwait Intercepts Incoming Missiles and Drones as Local Media Report Launches From Iran... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "وزير المالية.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، التسهيلات الضريبية.. «بتطلع قماش» واللي بعده، وزير المالية: 250 ألف مواطن انضموا للنظام الضريبى المبسط وآخر حاجة، مصر.. 2.8 تريليون جنيه حصيلة ضريبية في 2025-2026 دون فرض أعباء جديدة واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "kuwait.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "kuwait",
+          "text": "وزير المالية.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "وزير المالية",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Kuwait intercepts missile attack as Iran's Guards say targeted US Patriot system",
-          "q": "Kuwait intercepts missile attack as Iran's Guards say target",
+          "text": "بص يا صاحبي، التسهيلات الضريبية.. «بتطلع قماش»",
+          "q": "التسهيلات الضريبية.. «بتطلع قماش»",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، GCC Secretary-General Condemns Repeated Iranian Attacks on Kuwait",
-          "q": "GCC Secretary-General Condemns Repeated Iranian Attacks on K",
+          "text": "واللي بعده، وزير المالية: 250 ألف مواطن انضموا للنظام الضريبى المبسط",
+          "q": "وزير المالية: 250 ألف مواطن انضموا للنظام الضريبى المبسط",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Kuwait Intercepts Incoming Missiles and Drones as Local Media Report Launches From Iran...",
-          "q": "Kuwait Intercepts Incoming Missiles and Drones as Local Medi",
+          "text": "وآخر حاجة، مصر.. 2.8 تريليون جنيه حصيلة ضريبية في 2025-2026 دون فرض أعباء جديدة",
+          "q": "مصر.. 2.8 تريليون جنيه حصيلة ضريبية في 2025-2026 دون فرض أعب",
           "image": null
         },
         {
@@ -247,7 +192,54 @@
           "image": null
         }
       ],
-      "meta": "📌 kuwait 🔥 تريند مصر\n\n#kuwait #تريند #الخامس #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 وزير المالية 🔥 تريند مصر\n\n#وزير #المالية #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-3.mp3",
+      "images": [],
+      "credits": []
+    },
+    {
+      "id": 4,
+      "title": "travel visa",
+      "traffic": "200+",
+      "headlines": [
+        "Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat's visa",
+        "Secretary Rubio’s Call with Brazilian Foreign Minister Vieira",
+        "US and Brazil recognize each other’s ambassadors, easing recent tensions"
+      ],
+      "script": "travel visa.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat's visa واللي بعده، Secretary Rubio’s Call with Brazilian Foreign Minister Vieira وآخر حاجة، US and Brazil recognize each other’s ambassadors, easing recent tensions واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "travel visa.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "travel visa",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat's visa",
+          "q": "Brazil to grant approval for ​US ambassador, US to restore B",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، Secretary Rubio’s Call with Brazilian Foreign Minister Vieira",
+          "q": "Secretary Rubio’s Call with Brazilian Foreign Minister Vieir",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، US and Brazil recognize each other’s ambassadors, easing recent tensions",
+          "q": "US and Brazil recognize each other’s ambassadors, easing rec",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 travel visa 🔥 تريند مصر\n\n#travel #visa #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-4.mp3",
       "images": [],
       "credits": []
