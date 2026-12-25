@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-25T13:30:27.061954+00:00",
+  "generated_at": "2026-12-25T22:43:43.790378+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "مرض",
-      "traffic": "200+",
+      "title": "lakers vs 76ers",
+      "traffic": "100+",
       "headlines": [
-        "بالمجان.. قافلة طبية متخصصة في أمراض العيون لمكافحة مسببات العمى وضعف الإبصار بدمياط",
-        "إطلاق فعاليات مبادرة «لأهلنا» بمركز شباب المحمدية بدمياط|صور",
-        "البنك الزراعي المصري ومؤسسة مرفت سلطان يطلقان قافلة طبية لمكافحة أمراض العيون بدمياط"
+        "Visualizing the Game: LeBron James' historic Christmas Day numbers",
+        "Checking in on 2 former Sixers before Lakers matchup",
+        "76ers vs. Lakers picks, odds, prediction, NBA Christmas Day: Use Kalshi promo code CBSSPORTS55 for $55 bonus"
       ],
-      "script": "مرض.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، بالمجان.. قافلة طبية متخصصة في أمراض العيون لمكافحة مسببات العمى وضعف الإبصار بدمياط واللي بعده، إطلاق فعاليات مبادرة «لأهلنا» بمركز شباب المحمدية بدمياط|صور وآخر حاجة، البنك الزراعي المصري ومؤسسة مرفت سلطان يطلقان قافلة طبية لمكافحة أمراض العيون بدمياط واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "lakers vs 76ers.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Visualizing the Game: LeBron James' historic Christmas Day numbers واللي بعده، Checking in on 2 former Sixers before Lakers matchup وآخر حاجة، 76ers vs. Lakers picks, odds, prediction, NBA Christmas Day: Use Kalshi promo code CBSS... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "مرض.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "مرض",
-          "image": "trends/trend-0-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، بالمجان.. قافلة طبية متخصصة في أمراض العيون لمكافحة مسببات العمى وضعف الإبصار بدمياط",
-          "q": "بالمجان.. قافلة طبية متخصصة في أمراض العيون لمكافحة مسببات ا",
+          "text": "lakers vs 76ers.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "lakers vs 76ers",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، إطلاق فعاليات مبادرة «لأهلنا» بمركز شباب المحمدية بدمياط|صور",
-          "q": "إطلاق فعاليات مبادرة «لأهلنا» بمركز شباب المحمدية بدمياط|صور",
+          "text": "بص يا صاحبي، Visualizing the Game: LeBron James' historic Christmas Day numbers",
+          "q": "Visualizing the Game: LeBron James' historic Christmas Day n",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، البنك الزراعي المصري ومؤسسة مرفت سلطان يطلقان قافلة طبية لمكافحة أمراض العيون بدمياط",
-          "q": "البنك الزراعي المصري ومؤسسة مرفت سلطان يطلقان قافلة طبية لمك",
+          "text": "واللي بعده، Checking in on 2 former Sixers before Lakers matchup",
+          "q": "Checking in on 2 former Sixers before Lakers matchup",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، 76ers vs. Lakers picks, odds, prediction, NBA Christmas Day: Use Kalshi promo code CBSS...",
+          "q": "76ers vs. Lakers picks, odds, prediction, NBA Christmas Day:",
           "image": null
         },
         {
@@ -43,52 +43,44 @@
           "image": null
         }
       ],
-      "meta": "📌 مرض 🔥 تريند مصر\n\n#تريند #الأول #النهارده #واسمع #الحكاية #صاحبي #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 lakers vs 76ers 🔥 تريند مصر\n\n#lakers #76ers #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": null,
-      "images": [
-        "trends/trend-0-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%D9%85%D8%B1%D8%B6_%D8%A8%D9%8A%D8%B1%D9%88%D9%86%D9%8A.jpg",
-          "license": "by-sa",
-          "creator": "F.A"
-        }
-      ]
+      "images": [],
+      "credits": []
     },
     {
       "id": 1,
-      "title": "هلال رمضان",
-      "traffic": "500+",
+      "title": "أسوان",
+      "traffic": "100+",
       "headlines": [
-        "فلنبدأ بالتحضيرات.. موعد بدء شهر رمضان وأول أيام عيد الفطر",
-        "إمساكية شهر رمضان المعظم لعام 1448 هجريا الموافق 2027 ميلاديا.. إنفوجراف",
-        "موعد بداية شهر رمضان 2027 في مصر.. أول أيام الصيام فلكيًا وموعد استطلاع الهلال"
+        "مواعيد قطارات القاهرة - الإسكندرية والعكس اليوم الجمعة 25/ 12/ 2026",
+        "تأخير دقائق ببعض المناطق للتهدئة.. حركة قطارات الصعيد اليوم الجمعة 25 ديسمبر 2026 في المنيا",
+        "مواعيد القطارات اليوم من الأسكندرية إلى القاهرة وأسعار التذاكر الجمعة 25/12/2026"
       ],
-      "script": "هلال رمضان.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، فلنبدأ بالتحضيرات.. موعد بدء شهر رمضان وأول أيام عيد الفطر واللي بعده، إمساكية شهر رمضان المعظم لعام 1448 هجريا الموافق 2027 ميلاديا.. إنفوجراف وآخر حاجة، موعد بداية شهر رمضان 2027 في مصر.. أول أيام الصيام فلكيًا وموعد استطلاع الهلال واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "أسوان.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، مواعيد قطارات القاهرة واللي بعده، تأخير دقائق ببعض المناطق للتهدئة.. حركة قطارات الصعيد اليوم الجمعة 25 ديسمبر 2026 في ال... وآخر حاجة، مواعيد القطارات اليوم من الأسكندرية إلى القاهرة وأسعار التذاكر الجمعة 25/12/2026 واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "هلال رمضان.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "هلال رمضان",
+          "text": "أسوان.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "أسوان",
           "image": "trends/trend-1-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، فلنبدأ بالتحضيرات.. موعد بدء شهر رمضان وأول أيام عيد الفطر",
-          "q": "فلنبدأ بالتحضيرات.. موعد بدء شهر رمضان وأول أيام عيد الفطر",
+          "text": "بص يا صاحبي، مواعيد قطارات القاهرة",
+          "q": "مواعيد قطارات القاهرة",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، إمساكية شهر رمضان المعظم لعام 1448 هجريا الموافق 2027 ميلاديا.. إنفوجراف",
-          "q": "إمساكية شهر رمضان المعظم لعام 1448 هجريا الموافق 2027 ميلادي",
+          "text": "واللي بعده، تأخير دقائق ببعض المناطق للتهدئة.. حركة قطارات الصعيد اليوم الجمعة 25 ديسمبر 2026 في ال...",
+          "q": "تأخير دقائق ببعض المناطق للتهدئة.. حركة قطارات الصعيد اليوم ",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، موعد بداية شهر رمضان 2027 في مصر.. أول أيام الصيام فلكيًا وموعد استطلاع الهلال",
-          "q": "موعد بداية شهر رمضان 2027 في مصر.. أول أيام الصيام فلكيًا وم",
+          "text": "وآخر حاجة، مواعيد القطارات اليوم من الأسكندرية إلى القاهرة وأسعار التذاكر الجمعة 25/12/2026",
+          "q": "مواعيد القطارات اليوم من الأسكندرية إلى القاهرة وأسعار التذا",
           "image": null
         },
         {
@@ -98,52 +90,52 @@
           "image": null
         }
       ],
-      "meta": "📌 هلال رمضان 🔥 تريند مصر\n\n#هلال #رمضان #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-1.mp3",
+      "meta": "📌 أسوان 🔥 تريند مصر\n\n#أسوان #تريند #التاني #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
       "images": [
         "trends/trend-1-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/%D9%87%D9%84%D8%A7%D9%84_%D8%B1%D9%85%D8%B6%D8%A7%D9%86_%28cropped%29.jpg",
-          "license": "by-sa",
-          "creator": "Mona Maher"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Art_on_Nubian_house%2C_Nagaa_Suhayl_Gharb%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
         }
       ]
     },
     {
       "id": 2,
-      "title": "طارق الأمير",
+      "title": "hamza abdelkarim",
       "traffic": "200+",
       "headlines": [
-        "ذكرى رحيل طارق الأمير.. مؤلف أشهر الأفلام الكوميدية الذي خطف الأنظار بأدواره الثانوية أمام أحمد حلمي",
-        "لمياء الأمير عن شقيقها الراحل: وفاته سببتلي صدمة نفسية لم أتعافى منها",
-        "«بطل الظل» وصانع البهجة.. حكاية طارق الأمير في ذكرى رحيله الأولى"
+        "Barça : une polémique éclate en Égypte autour de l’avenir de Hamza Abdelkarim",
+        "À la croisée des chemins : l'incertitude plane sur l'avenir de Hamza Abdelkarim",
+        "Transferts : l'OL se fait doubler par l'Ajax pour Hamza Abdelkarim (FC Barcelone)"
       ],
-      "script": "طارق الأمير.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، ذكرى رحيل طارق الأمير.. مؤلف أشهر الأفلام الكوميدية الذي خطف الأنظار بأدواره الثانوية أ... واللي بعده، لمياء الأمير عن شقيقها الراحل: وفاته سببتلي صدمة نفسية لم أتعافى منها وآخر حاجة، «بطل الظل» وصانع البهجة.. حكاية طارق الأمير في ذكرى رحيله الأولى واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "hamza abdelkarim.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Barça : une polémique éclate en Égypte autour de l’avenir de Hamza Abdelkarim واللي بعده، À la croisée des chemins : l'incertitude plane sur l'avenir de Hamza Abdelkarim وآخر حاجة، Transferts : l'OL se fait doubler par l'Ajax pour Hamza Abdelkarim (FC Barcelone) واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "طارق الأمير.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "طارق الأمير",
-          "image": "trends/trend-2-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، ذكرى رحيل طارق الأمير.. مؤلف أشهر الأفلام الكوميدية الذي خطف الأنظار بأدواره الثانوية أ...",
-          "q": "ذكرى رحيل طارق الأمير.. مؤلف أشهر الأفلام الكوميدية الذي خطف",
+          "text": "hamza abdelkarim.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "hamza abdelkarim",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، لمياء الأمير عن شقيقها الراحل: وفاته سببتلي صدمة نفسية لم أتعافى منها",
-          "q": "لمياء الأمير عن شقيقها الراحل: وفاته سببتلي صدمة نفسية لم أت",
+          "text": "بص يا صاحبي، Barça : une polémique éclate en Égypte autour de l’avenir de Hamza Abdelkarim",
+          "q": "Barça : une polémique éclate en Égypte autour de l’avenir de",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، «بطل الظل» وصانع البهجة.. حكاية طارق الأمير في ذكرى رحيله الأولى",
-          "q": "«بطل الظل» وصانع البهجة.. حكاية طارق الأمير في ذكرى رحيله ال",
+          "text": "واللي بعده، À la croisée des chemins : l'incertitude plane sur l'avenir de Hamza Abdelkarim",
+          "q": "À la croisée des chemins : l'incertitude plane sur l'avenir ",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Transferts : l'OL se fait doubler par l'Ajax pour Hamza Abdelkarim (FC Barcelone)",
+          "q": "Transferts : l'OL se fait doubler par l'Ajax pour Hamza Abde",
           "image": null
         },
         {
@@ -153,52 +145,44 @@
           "image": null
         }
       ],
-      "meta": "📌 طارق الأمير 🔥 تريند مصر\n\n#طارق #الأمير #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 hamza abdelkarim 🔥 تريند مصر\n\n#hamza #abdelkarim #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": null,
-      "images": [
-        "trends/trend-2-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/%D8%AD%D9%81%D9%84_%D8%AA%D9%83%D8%B1%D9%8A%D9%85_%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B2%D9%8A%D9%86_%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D8%AE%D8%A7%D9%84%D8%AF_%D8%A8%D9%86_%D9%81%D9%8A%D8%B5%D9%84_%D8%A8%D9%86_%D8%AA%D8%B1%D9%83%D9%8A_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF_2015-2016%D9%85_%224%22.JPG",
-          "license": "by-sa",
-          "creator": "Bassam Al-aryan"
-        }
-      ]
+      "images": [],
+      "credits": []
     },
     {
       "id": 3,
-      "title": "الذهب",
-      "traffic": "1000+",
+      "title": "knicks vs spurs",
+      "traffic": "100+",
       "headlines": [
-        "بعد خسائر الخميس.. كم سجل عيار 21 والجنيه الذهب بعد موجة التراجع الأخيرة؟",
-        "«سبيكة الذهب بكام النهارده؟».. أسعار سبائك الذهب اليوم الجمعة 25-12-2026",
-        "سعر الذهب اليوم الجمعة 25-12-2026 في مصر صباحًا"
+        "Spurs hold off Knicks to win NBA Finals rematch",
+        "Wemby says he needs to be 'careful' after hurting his ankle during Spurs win",
+        "The San Antonio Spurs held off New York's fourth-quarter surge"
       ],
-      "script": "الذهب.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، بعد خسائر الخميس.. كم سجل عيار 21 والجنيه الذهب بعد موجة التراجع الأخيرة؟ واللي بعده، «سبيكة الذهب بكام النهارده؟».. أسعار سبائك الذهب اليوم الجمعة 25-12-2026 وآخر حاجة، سعر الذهب اليوم الجمعة 25-12-2026 في مصر صباحًا واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "knicks vs spurs.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Spurs hold off Knicks to win NBA Finals rematch واللي بعده، Wemby says he needs to be 'careful' after hurting his ankle during Spurs win وآخر حاجة، The San Antonio Spurs held off New York's fourth-quarter surge واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "الذهب.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "الذهب",
+          "text": "knicks vs spurs.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "knicks vs spurs",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، بعد خسائر الخميس.. كم سجل عيار 21 والجنيه الذهب بعد موجة التراجع الأخيرة؟",
-          "q": "بعد خسائر الخميس.. كم سجل عيار 21 والجنيه الذهب بعد موجة الت",
+          "text": "بص يا صاحبي، Spurs hold off Knicks to win NBA Finals rematch",
+          "q": "Spurs hold off Knicks to win NBA Finals rematch",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، «سبيكة الذهب بكام النهارده؟».. أسعار سبائك الذهب اليوم الجمعة 25-12-2026",
-          "q": "«سبيكة الذهب بكام النهارده؟».. أسعار سبائك الذهب اليوم الجمع",
+          "text": "واللي بعده، Wemby says he needs to be 'careful' after hurting his ankle during Spurs win",
+          "q": "Wemby says he needs to be 'careful' after hurting his ankle ",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، سعر الذهب اليوم الجمعة 25-12-2026 في مصر صباحًا",
-          "q": "سعر الذهب اليوم الجمعة 25-12-2026 في مصر صباحًا",
+          "text": "وآخر حاجة، The San Antonio Spurs held off New York's fourth-quarter surge",
+          "q": "The San Antonio Spurs held off New York's fourth-quarter sur",
           "image": null
         },
         {
@@ -208,44 +192,44 @@
           "image": null
         }
       ],
-      "meta": "📌 الذهب 🔥 تريند مصر\n\n#الذهب #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 knicks vs spurs 🔥 تريند مصر\n\n#knicks #spurs #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": null,
       "images": [],
       "credits": []
     },
     {
       "id": 4,
-      "title": "مرتضى أحمد محمد منصور",
-      "traffic": "2000+",
+      "title": "pogoda jutro",
+      "traffic": "100+",
       "headlines": [
-        "مفاجآت محاكمة مرتضى منصور.. طلب رد المحكمة وتعويضات بـ20 مليون جنيه وتصريحات دان آدم",
-        "التحقيقات مع مرتضى منصور بتهمة سب وقذف إلهام شاهين ودان آدم: المتهم عاود ارتكاب الجريمة",
-        "31 ديسمبر.. نظر جلسة رد المحكمة في قضية إلهام وشاهين ودان آدم ضد مرتضى منصور"
+        "Piątkowy deszcz może pokrzyżować weekendowe plany. Tak zapowiada się pogoda w Katowicach",
+        "Pogoda na weekend 26-27.12 Katowice, Gliwice, Sosnowiec: w sobotę przymrozek do -1°C, w niedzielę przymrozek do -2°C",
+        "Pogoda Katowice, Gliwice, Sosnowiec 25.12.2026 (piątek): słaby deszcz, od 4°C do 5°C"
       ],
-      "script": "مرتضى أحمد محمد منصور.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، مفاجآت محاكمة مرتضى منصور.. طلب رد المحكمة وتعويضات بـ20 مليون جنيه وتصريحات دان آدم واللي بعده، التحقيقات مع مرتضى منصور بتهمة سب وقذف إلهام شاهين ودان آدم: المتهم عاود ارتكاب الجريمة وآخر حاجة، 31 ديسمبر.. نظر جلسة رد المحكمة في قضية إلهام وشاهين ودان آدم ضد مرتضى منصور واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "pogoda jutro.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Piątkowy deszcz może pokrzyżować weekendowe plany. Tak zapowiada się pogoda w Katowicach واللي بعده، Pogoda na weekend 26-27.12 Katowice, Gliwice, Sosnowiec: w sobotę przymrozek do -1°C, w... وآخر حاجة، Pogoda Katowice, Gliwice, Sosnowiec 25.12.2026 (piątek): słaby deszcz, od 4°C do 5°C واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "مرتضى أحمد محمد منصور.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "مرتضى أحمد محمد منصور",
+          "text": "pogoda jutro.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "pogoda jutro",
+          "image": "trends/trend-4-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Piątkowy deszcz może pokrzyżować weekendowe plany. Tak zapowiada się pogoda w Katowicach",
+          "q": "Piątkowy deszcz może pokrzyżować weekendowe plany. Tak zapow",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، مفاجآت محاكمة مرتضى منصور.. طلب رد المحكمة وتعويضات بـ20 مليون جنيه وتصريحات دان آدم",
-          "q": "مفاجآت محاكمة مرتضى منصور.. طلب رد المحكمة وتعويضات بـ20 ملي",
+          "text": "واللي بعده، Pogoda na weekend 26-27.12 Katowice, Gliwice, Sosnowiec: w sobotę przymrozek do -1°C, w...",
+          "q": "Pogoda na weekend 26-27.12 Katowice, Gliwice, Sosnowiec: w s",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، التحقيقات مع مرتضى منصور بتهمة سب وقذف إلهام شاهين ودان آدم: المتهم عاود ارتكاب الجريمة",
-          "q": "التحقيقات مع مرتضى منصور بتهمة سب وقذف إلهام شاهين ودان آدم:",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، 31 ديسمبر.. نظر جلسة رد المحكمة في قضية إلهام وشاهين ودان آدم ضد مرتضى منصور",
-          "q": "31 ديسمبر.. نظر جلسة رد المحكمة في قضية إلهام وشاهين ودان آد",
+          "text": "وآخر حاجة، Pogoda Katowice, Gliwice, Sosnowiec 25.12.2026 (piątek): słaby deszcz, od 4°C do 5°C",
+          "q": "Pogoda Katowice, Gliwice, Sosnowiec 25.12.2026 (piątek): sła",
           "image": null
         },
         {
@@ -255,10 +239,18 @@
           "image": null
         }
       ],
-      "meta": "📌 مرتضى أحمد محمد منصور 🔥 تريند مصر\n\n#مرتضى #أحمد #محمد #منصور #تريند #الخامس #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [],
-      "credits": []
+      "meta": "📌 pogoda jutro 🔥 تريند مصر\n\n#pogoda #jutro #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-4.mp3",
+      "images": [
+        "trends/trend-4-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/A_Week_in_the_Life_of_a_Man%2C_Dublin_%28296691092%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
+        }
+      ]
     }
   ]
 }
