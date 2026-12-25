@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-24T22:43:40.853364+00:00",
+  "generated_at": "2026-12-25T05:42:34.824345+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "tree",
-      "traffic": "200+",
+      "title": "عماد متعب",
+      "traffic": "500+",
       "headlines": [
-        "Timber! Christmas tree farms face extinction as 78% of Americans turn to artificial decor",
-        "The not-so-merry math behind Christmas tree farming",
-        "From hilltops to homes: the challenges of harvesting Christmas trees"
+        "قمصان يجيب.. هل يستبدل الأهلي سفيان بنجديدة بجراديشار في انتقالات يناير؟",
+        "عماد متعب: أتمنى صاحب قرار ضم كامويش ورحيل جراديشار أن يكون سعيدا",
+        "بعد هدفي جراديشار.. عماد متعب يفتح النار على إدارة الكرة بالأهلي"
       ],
-      "script": "tree.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Timber! Christmas tree farms face extinction as 78% of Americans turn to artificial decor واللي بعده، The not-so-merry math behind Christmas tree farming وآخر حاجة، From hilltops to homes: the challenges of harvesting Christmas trees واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "عماد متعب.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، قمصان يجيب.. هل يستبدل الأهلي سفيان بنجديدة بجراديشار في انتقالات يناير؟ واللي بعده، عماد متعب: أتمنى صاحب قرار ضم كامويش ورحيل جراديشار أن يكون سعيدا وآخر حاجة، بعد هدفي جراديشار.. عماد متعب يفتح النار على إدارة الكرة بالأهلي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "tree.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "tree",
-          "image": "trends/trend-0-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Timber! Christmas tree farms face extinction as 78% of Americans turn to artificial decor",
-          "q": "Timber! Christmas tree farms face extinction as 78% of Ameri",
+          "text": "عماد متعب.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "عماد متعب",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، The not-so-merry math behind Christmas tree farming",
-          "q": "The not-so-merry math behind Christmas tree farming",
+          "text": "بص يا صاحبي، قمصان يجيب.. هل يستبدل الأهلي سفيان بنجديدة بجراديشار في انتقالات يناير؟",
+          "q": "قمصان يجيب.. هل يستبدل الأهلي سفيان بنجديدة بجراديشار في انت",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، From hilltops to homes: the challenges of harvesting Christmas trees",
-          "q": "From hilltops to homes: the challenges of harvesting Christm",
+          "text": "واللي بعده، عماد متعب: أتمنى صاحب قرار ضم كامويش ورحيل جراديشار أن يكون سعيدا",
+          "q": "عماد متعب: أتمنى صاحب قرار ضم كامويش ورحيل جراديشار أن يكون ",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، بعد هدفي جراديشار.. عماد متعب يفتح النار على إدارة الكرة بالأهلي",
+          "q": "بعد هدفي جراديشار.. عماد متعب يفتح النار على إدارة الكرة بال",
           "image": null
         },
         {
@@ -43,35 +43,184 @@
           "image": null
         }
       ],
-      "meta": "📌 tree 🔥 تريند مصر\n\n#tree #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 عماد متعب 🔥 تريند مصر\n\n#عماد #متعب #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-0.mp3",
+      "images": [],
+      "credits": []
+    },
+    {
+      "id": 1,
+      "title": "jake paul",
+      "traffic": "100+",
+      "headlines": [
+        "Paul vs Doumbe: YouTuber-turned-fighter knocked out before farcical KSI confrontation",
+        "Jake Paul’s Christmas Day knockout nightmare in Dubai – in pictures",
+        "‘I feel very good to knock my boss out’: Cedric Doumbe reacts to brutal knockout win over Jake Paul"
+      ],
+      "script": "jake paul.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Paul vs Doumbe: YouTuber-turned-fighter knocked out before farcical KSI confrontation واللي بعده، Jake Paul’s Christmas Day knockout nightmare in Dubai – in pictures وآخر حاجة، ‘I feel very good to knock my boss out’: Cedric Doumbe reacts to brutal knockout win ov... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "jake paul.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "jake paul",
+          "image": "trends/trend-1-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Paul vs Doumbe: YouTuber-turned-fighter knocked out before farcical KSI confrontation",
+          "q": "Paul vs Doumbe: YouTuber-turned-fighter knocked out before f",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، Jake Paul’s Christmas Day knockout nightmare in Dubai – in pictures",
+          "q": "Jake Paul’s Christmas Day knockout nightmare in Dubai – in p",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، ‘I feel very good to knock my boss out’: Cedric Doumbe reacts to brutal knockout win ov...",
+          "q": "‘I feel very good to knock my boss out’: Cedric Doumbe react",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 jake paul 🔥 تريند مصر\n\n#jake #paul #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-1.mp3",
       "images": [
-        "trends/trend-0-seg0.jpg"
+        "trends/trend-1-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/7166/6621290239_250dce025d_b.jpg",
-          "license": "by-nc-sa",
-          "creator": "@Doug88888"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Jake_Paul_2019.jpg",
+          "license": "by",
+          "creator": "Erik Drost"
         }
       ]
     },
     {
-      "id": 1,
+      "id": 2,
+      "title": "christmas tree",
+      "traffic": "100+",
+      "headlines": [
+        "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news",
+        "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
+        "Beirut repairs torched Christmas tree in time for holiday"
+      ],
+      "script": "christmas tree.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Midea... واللي بعده، Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament sta... وآخر حاجة، Beirut repairs torched Christmas tree in time for holiday واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "christmas tree.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "christmas tree",
+          "image": "trends/trend-2-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Midea...",
+          "q": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree i",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament sta...",
+          "q": "Beirut replaces burned Christmas tree as Hezbollah pauses pr",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Beirut repairs torched Christmas tree in time for holiday",
+          "q": "Beirut repairs torched Christmas tree in time for holiday",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 christmas tree 🔥 تريند مصر\n\n#christmas #tree #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-2.mp3",
+      "images": [
+        "trends/trend-2-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Christmas_tree_sxc_hu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "tree",
+      "traffic": "200+",
+      "headlines": [
+        "Police say driver narrowly escapes death from falling tree in Wrentham",
+        "Downed trees impact roads in Belchertown, tree falls on moving vehicle in Wilbraham",
+        "Crews cleaning up after high winds down trees, branches in Dorchester - Boston News, Weather, Sports"
+      ],
+      "script": "tree.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Police say driver narrowly escapes death from falling tree in Wrentham واللي بعده، Downed trees impact roads in Belchertown, tree falls on moving vehicle in Wilbraham وآخر حاجة، Crews cleaning up after high winds down trees, branches in Dorchester واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "tree.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "tree",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Police say driver narrowly escapes death from falling tree in Wrentham",
+          "q": "Police say driver narrowly escapes death from falling tree i",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، Downed trees impact roads in Belchertown, tree falls on moving vehicle in Wilbraham",
+          "q": "Downed trees impact roads in Belchertown, tree falls on movi",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، Crews cleaning up after high winds down trees, branches in Dorchester",
+          "q": "Crews cleaning up after high winds down trees, branches in D",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 tree 🔥 تريند مصر\n\n#tree #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-3.mp3",
+      "images": [],
+      "credits": []
+    },
+    {
+      "id": 4,
       "title": "القمر العملاق",
-      "traffic": "1000+",
+      "traffic": "100+",
       "headlines": [
         "بالصور: آخر وأكبر \"قمر عملاق\" في 2026 يضيء سماء الليل حول العالم",
         "القمر العملاق بأقرب نقطة من الأرض.. ينير سماء العالم والشرق الأوسط",
         "فيديو. أقرب بدر عملاق منذ 2018 يطل فوق تمثال المسيح الفادي في ريو دي جانيرو"
       ],
-      "script": "القمر العملاق.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، بالصور: آخر وأكبر \"قمر عملاق\" في 2026 يضيء سماء الليل حول العالم واللي بعده، القمر العملاق بأقرب نقطة من الأرض.. ينير سماء العالم والشرق الأوسط وآخر حاجة، فيديو. أقرب بدر عملاق منذ 2018 يطل فوق تمثال المسيح الفادي في ريو دي جانيرو واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "القمر العملاق.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، بالصور: آخر وأكبر \"قمر عملاق\" في 2026 يضيء سماء الليل حول العالم واللي بعده، القمر العملاق بأقرب نقطة من الأرض.. ينير سماء العالم والشرق الأوسط وآخر حاجة، فيديو. أقرب بدر عملاق منذ 2018 يطل فوق تمثال المسيح الفادي في ريو دي جانيرو واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "القمر العملاق.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "text": "القمر العملاق.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
           "q": "القمر العملاق",
-          "image": "trends/trend-1-seg0.jpg"
+          "image": "trends/trend-4-seg0.jpg"
         },
         {
           "role": "news",
@@ -98,159 +247,18 @@
           "image": null
         }
       ],
-      "meta": "📌 القمر العملاق 🔥 تريند مصر\n\n#القمر #العملاق #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-1.mp3",
+      "meta": "📌 القمر العملاق 🔥 تريند مصر\n\n#القمر #العملاق #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-4.mp3",
       "images": [
-        "trends/trend-1-seg0.jpg"
+        "trends/trend-4-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://live.staticflickr.com/65535/49758539501_91d72601b6_b.jpg",
-          "license": "by-nc-nd",
-          "creator": "MohammedBaju"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/%D8%A7%D9%84%D9%82%D9%85%D8%B1_%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D9%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "license": "commons",
+          "creator": ""
         }
       ]
-    },
-    {
-      "id": 2,
-      "title": "مباراة الزمالك القادمة",
-      "traffic": "200+",
-      "headlines": [
-        "فرحة الفوز لم تكتمل.. إصابات وطرد وغيابات تضرب الزمالك قبل موقعة بيراميدز",
-        "بين فقد العلامة الكاملة ودفع ثمن العودة.. قمة الزمالك وبيراميدز بأوراق منقوصة",
-        "الزمالك يوضح حقيقة إصابة شيكو بانزا بتمزق في العضلة الضامة"
-      ],
-      "script": "مباراة الزمالك القادمة.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، فرحة الفوز لم تكتمل.. إصابات وطرد وغيابات تضرب الزمالك قبل موقعة بيراميدز واللي بعده، بين فقد العلامة الكاملة ودفع ثمن العودة.. قمة الزمالك وبيراميدز بأوراق منقوصة وآخر حاجة، الزمالك يوضح حقيقة إصابة شيكو بانزا بتمزق في العضلة الضامة واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "مباراة الزمالك القادمة.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "مباراة الزمالك القادمة",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، فرحة الفوز لم تكتمل.. إصابات وطرد وغيابات تضرب الزمالك قبل موقعة بيراميدز",
-          "q": "فرحة الفوز لم تكتمل.. إصابات وطرد وغيابات تضرب الزمالك قبل م",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، بين فقد العلامة الكاملة ودفع ثمن العودة.. قمة الزمالك وبيراميدز بأوراق منقوصة",
-          "q": "بين فقد العلامة الكاملة ودفع ثمن العودة.. قمة الزمالك وبيرام",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، الزمالك يوضح حقيقة إصابة شيكو بانزا بتمزق في العضلة الضامة",
-          "q": "الزمالك يوضح حقيقة إصابة شيكو بانزا بتمزق في العضلة الضامة",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 مباراة الزمالك القادمة 🔥 تريند مصر\n\n#مباراة #الزمالك #القادمة #تريند #التالت #النهارده #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [],
-      "credits": []
-    },
-    {
-      "id": 3,
-      "title": "ترتيب الدوري المصري",
-      "traffic": "10000+",
-      "headlines": [
-        "ترتيب الدوري المصري قبل مواجهة الأهلي وسيراميكا.. بيراميدز في الصدارة",
-        "جدول ترتيب الدوري المصري بعد فوز الزمالك على طلائع الجيش",
-        "حصاد الجولة 12.. بيراميدز يتعثر.. الأهلي يرفض العودة.. و32 دقيقة وقت ضائع"
-      ],
-      "script": "ترتيب الدوري المصري.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، ترتيب الدوري المصري قبل مواجهة الأهلي وسيراميكا.. بيراميدز في الصدارة واللي بعده، جدول ترتيب الدوري المصري بعد فوز الزمالك على طلائع الجيش وآخر حاجة، حصاد الجولة 12.. بيراميدز يتعثر.. الأهلي يرفض العودة.. و32 دقيقة وقت ضائع واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "ترتيب الدوري المصري.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "ترتيب الدوري المصري",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، ترتيب الدوري المصري قبل مواجهة الأهلي وسيراميكا.. بيراميدز في الصدارة",
-          "q": "ترتيب الدوري المصري قبل مواجهة الأهلي وسيراميكا.. بيراميدز ف",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، جدول ترتيب الدوري المصري بعد فوز الزمالك على طلائع الجيش",
-          "q": "جدول ترتيب الدوري المصري بعد فوز الزمالك على طلائع الجيش",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، حصاد الجولة 12.. بيراميدز يتعثر.. الأهلي يرفض العودة.. و32 دقيقة وقت ضائع",
-          "q": "حصاد الجولة 12.. بيراميدز يتعثر.. الأهلي يرفض العودة.. و32 د",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 ترتيب الدوري المصري 🔥 تريند مصر\n\n#ترتيب #الدوري #المصري #تريند #الرابع #النهارده #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [],
-      "credits": []
-    },
-    {
-      "id": 4,
-      "title": "ترتيب جدول الدوري المصري",
-      "traffic": "100+",
-      "headlines": [
-        "موعد انتهاء مسابقة الدورى المصرى الموسم الحالى",
-        "رابطة الأندية تحدد موعد نهاية الدوري المصري 2026-2027",
-        "رابطة الأندية تحدد موعدًا مبدئيًا لنهاية الدوري المصري"
-      ],
-      "script": "ترتيب جدول الدوري المصري.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، موعد انتهاء مسابقة الدورى المصرى الموسم الحالى واللي بعده، رابطة الأندية تحدد موعد نهاية الدوري المصري 2026-2027 وآخر حاجة، رابطة الأندية تحدد موعدًا مبدئيًا لنهاية الدوري المصري واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "ترتيب جدول الدوري المصري.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "ترتيب جدول الدوري المصري",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، موعد انتهاء مسابقة الدورى المصرى الموسم الحالى",
-          "q": "موعد انتهاء مسابقة الدورى المصرى الموسم الحالى",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، رابطة الأندية تحدد موعد نهاية الدوري المصري 2026-2027",
-          "q": "رابطة الأندية تحدد موعد نهاية الدوري المصري 2026-2027",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، رابطة الأندية تحدد موعدًا مبدئيًا لنهاية الدوري المصري",
-          "q": "رابطة الأندية تحدد موعدًا مبدئيًا لنهاية الدوري المصري",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 ترتيب جدول الدوري المصري 🔥 تريند مصر\n\n#ترتيب #جدول #الدوري #المصري #تريند #الخامس #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [],
-      "credits": []
     }
   ]
 }
