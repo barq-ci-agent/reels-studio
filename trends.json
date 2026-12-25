@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-25T05:42:34.824345+00:00",
+  "generated_at": "2026-12-25T13:30:27.061954+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "عماد متعب",
-      "traffic": "500+",
+      "title": "مرض",
+      "traffic": "200+",
       "headlines": [
-        "قمصان يجيب.. هل يستبدل الأهلي سفيان بنجديدة بجراديشار في انتقالات يناير؟",
-        "عماد متعب: أتمنى صاحب قرار ضم كامويش ورحيل جراديشار أن يكون سعيدا",
-        "بعد هدفي جراديشار.. عماد متعب يفتح النار على إدارة الكرة بالأهلي"
+        "بالمجان.. قافلة طبية متخصصة في أمراض العيون لمكافحة مسببات العمى وضعف الإبصار بدمياط",
+        "إطلاق فعاليات مبادرة «لأهلنا» بمركز شباب المحمدية بدمياط|صور",
+        "البنك الزراعي المصري ومؤسسة مرفت سلطان يطلقان قافلة طبية لمكافحة أمراض العيون بدمياط"
       ],
-      "script": "عماد متعب.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، قمصان يجيب.. هل يستبدل الأهلي سفيان بنجديدة بجراديشار في انتقالات يناير؟ واللي بعده، عماد متعب: أتمنى صاحب قرار ضم كامويش ورحيل جراديشار أن يكون سعيدا وآخر حاجة، بعد هدفي جراديشار.. عماد متعب يفتح النار على إدارة الكرة بالأهلي واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "مرض.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، بالمجان.. قافلة طبية متخصصة في أمراض العيون لمكافحة مسببات العمى وضعف الإبصار بدمياط واللي بعده، إطلاق فعاليات مبادرة «لأهلنا» بمركز شباب المحمدية بدمياط|صور وآخر حاجة، البنك الزراعي المصري ومؤسسة مرفت سلطان يطلقان قافلة طبية لمكافحة أمراض العيون بدمياط واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "عماد متعب.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "عماد متعب",
+          "text": "مرض.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "مرض",
+          "image": "trends/trend-0-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، بالمجان.. قافلة طبية متخصصة في أمراض العيون لمكافحة مسببات العمى وضعف الإبصار بدمياط",
+          "q": "بالمجان.. قافلة طبية متخصصة في أمراض العيون لمكافحة مسببات ا",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، قمصان يجيب.. هل يستبدل الأهلي سفيان بنجديدة بجراديشار في انتقالات يناير؟",
-          "q": "قمصان يجيب.. هل يستبدل الأهلي سفيان بنجديدة بجراديشار في انت",
+          "text": "واللي بعده، إطلاق فعاليات مبادرة «لأهلنا» بمركز شباب المحمدية بدمياط|صور",
+          "q": "إطلاق فعاليات مبادرة «لأهلنا» بمركز شباب المحمدية بدمياط|صور",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، عماد متعب: أتمنى صاحب قرار ضم كامويش ورحيل جراديشار أن يكون سعيدا",
-          "q": "عماد متعب: أتمنى صاحب قرار ضم كامويش ورحيل جراديشار أن يكون ",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، بعد هدفي جراديشار.. عماد متعب يفتح النار على إدارة الكرة بالأهلي",
-          "q": "بعد هدفي جراديشار.. عماد متعب يفتح النار على إدارة الكرة بال",
+          "text": "وآخر حاجة، البنك الزراعي المصري ومؤسسة مرفت سلطان يطلقان قافلة طبية لمكافحة أمراض العيون بدمياط",
+          "q": "البنك الزراعي المصري ومؤسسة مرفت سلطان يطلقان قافلة طبية لمك",
           "image": null
         },
         {
@@ -43,44 +43,52 @@
           "image": null
         }
       ],
-      "meta": "📌 عماد متعب 🔥 تريند مصر\n\n#عماد #متعب #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-0.mp3",
-      "images": [],
-      "credits": []
+      "meta": "📌 مرض 🔥 تريند مصر\n\n#تريند #الأول #النهارده #واسمع #الحكاية #صاحبي #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
+      "images": [
+        "trends/trend-0-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%D9%85%D8%B1%D8%B6_%D8%A8%D9%8A%D8%B1%D9%88%D9%86%D9%8A.jpg",
+          "license": "by-sa",
+          "creator": "F.A"
+        }
+      ]
     },
     {
       "id": 1,
-      "title": "jake paul",
-      "traffic": "100+",
+      "title": "هلال رمضان",
+      "traffic": "500+",
       "headlines": [
-        "Paul vs Doumbe: YouTuber-turned-fighter knocked out before farcical KSI confrontation",
-        "Jake Paul’s Christmas Day knockout nightmare in Dubai – in pictures",
-        "‘I feel very good to knock my boss out’: Cedric Doumbe reacts to brutal knockout win over Jake Paul"
+        "فلنبدأ بالتحضيرات.. موعد بدء شهر رمضان وأول أيام عيد الفطر",
+        "إمساكية شهر رمضان المعظم لعام 1448 هجريا الموافق 2027 ميلاديا.. إنفوجراف",
+        "موعد بداية شهر رمضان 2027 في مصر.. أول أيام الصيام فلكيًا وموعد استطلاع الهلال"
       ],
-      "script": "jake paul.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Paul vs Doumbe: YouTuber-turned-fighter knocked out before farcical KSI confrontation واللي بعده، Jake Paul’s Christmas Day knockout nightmare in Dubai – in pictures وآخر حاجة، ‘I feel very good to knock my boss out’: Cedric Doumbe reacts to brutal knockout win ov... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "هلال رمضان.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، فلنبدأ بالتحضيرات.. موعد بدء شهر رمضان وأول أيام عيد الفطر واللي بعده، إمساكية شهر رمضان المعظم لعام 1448 هجريا الموافق 2027 ميلاديا.. إنفوجراف وآخر حاجة، موعد بداية شهر رمضان 2027 في مصر.. أول أيام الصيام فلكيًا وموعد استطلاع الهلال واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "jake paul.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "jake paul",
+          "text": "هلال رمضان.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "هلال رمضان",
           "image": "trends/trend-1-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Paul vs Doumbe: YouTuber-turned-fighter knocked out before farcical KSI confrontation",
-          "q": "Paul vs Doumbe: YouTuber-turned-fighter knocked out before f",
+          "text": "بص يا صاحبي، فلنبدأ بالتحضيرات.. موعد بدء شهر رمضان وأول أيام عيد الفطر",
+          "q": "فلنبدأ بالتحضيرات.. موعد بدء شهر رمضان وأول أيام عيد الفطر",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Jake Paul’s Christmas Day knockout nightmare in Dubai – in pictures",
-          "q": "Jake Paul’s Christmas Day knockout nightmare in Dubai – in p",
+          "text": "واللي بعده، إمساكية شهر رمضان المعظم لعام 1448 هجريا الموافق 2027 ميلاديا.. إنفوجراف",
+          "q": "إمساكية شهر رمضان المعظم لعام 1448 هجريا الموافق 2027 ميلادي",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، ‘I feel very good to knock my boss out’: Cedric Doumbe reacts to brutal knockout win ov...",
-          "q": "‘I feel very good to knock my boss out’: Cedric Doumbe react",
+          "text": "وآخر حاجة، موعد بداية شهر رمضان 2027 في مصر.. أول أيام الصيام فلكيًا وموعد استطلاع الهلال",
+          "q": "موعد بداية شهر رمضان 2027 في مصر.. أول أيام الصيام فلكيًا وم",
           "image": null
         },
         {
@@ -90,52 +98,52 @@
           "image": null
         }
       ],
-      "meta": "📌 jake paul 🔥 تريند مصر\n\n#jake #paul #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 هلال رمضان 🔥 تريند مصر\n\n#هلال #رمضان #تريند #التاني #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
       "voiceover": "tts/trend-1.mp3",
       "images": [
         "trends/trend-1-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Jake_Paul_2019.jpg",
-          "license": "by",
-          "creator": "Erik Drost"
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/%D9%87%D9%84%D8%A7%D9%84_%D8%B1%D9%85%D8%B6%D8%A7%D9%86_%28cropped%29.jpg",
+          "license": "by-sa",
+          "creator": "Mona Maher"
         }
       ]
     },
     {
       "id": 2,
-      "title": "christmas tree",
-      "traffic": "100+",
+      "title": "طارق الأمير",
+      "traffic": "200+",
       "headlines": [
-        "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news",
-        "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
-        "Beirut repairs torched Christmas tree in time for holiday"
+        "ذكرى رحيل طارق الأمير.. مؤلف أشهر الأفلام الكوميدية الذي خطف الأنظار بأدواره الثانوية أمام أحمد حلمي",
+        "لمياء الأمير عن شقيقها الراحل: وفاته سببتلي صدمة نفسية لم أتعافى منها",
+        "«بطل الظل» وصانع البهجة.. حكاية طارق الأمير في ذكرى رحيله الأولى"
       ],
-      "script": "christmas tree.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Midea... واللي بعده، Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament sta... وآخر حاجة، Beirut repairs torched Christmas tree in time for holiday واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "طارق الأمير.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، ذكرى رحيل طارق الأمير.. مؤلف أشهر الأفلام الكوميدية الذي خطف الأنظار بأدواره الثانوية أ... واللي بعده، لمياء الأمير عن شقيقها الراحل: وفاته سببتلي صدمة نفسية لم أتعافى منها وآخر حاجة، «بطل الظل» وصانع البهجة.. حكاية طارق الأمير في ذكرى رحيله الأولى واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "christmas tree.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "christmas tree",
+          "text": "طارق الأمير.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "طارق الأمير",
           "image": "trends/trend-2-seg0.jpg"
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Midea...",
-          "q": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree i",
+          "text": "بص يا صاحبي، ذكرى رحيل طارق الأمير.. مؤلف أشهر الأفلام الكوميدية الذي خطف الأنظار بأدواره الثانوية أ...",
+          "q": "ذكرى رحيل طارق الأمير.. مؤلف أشهر الأفلام الكوميدية الذي خطف",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament sta...",
-          "q": "Beirut replaces burned Christmas tree as Hezbollah pauses pr",
+          "text": "واللي بعده، لمياء الأمير عن شقيقها الراحل: وفاته سببتلي صدمة نفسية لم أتعافى منها",
+          "q": "لمياء الأمير عن شقيقها الراحل: وفاته سببتلي صدمة نفسية لم أت",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Beirut repairs torched Christmas tree in time for holiday",
-          "q": "Beirut repairs torched Christmas tree in time for holiday",
+          "text": "وآخر حاجة، «بطل الظل» وصانع البهجة.. حكاية طارق الأمير في ذكرى رحيله الأولى",
+          "q": "«بطل الظل» وصانع البهجة.. حكاية طارق الأمير في ذكرى رحيله ال",
           "image": null
         },
         {
@@ -145,52 +153,52 @@
           "image": null
         }
       ],
-      "meta": "📌 christmas tree 🔥 تريند مصر\n\n#christmas #tree #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-2.mp3",
+      "meta": "📌 طارق الأمير 🔥 تريند مصر\n\n#طارق #الأمير #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
       "images": [
         "trends/trend-2-seg0.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Christmas_tree_sxc_hu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
+          "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/%D8%AD%D9%81%D9%84_%D8%AA%D9%83%D8%B1%D9%8A%D9%85_%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B2%D9%8A%D9%86_%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D8%AE%D8%A7%D9%84%D8%AF_%D8%A8%D9%86_%D9%81%D9%8A%D8%B5%D9%84_%D8%A8%D9%86_%D8%AA%D8%B1%D9%83%D9%8A_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF_2015-2016%D9%85_%224%22.JPG",
+          "license": "by-sa",
+          "creator": "Bassam Al-aryan"
         }
       ]
     },
     {
       "id": 3,
-      "title": "tree",
-      "traffic": "200+",
+      "title": "الذهب",
+      "traffic": "1000+",
       "headlines": [
-        "Police say driver narrowly escapes death from falling tree in Wrentham",
-        "Downed trees impact roads in Belchertown, tree falls on moving vehicle in Wilbraham",
-        "Crews cleaning up after high winds down trees, branches in Dorchester - Boston News, Weather, Sports"
+        "بعد خسائر الخميس.. كم سجل عيار 21 والجنيه الذهب بعد موجة التراجع الأخيرة؟",
+        "«سبيكة الذهب بكام النهارده؟».. أسعار سبائك الذهب اليوم الجمعة 25-12-2026",
+        "سعر الذهب اليوم الجمعة 25-12-2026 في مصر صباحًا"
       ],
-      "script": "tree.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Police say driver narrowly escapes death from falling tree in Wrentham واللي بعده، Downed trees impact roads in Belchertown, tree falls on moving vehicle in Wilbraham وآخر حاجة، Crews cleaning up after high winds down trees, branches in Dorchester واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "الذهب.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، بعد خسائر الخميس.. كم سجل عيار 21 والجنيه الذهب بعد موجة التراجع الأخيرة؟ واللي بعده، «سبيكة الذهب بكام النهارده؟».. أسعار سبائك الذهب اليوم الجمعة 25-12-2026 وآخر حاجة، سعر الذهب اليوم الجمعة 25-12-2026 في مصر صباحًا واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "tree.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "tree",
+          "text": "الذهب.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "الذهب",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Police say driver narrowly escapes death from falling tree in Wrentham",
-          "q": "Police say driver narrowly escapes death from falling tree i",
+          "text": "بص يا صاحبي، بعد خسائر الخميس.. كم سجل عيار 21 والجنيه الذهب بعد موجة التراجع الأخيرة؟",
+          "q": "بعد خسائر الخميس.. كم سجل عيار 21 والجنيه الذهب بعد موجة الت",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Downed trees impact roads in Belchertown, tree falls on moving vehicle in Wilbraham",
-          "q": "Downed trees impact roads in Belchertown, tree falls on movi",
+          "text": "واللي بعده، «سبيكة الذهب بكام النهارده؟».. أسعار سبائك الذهب اليوم الجمعة 25-12-2026",
+          "q": "«سبيكة الذهب بكام النهارده؟».. أسعار سبائك الذهب اليوم الجمع",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، Crews cleaning up after high winds down trees, branches in Dorchester",
-          "q": "Crews cleaning up after high winds down trees, branches in D",
+          "text": "وآخر حاجة، سعر الذهب اليوم الجمعة 25-12-2026 في مصر صباحًا",
+          "q": "سعر الذهب اليوم الجمعة 25-12-2026 في مصر صباحًا",
           "image": null
         },
         {
@@ -200,44 +208,44 @@
           "image": null
         }
       ],
-      "meta": "📌 tree 🔥 تريند مصر\n\n#tree #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-3.mp3",
+      "meta": "📌 الذهب 🔥 تريند مصر\n\n#الذهب #تريند #الرابع #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
       "images": [],
       "credits": []
     },
     {
       "id": 4,
-      "title": "القمر العملاق",
-      "traffic": "100+",
+      "title": "مرتضى أحمد محمد منصور",
+      "traffic": "2000+",
       "headlines": [
-        "بالصور: آخر وأكبر \"قمر عملاق\" في 2026 يضيء سماء الليل حول العالم",
-        "القمر العملاق بأقرب نقطة من الأرض.. ينير سماء العالم والشرق الأوسط",
-        "فيديو. أقرب بدر عملاق منذ 2018 يطل فوق تمثال المسيح الفادي في ريو دي جانيرو"
+        "مفاجآت محاكمة مرتضى منصور.. طلب رد المحكمة وتعويضات بـ20 مليون جنيه وتصريحات دان آدم",
+        "التحقيقات مع مرتضى منصور بتهمة سب وقذف إلهام شاهين ودان آدم: المتهم عاود ارتكاب الجريمة",
+        "31 ديسمبر.. نظر جلسة رد المحكمة في قضية إلهام وشاهين ودان آدم ضد مرتضى منصور"
       ],
-      "script": "القمر العملاق.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، بالصور: آخر وأكبر \"قمر عملاق\" في 2026 يضيء سماء الليل حول العالم واللي بعده، القمر العملاق بأقرب نقطة من الأرض.. ينير سماء العالم والشرق الأوسط وآخر حاجة، فيديو. أقرب بدر عملاق منذ 2018 يطل فوق تمثال المسيح الفادي في ريو دي جانيرو واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "مرتضى أحمد محمد منصور.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، مفاجآت محاكمة مرتضى منصور.. طلب رد المحكمة وتعويضات بـ20 مليون جنيه وتصريحات دان آدم واللي بعده، التحقيقات مع مرتضى منصور بتهمة سب وقذف إلهام شاهين ودان آدم: المتهم عاود ارتكاب الجريمة وآخر حاجة، 31 ديسمبر.. نظر جلسة رد المحكمة في قضية إلهام وشاهين ودان آدم ضد مرتضى منصور واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "القمر العملاق.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "القمر العملاق",
-          "image": "trends/trend-4-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، بالصور: آخر وأكبر \"قمر عملاق\" في 2026 يضيء سماء الليل حول العالم",
-          "q": "بالصور: آخر وأكبر \"قمر عملاق\" في 2026 يضيء سماء الليل حول ال",
+          "text": "مرتضى أحمد محمد منصور.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "مرتضى أحمد محمد منصور",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، القمر العملاق بأقرب نقطة من الأرض.. ينير سماء العالم والشرق الأوسط",
-          "q": "القمر العملاق بأقرب نقطة من الأرض.. ينير سماء العالم والشرق ",
+          "text": "بص يا صاحبي، مفاجآت محاكمة مرتضى منصور.. طلب رد المحكمة وتعويضات بـ20 مليون جنيه وتصريحات دان آدم",
+          "q": "مفاجآت محاكمة مرتضى منصور.. طلب رد المحكمة وتعويضات بـ20 ملي",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، فيديو. أقرب بدر عملاق منذ 2018 يطل فوق تمثال المسيح الفادي في ريو دي جانيرو",
-          "q": "فيديو. أقرب بدر عملاق منذ 2018 يطل فوق تمثال المسيح الفادي ف",
+          "text": "واللي بعده، التحقيقات مع مرتضى منصور بتهمة سب وقذف إلهام شاهين ودان آدم: المتهم عاود ارتكاب الجريمة",
+          "q": "التحقيقات مع مرتضى منصور بتهمة سب وقذف إلهام شاهين ودان آدم:",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، 31 ديسمبر.. نظر جلسة رد المحكمة في قضية إلهام وشاهين ودان آدم ضد مرتضى منصور",
+          "q": "31 ديسمبر.. نظر جلسة رد المحكمة في قضية إلهام وشاهين ودان آد",
           "image": null
         },
         {
@@ -247,18 +255,10 @@
           "image": null
         }
       ],
-      "meta": "📌 القمر العملاق 🔥 تريند مصر\n\n#القمر #العملاق #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-4.mp3",
-      "images": [
-        "trends/trend-4-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/%D8%A7%D9%84%D9%82%D9%85%D8%B1_%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D9%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
-        }
-      ]
+      "meta": "📌 مرتضى أحمد محمد منصور 🔥 تريند مصر\n\n#مرتضى #أحمد #محمد #منصور #تريند #الخامس #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
+      "images": [],
+      "credits": []
     }
   ]
 }
