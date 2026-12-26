@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-25T22:43:43.790378+00:00",
+  "generated_at": "2026-12-26T05:38:06.698693+00:00",
   "kits": [
     {
       "id": 0,
-      "title": "lakers vs 76ers",
+      "title": "wetter",
       "traffic": "100+",
       "headlines": [
-        "Visualizing the Game: LeBron James' historic Christmas Day numbers",
-        "Checking in on 2 former Sixers before Lakers matchup",
-        "76ers vs. Lakers picks, odds, prediction, NBA Christmas Day: Use Kalshi promo code CBSSPORTS55 for $55 bonus"
+        "Winter-Knall zu Silvester: Minus 15 Grad und ein Meter Neuschnee",
+        "Sturm im Süden am 2. Januar möglich: Heikel für Rückreisende",
+        "Minus 59,6 Grad in Sibirien: Kommt die Kälte zu uns? So groß ist die Chance auf Dauerfrost im Januar"
       ],
-      "script": "lakers vs 76ers.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Visualizing the Game: LeBron James' historic Christmas Day numbers واللي بعده، Checking in on 2 former Sixers before Lakers matchup وآخر حاجة، 76ers vs. Lakers picks, odds, prediction, NBA Christmas Day: Use Kalshi promo code CBSS... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "wetter.. ده تريند الأول في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Winter-Knall zu Silvester: Minus 15 Grad und ein Meter Neuschnee واللي بعده، Sturm im Süden am 2. Januar möglich: Heikel für Rückreisende وآخر حاجة، Minus 59,6 Grad in Sibirien: Kommt die Kälte zu uns? So groß ist die Chance auf Dauerfr... واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "lakers vs 76ers.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
-          "q": "lakers vs 76ers",
+          "text": "wetter.. ده تريند الأول في مصر النهارده، واسمع الحكاية!",
+          "q": "wetter",
+          "image": "trends/trend-0-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Winter-Knall zu Silvester: Minus 15 Grad und ein Meter Neuschnee",
+          "q": "Winter-Knall zu Silvester: Minus 15 Grad und ein Meter Neusc",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Visualizing the Game: LeBron James' historic Christmas Day numbers",
-          "q": "Visualizing the Game: LeBron James' historic Christmas Day n",
+          "text": "واللي بعده، Sturm im Süden am 2. Januar möglich: Heikel für Rückreisende",
+          "q": "Sturm im Süden am 2. Januar möglich: Heikel für Rückreisende",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، Checking in on 2 former Sixers before Lakers matchup",
-          "q": "Checking in on 2 former Sixers before Lakers matchup",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، 76ers vs. Lakers picks, odds, prediction, NBA Christmas Day: Use Kalshi promo code CBSS...",
-          "q": "76ers vs. Lakers picks, odds, prediction, NBA Christmas Day:",
+          "text": "وآخر حاجة، Minus 59,6 Grad in Sibirien: Kommt die Kälte zu uns? So groß ist die Chance auf Dauerfr...",
+          "q": "Minus 59,6 Grad in Sibirien: Kommt die Kälte zu uns? So groß",
           "image": null
         },
         {
@@ -43,44 +43,52 @@
           "image": null
         }
       ],
-      "meta": "📌 lakers vs 76ers 🔥 تريند مصر\n\n#lakers #76ers #تريند #الأول #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "meta": "📌 wetter 🔥 تريند مصر\n\n#wetter #تريند #الأول #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
       "voiceover": null,
-      "images": [],
-      "credits": []
+      "images": [
+        "trends/trend-0-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://live.staticflickr.com/5656/23432855353_d166b24386_b.jpg",
+          "license": "by-nc",
+          "creator": "Markus Jaschke"
+        }
+      ]
     },
     {
       "id": 1,
-      "title": "أسوان",
-      "traffic": "100+",
+      "title": "ماذا قالت اصاله عن محمد منير",
+      "traffic": "200+",
       "headlines": [
-        "مواعيد قطارات القاهرة - الإسكندرية والعكس اليوم الجمعة 25/ 12/ 2026",
-        "تأخير دقائق ببعض المناطق للتهدئة.. حركة قطارات الصعيد اليوم الجمعة 25 ديسمبر 2026 في المنيا",
-        "مواعيد القطارات اليوم من الأسكندرية إلى القاهرة وأسعار التذاكر الجمعة 25/12/2026"
+        "\"بالصوت والصورة\".. أصالة تعتذر للجمهور وتوضح حقيقة فيديو محمد منير",
+        "مدونة اليوم - هند الإرياني: لسانك حصانك",
+        "وراء الأحداث رسالة شديدة اللهجة!"
       ],
-      "script": "أسوان.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، مواعيد قطارات القاهرة واللي بعده، تأخير دقائق ببعض المناطق للتهدئة.. حركة قطارات الصعيد اليوم الجمعة 25 ديسمبر 2026 في ال... وآخر حاجة، مواعيد القطارات اليوم من الأسكندرية إلى القاهرة وأسعار التذاكر الجمعة 25/12/2026 واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "ماذا قالت اصاله عن محمد منير.. ده تريند التاني في مصر النهارده، واسمع الحكاية! بص يا صاحبي، \"بالصوت والصورة\".. أصالة تعتذر للجمهور وتوضح حقيقة فيديو محمد منير واللي بعده، مدونة اليوم وآخر حاجة، وراء الأحداث رسالة شديدة اللهجة! واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "أسوان.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
-          "q": "أسوان",
-          "image": "trends/trend-1-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، مواعيد قطارات القاهرة",
-          "q": "مواعيد قطارات القاهرة",
+          "text": "ماذا قالت اصاله عن محمد منير.. ده تريند التاني في مصر النهارده، واسمع الحكاية!",
+          "q": "ماذا قالت اصاله عن محمد منير",
           "image": null
         },
         {
           "role": "news",
-          "text": "واللي بعده، تأخير دقائق ببعض المناطق للتهدئة.. حركة قطارات الصعيد اليوم الجمعة 25 ديسمبر 2026 في ال...",
-          "q": "تأخير دقائق ببعض المناطق للتهدئة.. حركة قطارات الصعيد اليوم ",
+          "text": "بص يا صاحبي، \"بالصوت والصورة\".. أصالة تعتذر للجمهور وتوضح حقيقة فيديو محمد منير",
+          "q": "\"بالصوت والصورة\".. أصالة تعتذر للجمهور وتوضح حقيقة فيديو محم",
           "image": null
         },
         {
           "role": "news",
-          "text": "وآخر حاجة، مواعيد القطارات اليوم من الأسكندرية إلى القاهرة وأسعار التذاكر الجمعة 25/12/2026",
-          "q": "مواعيد القطارات اليوم من الأسكندرية إلى القاهرة وأسعار التذا",
+          "text": "واللي بعده، مدونة اليوم",
+          "q": "مدونة اليوم",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، وراء الأحداث رسالة شديدة اللهجة!",
+          "q": "وراء الأحداث رسالة شديدة اللهجة!",
           "image": null
         },
         {
@@ -90,99 +98,44 @@
           "image": null
         }
       ],
-      "meta": "📌 أسوان 🔥 تريند مصر\n\n#أسوان #تريند #التاني #النهارده #واسمع #الحكاية #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [
-        "trends/trend-1-seg0.jpg"
-      ],
-      "credits": [
-        {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Art_on_Nubian_house%2C_Nagaa_Suhayl_Gharb%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-          "license": "commons",
-          "creator": ""
-        }
-      ]
+      "meta": "📌 ماذا قالت اصاله عن محمد منير 🔥 تريند مصر\n\n#ماذا #قالت #اصاله #محمد #منير #تريند #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-1.mp3",
+      "images": [],
+      "credits": []
     },
     {
       "id": 2,
-      "title": "hamza abdelkarim",
-      "traffic": "200+",
-      "headlines": [
-        "Barça : une polémique éclate en Égypte autour de l’avenir de Hamza Abdelkarim",
-        "À la croisée des chemins : l'incertitude plane sur l'avenir de Hamza Abdelkarim",
-        "Transferts : l'OL se fait doubler par l'Ajax pour Hamza Abdelkarim (FC Barcelone)"
-      ],
-      "script": "hamza abdelkarim.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Barça : une polémique éclate en Égypte autour de l’avenir de Hamza Abdelkarim واللي بعده، À la croisée des chemins : l'incertitude plane sur l'avenir de Hamza Abdelkarim وآخر حاجة، Transferts : l'OL se fait doubler par l'Ajax pour Hamza Abdelkarim (FC Barcelone) واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "hamza abdelkarim.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
-          "q": "hamza abdelkarim",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Barça : une polémique éclate en Égypte autour de l’avenir de Hamza Abdelkarim",
-          "q": "Barça : une polémique éclate en Égypte autour de l’avenir de",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، À la croisée des chemins : l'incertitude plane sur l'avenir de Hamza Abdelkarim",
-          "q": "À la croisée des chemins : l'incertitude plane sur l'avenir ",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Transferts : l'OL se fait doubler par l'Ajax pour Hamza Abdelkarim (FC Barcelone)",
-          "q": "Transferts : l'OL se fait doubler par l'Ajax pour Hamza Abde",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 hamza abdelkarim 🔥 تريند مصر\n\n#hamza #abdelkarim #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [],
-      "credits": []
-    },
-    {
-      "id": 3,
-      "title": "knicks vs spurs",
+      "title": "الأزهر الشريف",
       "traffic": "100+",
       "headlines": [
-        "Spurs hold off Knicks to win NBA Finals rematch",
-        "Wemby says he needs to be 'careful' after hurting his ankle during Spurs win",
-        "The San Antonio Spurs held off New York's fourth-quarter surge"
+        "Al-Azhar Portal - بوابة الأزهر - بتوجيهات شيخ الأزهر .. الشيخ/ أيمن عبد الغني يعتمد نتيجة المرحلة الأولى من مسابقة الأزهر السنوية للقرآن الكريم للعام 2026/ 2027م",
+        "الأزهر يعتمد نتيجة المرحلة الأولى لمسابقة القرآن 2027.. تأهل 60 ألفا و140 متسابقا",
+        "نتيجة المرحلة الأولى من مسابقة الأزهر للقرآن الكريم 2027/2026.. رابط بوابة الأزهر"
       ],
-      "script": "knicks vs spurs.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Spurs hold off Knicks to win NBA Finals rematch واللي بعده، Wemby says he needs to be 'careful' after hurting his ankle during Spurs win وآخر حاجة، The San Antonio Spurs held off New York's fourth-quarter surge واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "script": "الأزهر الشريف.. ده تريند التالت في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Al-Azhar Portal واللي بعده، الأزهر يعتمد نتيجة المرحلة الأولى لمسابقة القرآن 2027.. تأهل 60 ألفا و140 متسابقا وآخر حاجة، نتيجة المرحلة الأولى من مسابقة الأزهر للقرآن الكريم 2027/2026.. رابط بوابة الأزهر واعمل متابعة عشان أجيبلك الترندات أول بأول.",
       "segments": [
         {
           "role": "hook",
-          "text": "knicks vs spurs.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
-          "q": "knicks vs spurs",
+          "text": "الأزهر الشريف.. ده تريند التالت في مصر النهارده، واسمع الحكاية!",
+          "q": "الأزهر الشريف",
+          "image": "trends/trend-2-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، Al-Azhar Portal",
+          "q": "Al-Azhar Portal",
+          "image": "trends/trend-2-seg1.jpg"
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، الأزهر يعتمد نتيجة المرحلة الأولى لمسابقة القرآن 2027.. تأهل 60 ألفا و140 متسابقا",
+          "q": "الأزهر يعتمد نتيجة المرحلة الأولى لمسابقة القرآن 2027.. تأهل",
           "image": null
         },
         {
           "role": "news",
-          "text": "بص يا صاحبي، Spurs hold off Knicks to win NBA Finals rematch",
-          "q": "Spurs hold off Knicks to win NBA Finals rematch",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، Wemby says he needs to be 'careful' after hurting his ankle during Spurs win",
-          "q": "Wemby says he needs to be 'careful' after hurting his ankle ",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، The San Antonio Spurs held off New York's fourth-quarter surge",
-          "q": "The San Antonio Spurs held off New York's fourth-quarter sur",
+          "text": "وآخر حاجة، نتيجة المرحلة الأولى من مسابقة الأزهر للقرآن الكريم 2027/2026.. رابط بوابة الأزهر",
+          "q": "نتيجة المرحلة الأولى من مسابقة الأزهر للقرآن الكريم 2027/202",
           "image": null
         },
         {
@@ -192,65 +145,126 @@
           "image": null
         }
       ],
-      "meta": "📌 knicks vs spurs 🔥 تريند مصر\n\n#knicks #spurs #تريند #الرابع #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": null,
-      "images": [],
-      "credits": []
-    },
-    {
-      "id": 4,
-      "title": "pogoda jutro",
-      "traffic": "100+",
-      "headlines": [
-        "Piątkowy deszcz może pokrzyżować weekendowe plany. Tak zapowiada się pogoda w Katowicach",
-        "Pogoda na weekend 26-27.12 Katowice, Gliwice, Sosnowiec: w sobotę przymrozek do -1°C, w niedzielę przymrozek do -2°C",
-        "Pogoda Katowice, Gliwice, Sosnowiec 25.12.2026 (piątek): słaby deszcz, od 4°C do 5°C"
-      ],
-      "script": "pogoda jutro.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، Piątkowy deszcz może pokrzyżować weekendowe plany. Tak zapowiada się pogoda w Katowicach واللي بعده، Pogoda na weekend 26-27.12 Katowice, Gliwice, Sosnowiec: w sobotę przymrozek do -1°C, w... وآخر حاجة، Pogoda Katowice, Gliwice, Sosnowiec 25.12.2026 (piątek): słaby deszcz, od 4°C do 5°C واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-      "segments": [
-        {
-          "role": "hook",
-          "text": "pogoda jutro.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
-          "q": "pogoda jutro",
-          "image": "trends/trend-4-seg0.jpg"
-        },
-        {
-          "role": "news",
-          "text": "بص يا صاحبي، Piątkowy deszcz może pokrzyżować weekendowe plany. Tak zapowiada się pogoda w Katowicach",
-          "q": "Piątkowy deszcz może pokrzyżować weekendowe plany. Tak zapow",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "واللي بعده، Pogoda na weekend 26-27.12 Katowice, Gliwice, Sosnowiec: w sobotę przymrozek do -1°C, w...",
-          "q": "Pogoda na weekend 26-27.12 Katowice, Gliwice, Sosnowiec: w s",
-          "image": null
-        },
-        {
-          "role": "news",
-          "text": "وآخر حاجة، Pogoda Katowice, Gliwice, Sosnowiec 25.12.2026 (piątek): słaby deszcz, od 4°C do 5°C",
-          "q": "Pogoda Katowice, Gliwice, Sosnowiec 25.12.2026 (piątek): sła",
-          "image": null
-        },
-        {
-          "role": "outro",
-          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
-          "q": null,
-          "image": null
-        }
-      ],
-      "meta": "📌 pogoda jutro 🔥 تريند مصر\n\n#pogoda #jutro #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
-      "voiceover": "tts/trend-4.mp3",
+      "meta": "📌 الأزهر الشريف 🔥 تريند مصر\n\n#الأزهر #الشريف #تريند #التالت #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-2.mp3",
       "images": [
-        "trends/trend-4-seg0.jpg"
+        "trends/trend-2-seg0.jpg",
+        "trends/trend-2-seg1.jpg"
       ],
       "credits": [
         {
-          "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/A_Week_in_the_Life_of_a_Man%2C_Dublin_%28296691092%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/%D9%85%D8%B4%D9%8A%D8%AE%D8%A9_%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1_%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81.jpg",
+          "license": "by-sa",
+          "creator": "Dr.walid reda ashour"
+        },
+        {
+          "src": "https://live.staticflickr.com/2518/3989176048_2c323fffb0_b.jpg",
+          "license": "by-nc-sa",
+          "creator": "Nasser Nouri"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "بي بي سي",
+      "traffic": "100+",
+      "headlines": [
+        "الصين تحذر من فوضى اقتصادية عالمية بسبب قانون أمريكي للرقائق الإلكترونية",
+        "بكين: ضغوط واشنطن على الرقائق ستدفعنا إلى اختراقات تقنية",
+        "الصين تحذر ترامب من \"صدمات هائلة وفوضى\" إذا قيّد تصدير الرقائق الإلكترونية"
+      ],
+      "script": "بي بي سي.. ده تريند الرابع في مصر النهارده، واسمع الحكاية! بص يا صاحبي، الصين تحذر من فوضى اقتصادية عالمية بسبب قانون أمريكي للرقائق الإلكترونية واللي بعده، بكين: ضغوط واشنطن على الرقائق ستدفعنا إلى اختراقات تقنية وآخر حاجة، الصين تحذر ترامب من \"صدمات هائلة وفوضى\" إذا قيّد تصدير الرقائق الإلكترونية واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "بي بي سي.. ده تريند الرابع في مصر النهارده، واسمع الحكاية!",
+          "q": "بي بي سي",
+          "image": "trends/trend-3-seg0.jpg"
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، الصين تحذر من فوضى اقتصادية عالمية بسبب قانون أمريكي للرقائق الإلكترونية",
+          "q": "الصين تحذر من فوضى اقتصادية عالمية بسبب قانون أمريكي للرقائق",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، بكين: ضغوط واشنطن على الرقائق ستدفعنا إلى اختراقات تقنية",
+          "q": "بكين: ضغوط واشنطن على الرقائق ستدفعنا إلى اختراقات تقنية",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، الصين تحذر ترامب من \"صدمات هائلة وفوضى\" إذا قيّد تصدير الرقائق الإلكترونية",
+          "q": "الصين تحذر ترامب من \"صدمات هائلة وفوضى\" إذا قيّد تصدير الرقا",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 بي بي سي 🔥 تريند مصر\n\n#تريند #الرابع #النهارده #واسمع #الحكاية #صاحبي #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": null,
+      "images": [
+        "trends/trend-3-seg0.jpg"
+      ],
+      "credits": [
+        {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/%D8%B3%D9%8A_%D8%A8%D9%8A_%D8%B3%D9%8A.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
           "license": "commons",
           "creator": ""
         }
       ]
+    },
+    {
+      "id": 4,
+      "title": "حد أدنى للأجور",
+      "traffic": "500+",
+      "headlines": [
+        "مصر تعلن موعد زيادة الحد الأدنى للأجور.. تفاصيل تطبيق الزيادة",
+        "متحدث الحكومة: رفع الحد الأدنى للأجور إلى 15ألف جنيه بالقطاع الحكومي بحلول 2030",
+        "الخبير الاقتصادي هاني جنينة: الحد الأدنى للأجور يمكن أن يصل إلى 20 ألف جنيه خلال 3 سنوات"
+      ],
+      "script": "حد أدنى للأجور.. ده تريند الخامس في مصر النهارده، واسمع الحكاية! بص يا صاحبي، مصر تعلن موعد زيادة الحد الأدنى للأجور.. تفاصيل تطبيق الزيادة واللي بعده، متحدث الحكومة: رفع الحد الأدنى للأجور إلى 15ألف جنيه بالقطاع الحكومي بحلول 2030 وآخر حاجة، الخبير الاقتصادي هاني جنينة: الحد الأدنى للأجور يمكن أن يصل إلى 20 ألف جنيه خلال 3 سنوات واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+      "segments": [
+        {
+          "role": "hook",
+          "text": "حد أدنى للأجور.. ده تريند الخامس في مصر النهارده، واسمع الحكاية!",
+          "q": "حد أدنى للأجور",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "بص يا صاحبي، مصر تعلن موعد زيادة الحد الأدنى للأجور.. تفاصيل تطبيق الزيادة",
+          "q": "مصر تعلن موعد زيادة الحد الأدنى للأجور.. تفاصيل تطبيق الزياد",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "واللي بعده، متحدث الحكومة: رفع الحد الأدنى للأجور إلى 15ألف جنيه بالقطاع الحكومي بحلول 2030",
+          "q": "متحدث الحكومة: رفع الحد الأدنى للأجور إلى 15ألف جنيه بالقطاع",
+          "image": null
+        },
+        {
+          "role": "news",
+          "text": "وآخر حاجة، الخبير الاقتصادي هاني جنينة: الحد الأدنى للأجور يمكن أن يصل إلى 20 ألف جنيه خلال 3 سنوات",
+          "q": "الخبير الاقتصادي هاني جنينة: الحد الأدنى للأجور يمكن أن يصل ",
+          "image": null
+        },
+        {
+          "role": "outro",
+          "text": "واعمل متابعة عشان أجيبلك الترندات أول بأول.",
+          "q": null,
+          "image": null
+        }
+      ],
+      "meta": "📌 حد أدنى للأجور 🔥 تريند مصر\n\n#أدنى #للأجور #تريند #الخامس #النهارده #واسمع #ترند #ريلز #اكسبلور #مصر",
+      "voiceover": "tts/trend-4.mp3",
+      "images": [],
+      "credits": []
     }
   ]
 }
